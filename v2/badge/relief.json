@@ -1,0 +1,37 @@
+{
+  "stl_sha256": "9bb3b39b63f4cfc72f03bc8631162c69ac4d34d3ab7fb38e8db26c8247608840",
+  "axis_step_mm": 0.05,
+  "threshold_mm": 0.2,
+  "method": "Local height vs average of +/- 0.50 mm flanks. Excludes corners and cross-bar junctions.",
+  "rails": {
+    "top": {
+      "n": 1030,
+      "min_mm": 0.548,
+      "median_mm": 0.55,
+      "weak_pct": 0.0,
+      "weak_intervals_mm": []
+    },
+    "bottom": {
+      "n": 1030,
+      "min_mm": 0.544,
+      "median_mm": 0.55,
+      "weak_pct": 0.0,
+      "weak_intervals_mm": []
+    },
+    "left": {
+      "n": 412,
+      "min_mm": 0.547,
+      "median_mm": 0.549,
+      "weak_pct": 0.0,
+      "weak_intervals_mm": []
+    },
+    "right": {
+      "n": 412,
+      "min_mm": 0.548,
+      "median_mm": 0.549,
+      "weak_pct": 0.0,
+      "weak_intervals_mm": []
+    }
+  },
+  "no_weak_samples": true
+}

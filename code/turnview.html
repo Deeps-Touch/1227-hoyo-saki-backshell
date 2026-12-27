@@ -1,0 +1,41 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>河妖后壳 · 转台实拍角度</title><style>
+:root{--ink:#1c3335;--mut:#5c7070;--line:#ced6d1;--sea:#007f72;--bg:#f5f4ef}*{box-sizing:border-box}body{margin:auto;padding:2.2em 3vw 1em;max-width:1320px;background:var(--bg);color:var(--ink);font:15px/1.55 'Segoe UI','Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums}header,footer,.row,nav,.status{display:flex;align-items:center;justify-content:space-between;gap:12px}h1{font-size:27px;margin:3px 0;letter-spacing:.03em}p{margin:0}small,.tag{font:600 12px 'Segoe UI',sans-serif;letter-spacing:.16em;color:var(--sea)}header{padding-bottom:19px;border-bottom:1px solid var(--ink)}nav{gap:5px;margin:20px 0;flex-wrap:wrap}button{font:600 15px 'Segoe UI','Microsoft YaHei',sans-serif;border:1px solid var(--line);background:none;color:inherit;border-radius:6px;cursor:pointer;min-height:40px;padding:5px 12px}button:hover{background:#e6ebe5}nav button{flex:1;min-width:63px;padding:7px 8px}nav button[aria-pressed=true],button.playing{background:var(--ink);color:white;border-color:var(--ink)}button small{display:block;font-weight:400;font-size:12px;letter-spacing:0;margin-top:3px;color:inherit;opacity:.8}
+main{display:grid;grid-template-columns:minmax(380px,1.15fr) minmax(370px,1fr);gap:4.7%;align-items:center}figure{margin:0;position:relative;overflow:hidden;background:#191f20;border-radius:8px}figure img{width:100%;display:block;aspect-ratio:1;touch-action:pan-y;cursor:ew-resize;user-select:none}figcaption{background:linear-gradient(transparent,#1119);padding:44px 18px 16px;position:absolute;bottom:0;width:100%;color:white;pointer-events:none;font-size:14px;display:flex;justify-content:space-between}.status strong{font:600 26px 'Segoe UI','Microsoft YaHei',sans-serif}.status{padding:4px 0}.status span,footer,.sub,.note{color:var(--mut);font-size:14px}.note{min-height:44px}
+svg{width:100%;height:min(35vh,330px);min-height:245px;display:block;margin:0 auto;overflow:visible}svg text{fill:var(--mut);font-size:13px}#degree{font-size:35px;font-weight:600;fill:var(--ink)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:4px 0 20px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.stats strong{font-size:24px;display:block;margin:1px 0}input{width:100%;accent-color:var(--sea);margin:12px 0 20px;cursor:pointer}.row{gap:7px}#play{flex:1}.row>span{margin-left:12px;min-width:82px;text-align:right}footer{border-top:1px solid var(--line);margin-top:22px;padding:15px 0;font-size:13px}.muted{color:var(--mut);font-size:14px;max-width:420px;text-align:right}
+@media(max-width:835px){main{display:block}body{padding:17px 4vw}h1{font-size:23px}nav{margin:10px 0;display:grid;grid-template-columns:repeat(6,1fr)}nav button{min-width:0;padding:4px 1px}nav button small{font-size:10px}header .muted{display:none}.status{margin-top:12px}svg{height:242px}.stats strong{font-size:19px}.stats{gap:8px}.row>span{min-width:50px;margin-left:2px}footer{display:block}footer span{display:block;margin-top:7px}}
+</style><header><div><small>HOYO &nbsp; / &nbsp; CAPTURE STUDY</small><h1>河妖后壳 · 转台实拍角度</h1></div><div class="muted" id="context"></div></header><nav aria-label="组号及光轴俯角"></nav>
+<main><figure><img draggable="false" id="photo" alt=""><figcaption><span id="file"></span><span id="detect"></span></figcaption></figure><section>
+<div class="status"><strong id="group"></strong><span id="pose"></span></div>
+<svg viewBox="-168 -160 336 320" text-anchor="middle" aria-label="从正上方看转台，顺时针为正，每一点是一张照片"><circle r="119" stroke="#cbd5cf" stroke-dasharray="3 4" stroke-width="1.5" fill="none"/><g id="arc"></g><g id="dots"></g><g id="needle"><path d="M0 -108 L-5 -97 L5 -97Z" fill="#c55026"/><circle cy="-119" r="7" fill="#d65f36" stroke="white" stroke-width="2"/></g><text x="0" y="-138">0°</text><text x="145" y="4">90°</text><text x="0" y="150">180°</text><text x="-146" y="4">270°</text><text x="0" y="-35">本组累计转角</text><text id="degree" x="0" y="12"></text><text x="0" y="44" id="delta"></text></svg>
+<div class="stats"><div><span class="sub">平均步长</span><strong id="avg"></strong></div><div><span class="sub">首至尾覆盖</span><strong id="span"></strong></div><div><span class="sub">尾至首空档</span><strong id="gap"></strong></div></div>
+<div class="row"><button id="prev" title="左方向键">上一张</button><button id="play">顺序播放</button><button id="next" title="右方向键">下一张</button><span id="num"></span></div><input id="slide" aria-label="照片序号" type="range" min="0" step="1">
+<p class="note" id="obs"></p></section></main>
+<footer><div>俯视顺时针计角，每组首张归零。圆点代表实拍，虚线为空档。拖动照片或用左右键查看，切换高度会选取方位最接近的一张。</div><span>AprilTag 36h11 · 黑边 38.20 mm</span></footer>
+<script>
+const G=__CAPTURE__,e=id=>document.getElementById(id),put=(id,x)=>e(id).textContent=x,deg=(x,n=2)=>x.toFixed(n)+'°';
+let i=0,j=0,timer=null,drag=null;
+put('context',G.length+' 组高度　/　'+G.map(g=>g.frames.length).reduce((a,b)=>a+b)+' 张转台实拍　/　226 组手持细节另计');
+let buttons=G.map((g,k)=>{let b=document.createElement('button');b.innerHTML=g.g+'<small>'+deg(g.pitch,1)+'</small>';b.onclick=()=>group(k);document.querySelector('nav').append(b);return b});
+function stop(){clearInterval(timer);timer=null;put('play','顺序播放');e('play').classList.remove('playing')}
+function show(n,auto=false){
+ if(!auto)stop();let g=G[i],F=g.frames;j=Math.max(0,Math.min(F.length-1,n));let f=F[j];e('slide').value=j;e('photo').src='data:image/webp;base64,'+f.img;
+ e('photo').alt='第'+g.g+'组第'+(j+1)+'张转台实拍';put('file',g.g+'　/　Z8P_'+f.n+'.JPG');put('detect',f.tags?'识别 '+f.tags+' 枚完整标签':'壳体特征定位');
+ put('degree',deg(f.ang));e('needle').setAttribute('transform','rotate('+f.ang+')');put('delta',j?'上一步 +'+deg(f.ang-F[j-1].ang,3):'组内起点');
+ put('num',String(j+1).padStart(2,'0')+' / '+F.length);put('obs',f.tags?'标签角点重投影偏差中位数 '+f.err.toFixed(3)+' px。'+(f.source==='tags'||f.source==='board'?'':'另用壳体特征约束。')+'像素残差不能直接换算为装配公差。':'这一张缺少完整的转台标签，转角用同一圈可见的壳体圆标或孔口补算。');
+}
+function group(k,first=false){stop();let az=G[i].frames[j].az;i=k;let g=G[i],F=g.frames;
+ buttons.forEach((b,h)=>b.setAttribute('aria-pressed',String(h===i)));
+ put('group','第 '+g.g+' 组');put('pose',(Number(g.g)>220?'正放':'倒放')+'　·　光轴俯角 '+deg(g.pitch));put('avg',deg(g.step,3));put('span',deg(g.span));put('gap',deg(g.gap));
+ e('slide').max=F.length-1;e('dots').innerHTML=F.map((f,n)=>'<circle data-n="'+n+'" transform="rotate('+f.ang+')" cy="-119" r="3.4" fill="#007f72" style="cursor:pointer"><title>'+f.n+'　'+deg(f.ang)+'</title></circle>').join('');
+ let a=g.span*Math.PI/180;
+ e('arc').innerHTML='<path d="M0 -119 A119 119 0 '+(g.span>180?1:0)+' 1 '+(119*Math.sin(a))+' '+(-119*Math.cos(a))+'" fill="none" stroke="#80bcb0" stroke-width="2"/>';
+ let dif=F.map(f=>Math.abs((f.az-az+540)%360-180));show(first?0:dif.indexOf(Math.min(...dif)));
+}
+e('dots').onclick=ev=>{if(ev.target.dataset.n!==undefined)show(+ev.target.dataset.n)};
+e('prev').onclick=()=>show(j-1);e('next').onclick=()=>show(j+1);e('slide').oninput=ev=>show(+ev.target.value);
+e('play').onclick=()=>{if(timer){stop();return}if(j===G[i].frames.length-1)show(0);put('play','暂停');e('play').classList.add('playing');timer=setInterval(()=>{show(j+1,true);if(j===G[i].frames.length-1)stop()},185)};
+document.onkeydown=ev=>{if(['ArrowLeft','ArrowRight'].includes(ev.key)){ev.preventDefault();show(j+(ev.key==='ArrowLeft'?-1:1))}};
+e('photo').onpointerdown=ev=>{stop();e('photo').setPointerCapture(ev.pointerId);drag=[ev.clientX,j]};
+e('photo').onpointermove=ev=>{if(drag){let k=drag[1]+Math.round((ev.clientX-drag[0])/12);if(k!==j)show(k)}};
+e('photo').onpointercancel=e('photo').onpointerup=()=>drag=null;group(0,true)
+</script></html>

@@ -1,0 +1,162 @@
+[
+  {
+    "name": "v2-solid",
+    "step": 0.2,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "count": 1126,
+    "ms": 4288,
+    "bytes": 25916884,
+    "matched": 13,
+    "empty": 0,
+    "open": 0,
+    "errPct": 0.00030201195162504746
+  },
+  {
+    "name": "v2-back",
+    "step": 0.2,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "count": 1126,
+    "ms": 4150,
+    "bytes": 25990398,
+    "matched": 13,
+    "empty": 0,
+    "open": 0,
+    "errPct": 0.0003118036086213749
+  },
+  {
+    "name": "v2-mark",
+    "step": 0.2,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "count": 874,
+    "ms": 368,
+    "bytes": 1801871,
+    "matched": 13,
+    "empty": 0,
+    "open": 0,
+    "errPct": 0.0015010821116545614
+  },
+  {
+    "name": "v2-strip",
+    "step": 0.2,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "count": 874,
+    "ms": 372,
+    "bytes": 1880090,
+    "matched": 13,
+    "empty": 0,
+    "open": 0,
+    "errPct": 0.0013415643223657625
+  },
+  {
+    "name": "v2-light",
+    "step": 0.2,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "count": 1126,
+    "ms": 4133,
+    "bytes": 25965209,
+    "matched": 13,
+    "empty": 0,
+    "open": 0,
+    "errPct": 0.0002532706903091153
+  },
+  {
+    "name": "v1-solid",
+    "step": 0.2,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "count": 1110,
+    "ms": 3537,
+    "bytes": 22676998,
+    "matched": 13,
+    "empty": 0,
+    "open": 0,
+    "errPct": 0.0008053505315297471
+  },
+  {
+    "name": "v1-back",
+    "step": 0.2,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "count": 1110,
+    "ms": 3580,
+    "bytes": 22756256,
+    "matched": 13,
+    "empty": 0,
+    "open": 0,
+    "errPct": 0.0008125323701646536
+  },
+  {
+    "name": "v1-mark",
+    "step": 0.2,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "count": 859,
+    "ms": 336,
+    "bytes": 1767277,
+    "matched": 13,
+    "empty": 0,
+    "open": 0,
+    "errPct": 0.0036553602895672554
+  },
+  {
+    "name": "v1-strip",
+    "step": 0.2,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "count": 859,
+    "ms": 349,
+    "bytes": 1847316,
+    "matched": 13,
+    "empty": 0,
+    "open": 0,
+    "errPct": 0.003752583028715506
+  },
+  {
+    "name": "v1-light",
+    "step": 0.2,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "count": 1110,
+    "ms": 3529,
+    "bytes": 22739130,
+    "matched": 13,
+    "empty": 0,
+    "open": 0,
+    "errPct": 0.0008132083663126011
+  }
+]

@@ -1,12 +1,26 @@
 # 河妖 · Kigurumi 后壳
 
+## 后续实拍与打印工作台
+
+[头围、两点测距、切层与导出](https://deeps-touch.github.io/splat-atlas/print/?series=v2&part=mark)　·　[十二组重建](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v15)　·　[复核裸壳](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v16)　·　[复核轻量壳](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v17)
+
+**先印 [v1.6 留实条和工单](https://github.com/Deeps-Touch/splat-atlas/releases/download/hoyo-backshell-1227-full/hoyo-mark-v16.zip)**。按 59 cm 前后壳合戴参考进行比例换算。首版试条与复核整壳弧面有变化，两版不可混用。先用廉价 FDM 样核形，再按最终材料试印同版双锁条。未拆扣、试戴或实物验证。
+
+- [后续全部下载](https://github.com/Deeps-Touch/splat-atlas/releases/tag/hoyo-backshell-1227-full)　·　[十二组实拍复核](docs/十二组复核.md)　·　[试印与机型指南](docs/打印工作台.md)
+- [后续复跑步骤](docs/补图复跑.md)　·　[实际打印件的检查记录](audit/second/原厚裸壳_质检与试条核对.md)　·　[逐张角度](aligned2/tables/frames.csv)　·　[工作台代码](atlas/site/print)
+- [未用第 225 组前的检验](compare/paired/candidate_audit/轮廓核对.md)　·　[修顶三版对比](compare/paired/report_final/三版轮廓复核.md)
+
+![十二组转角](audit/second/角度分布.png)
+
+## 首批快照 v1.0 至 v1.4
+
 [照片重建](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v10)　[装配视图](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v11)　[原厚裸壳](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v12)　[双锁试条](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v13)　[轻量实验](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v14)
 
 ![装扣外观与内腔](docs/cover.png)
 
 本项目依据转台多高度照片、翻面照片和手持尺寸特写，分别完成高斯外观重建与可调整的壳体实体。用两套坐标保留盘面测角与翻面后统一物体的关系。照片没有覆盖的螺孔和内壁截面存在不确定性。
 
-**首轮推荐 [mark 转印试条](https://github.com/Deeps-Touch/splat-atlas/releases/download/hoyo-backshell-1227/hoyo-mark.3mf)**。先核对原锁、前壳和安装基准。锁座下的孔形未拆验，首件只打留实试条。3MF 和 STL 同名二选一，单位毫米。[下载全部零件、装配 GLB、照片重建和工单](https://github.com/Deeps-Touch/splat-atlas/releases/tag/hoyo-backshell-1227)。
+**仅搭配首版整壳的 [mark 转印试条](https://github.com/Deeps-Touch/splat-atlas/releases/download/hoyo-backshell-1227/hoyo-mark.3mf)**。先核对原锁、前壳和安装基准。锁座下的孔形未拆验，首件只打留实试条。3MF 和 STL 同名二选一，单位毫米。[下载全部零件、装配 GLB、照片重建和工单](https://github.com/Deeps-Touch/splat-atlas/releases/tag/hoyo-backshell-1227)。
 
 | 目录 | 内容 |
 |---|---|
