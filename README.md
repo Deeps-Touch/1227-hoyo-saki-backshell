@@ -2,9 +2,9 @@
 
 ## 从其他款后壳开始
 
-[填写一个新项目](https://deeps-touch.github.io/splat-atlas/records/hoyo-backshell/prepare.html)　·　[完整提示词](prompts/hoyo-master.txt)　·　[参考库](prompts/hoyo-07-resources.txt)　·　[公开脱敏对话](prompts/hoyo-transcript.txt)　·　[分类工程资料](https://deeps-touch.github.io/splat-atlas/#docs/hoyo-backshell-v21?doc=hoyo-master)
+[一键查看河妖案例](https://deeps-touch.github.io/splat-atlas/records/hoyo-backshell/prepare.html?case=hoyo)　·　[填写一个新项目](https://deeps-touch.github.io/splat-atlas/records/hoyo-backshell/prepare.html)　·　[完整提示词](prompts/hoyo-master.txt)　·　[参考库](prompts/hoyo-07-resources.txt)　·　[公开脱敏对话](prompts/hoyo-transcript.txt)　·　[分类工程资料](https://deeps-touch.github.io/splat-atlas/#docs/hoyo-backshell-v21?doc=hoyo-master)
 
-也可下载 docs/prepare.html，双击打开后在本机填写 18 项项目卡，生成完整或单阶段的委托。手册中用河妖的数字作示例，其他实物须重新标定和试配。
+也可下载 docs/prepare.html，双击打开后在本机填写 18 项项目卡，生成完整或单阶段的委托。按「手动测量」「AI 可分析」「你来提供」筛选字段，或下载[空白测量单](docs/measurement-sheet.txt)。案例和自己的草稿分开，关闭前请下载。案例中的口沿外跨来自尺照估读，槽孔是模型设计值，其他实物须重新标定和试配。
 
 ## ★ v2.1 精修版与装配孔
 
