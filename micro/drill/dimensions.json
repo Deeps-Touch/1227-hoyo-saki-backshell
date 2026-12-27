@@ -1,0 +1,812 @@
+{
+  "v1-light-blank": {
+    "faces": 435034,
+    "volume_cm3": 552.3869335431247,
+    "removed_mm3": 176.09257745265495,
+    "analytic_prism_volume_mm3": 176.149367851258,
+    "delta_mm3": -0.05679039860305579,
+    "hash": "7333f87187ed58aa65e97932305f39b36841f35470ee8c5e71fdb37912d930dc",
+    "measurements": [
+      {
+        "length_mm": 5.4000010490405685,
+        "width_mm": 2.6000016674096313,
+        "center_xy_error_mm": 2.202075998152351e-07,
+        "boundary_length_error_mm": 1.0490405681906623e-06,
+        "boundary_width_error_mm": 1.6674096312563336e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4979500770568848,
+          3.4980082511901855
+        ]
+      },
+      {
+        "length_mm": 5.400000177473819,
+        "width_mm": 2.6000015680106756,
+        "center_xy_error_mm": 2.391214019194115e-07,
+        "boundary_length_error_mm": 1.7747381875210522e-07,
+        "boundary_width_error_mm": 1.568010675523368e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4978713989257812,
+          3.498495101928711
+        ]
+      },
+      {
+        "length_mm": 5.40000025628942,
+        "width_mm": 2.6000015529018405,
+        "center_xy_error_mm": 2.394224801506254e-07,
+        "boundary_length_error_mm": 2.5628941990873955e-07,
+        "boundary_width_error_mm": 1.552901840451426e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497659683227539,
+          3.498025894165039
+        ]
+      },
+      {
+        "length_mm": 5.4000006293764375,
+        "width_mm": 2.6000021069414245,
+        "center_xy_error_mm": 6.495643425742136e-08,
+        "boundary_length_error_mm": 6.293764371889665e-07,
+        "boundary_width_error_mm": 2.106941424440123e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497969150543213,
+          3.5003662109375
+        ]
+      }
+    ],
+    "cgal_pairs": 0,
+    "boundary_edges": 0,
+    "winding_conflicts": 0,
+    "duplicate_excess_faces": 0,
+    "degenerate_faces": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "euler_characteristic": -144,
+    "edge_connected_components": 1,
+    "single_closed_oriented_shell_check": true,
+    "whole_model_chord_p00_p01_p50_mm": [
+      0.3927048146724701,
+      3.1481688022613525,
+      3.49800968170166
+    ]
+  },
+  "v1-mark": {
+    "faces": 36854,
+    "volume_cm3": 59.45309106412266,
+    "removed_mm3": 176.09379463703226,
+    "analytic_prism_volume_mm3": 176.149367851258,
+    "delta_mm3": -0.05557321422574546,
+    "hash": "13b9967022c1ebd6a66381e919362cdf46cadc372fb65c8e3e380e0697a4242b",
+    "measurements": [
+      {
+        "length_mm": 5.4000010490405685,
+        "width_mm": 2.6000016674096313,
+        "center_xy_error_mm": 2.202075998152351e-07,
+        "boundary_length_error_mm": 1.0490405681906623e-06,
+        "boundary_width_error_mm": 1.6674096312563336e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4979500770568848,
+          3.4980082511901855
+        ]
+      },
+      {
+        "length_mm": 5.400000308050425,
+        "width_mm": 2.600001465582454,
+        "center_xy_error_mm": 2.936331861788823e-07,
+        "boundary_length_error_mm": 3.0805042428028173e-07,
+        "boundary_width_error_mm": 1.4655824540632523e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4977684020996094,
+          3.4983487129211426
+        ]
+      },
+      {
+        "length_mm": 5.400000586379768,
+        "width_mm": 2.6000015529018405,
+        "center_xy_error_mm": 2.768626383839954e-07,
+        "boundary_length_error_mm": 5.863797678529181e-07,
+        "boundary_width_error_mm": 1.552901840451426e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497831344604492,
+          3.498380184173584
+        ]
+      },
+      {
+        "length_mm": 5.400000471993627,
+        "width_mm": 2.6000016946232583,
+        "center_xy_error_mm": 3.453955374449443e-07,
+        "boundary_length_error_mm": 4.719936264052649e-07,
+        "boundary_width_error_mm": 1.6946232581638299e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497885227203369,
+          3.500335216522217
+        ]
+      }
+    ],
+    "cgal_pairs": 0,
+    "boundary_edges": 0,
+    "winding_conflicts": 0,
+    "duplicate_excess_faces": 0,
+    "degenerate_faces": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "euler_characteristic": -6,
+    "edge_connected_components": 1,
+    "single_closed_oriented_shell_check": true,
+    "whole_model_chord_p00_p01_p50_mm": [
+      2.0543856620788574,
+      3.4871463775634766,
+      5.4992828369140625
+    ]
+  },
+  "v1-solid": {
+    "faces": 434340,
+    "volume_cm3": 572.4982183947593,
+    "removed_mm3": 176.09257746173535,
+    "analytic_prism_volume_mm3": 176.149367851258,
+    "delta_mm3": -0.05679038952266069,
+    "hash": "5773a23cb660b759929f6a97714fe0469b745ad8500c461691434ac1b2337b2d",
+    "measurements": [
+      {
+        "length_mm": 5.4000010490405685,
+        "width_mm": 2.6000016674096313,
+        "center_xy_error_mm": 2.202075998152351e-07,
+        "boundary_length_error_mm": 1.0490405681906623e-06,
+        "boundary_width_error_mm": 1.6674096312563336e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4979500770568848,
+          3.4980082511901855
+        ]
+      },
+      {
+        "length_mm": 5.400000177473819,
+        "width_mm": 2.6000015680106756,
+        "center_xy_error_mm": 2.391214019194115e-07,
+        "boundary_length_error_mm": 1.7747381875210522e-07,
+        "boundary_width_error_mm": 1.568010675523368e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4978713989257812,
+          3.498495101928711
+        ]
+      },
+      {
+        "length_mm": 5.40000025628942,
+        "width_mm": 2.6000015529018405,
+        "center_xy_error_mm": 2.394224801506254e-07,
+        "boundary_length_error_mm": 2.5628941990873955e-07,
+        "boundary_width_error_mm": 1.552901840451426e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497659683227539,
+          3.498025894165039
+        ]
+      },
+      {
+        "length_mm": 5.4000006293764375,
+        "width_mm": 2.6000021069414245,
+        "center_xy_error_mm": 6.495643425742136e-08,
+        "boundary_length_error_mm": 6.293764371889665e-07,
+        "boundary_width_error_mm": 2.106941424440123e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497969150543213,
+          3.5003662109375
+        ]
+      }
+    ],
+    "cgal_pairs": 0,
+    "boundary_edges": 0,
+    "winding_conflicts": 0,
+    "duplicate_excess_faces": 0,
+    "degenerate_faces": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "euler_characteristic": -144,
+    "edge_connected_components": 1,
+    "single_closed_oriented_shell_check": true,
+    "whole_model_chord_p00_p01_p50_mm": [
+      0.3927047848701477,
+      3.4974002838134766,
+      3.5002763271331787
+    ]
+  },
+  "v2-balance-blank": {
+    "faces": 570470,
+    "volume_cm3": 562.2040444913044,
+    "removed_mm3": 176.07564976869617,
+    "analytic_prism_volume_mm3": 176.149367851258,
+    "delta_mm3": -0.07371808256183954,
+    "hash": "5c3b74c9b7d4fff45cc1b368336922ef7a7f47e24eba17a59051ff21b534676e",
+    "measurements": [
+      {
+        "length_mm": 5.399999782558541,
+        "width_mm": 2.6000017009580656,
+        "center_xy_error_mm": 8.22106619030753e-09,
+        "boundary_length_error_mm": 2.1744145950464144e-07,
+        "boundary_width_error_mm": 1.7009580655091838e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4979896545410156,
+          3.4981508255004883
+        ]
+      },
+      {
+        "length_mm": 5.400000827408438,
+        "width_mm": 2.600000575869302,
+        "center_xy_error_mm": 5.779740487801537e-07,
+        "boundary_length_error_mm": 8.274084377646318e-07,
+        "boundary_width_error_mm": 5.758693020219141e-07,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4978318214416504,
+          3.498025417327881
+        ]
+      },
+      {
+        "length_mm": 5.400000346447679,
+        "width_mm": 2.600001868012592,
+        "center_xy_error_mm": 1.0032442781204323e-07,
+        "boundary_length_error_mm": 3.46447678545303e-07,
+        "boundary_width_error_mm": 1.868012591721424e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4979939460754395,
+          3.4982142448425293
+        ]
+      },
+      {
+        "length_mm": 5.399999657700739,
+        "width_mm": 2.600001458917027,
+        "center_xy_error_mm": 3.9333589504130565e-07,
+        "boundary_length_error_mm": 3.4229926093587437e-07,
+        "boundary_width_error_mm": 1.458917026742057e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497939109802246,
+          3.498037338256836
+        ]
+      }
+    ],
+    "cgal_pairs": 0,
+    "boundary_edges": 0,
+    "winding_conflicts": 0,
+    "duplicate_excess_faces": 0,
+    "degenerate_faces": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "euler_characteristic": -144,
+    "edge_connected_components": 1,
+    "single_closed_oriented_shell_check": true,
+    "whole_model_chord_p00_p01_p50_mm": [
+      0.3931153416633606,
+      3.2989513874053955,
+      3.4987382888793945
+    ]
+  },
+  "v2-light-blank": {
+    "faces": 570392,
+    "volume_cm3": 553.5347726386341,
+    "removed_mm3": 176.0756497849943,
+    "analytic_prism_volume_mm3": 176.149367851258,
+    "delta_mm3": -0.07371806626369448,
+    "hash": "f1e1176995d74b41c8df8fb84863e6124d9adbb1731e7aef8a4e054dc363ecb5",
+    "measurements": [
+      {
+        "length_mm": 5.399999782558541,
+        "width_mm": 2.6000017009580656,
+        "center_xy_error_mm": 8.22106619030753e-09,
+        "boundary_length_error_mm": 2.1744145950464144e-07,
+        "boundary_width_error_mm": 1.7009580655091838e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4979896545410156,
+          3.4981508255004883
+        ]
+      },
+      {
+        "length_mm": 5.400000827408438,
+        "width_mm": 2.600000575869302,
+        "center_xy_error_mm": 5.779740487801537e-07,
+        "boundary_length_error_mm": 8.274084377646318e-07,
+        "boundary_width_error_mm": 5.758693020219141e-07,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4978318214416504,
+          3.498025417327881
+        ]
+      },
+      {
+        "length_mm": 5.400000346447679,
+        "width_mm": 2.600001868012592,
+        "center_xy_error_mm": 1.0032442781204323e-07,
+        "boundary_length_error_mm": 3.46447678545303e-07,
+        "boundary_width_error_mm": 1.868012591721424e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4979939460754395,
+          3.4982142448425293
+        ]
+      },
+      {
+        "length_mm": 5.399999657700739,
+        "width_mm": 2.600001458917027,
+        "center_xy_error_mm": 3.9333589504130565e-07,
+        "boundary_length_error_mm": 3.4229926093587437e-07,
+        "boundary_width_error_mm": 1.458917026742057e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497939109802246,
+          3.498037338256836
+        ]
+      }
+    ],
+    "cgal_pairs": 0,
+    "boundary_edges": 0,
+    "winding_conflicts": 0,
+    "duplicate_excess_faces": 0,
+    "degenerate_faces": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "euler_characteristic": -144,
+    "edge_connected_components": 1,
+    "single_closed_oriented_shell_check": true,
+    "whole_model_chord_p00_p01_p50_mm": [
+      0.3931117057800293,
+      3.1489615440368652,
+      3.49806809425354
+    ]
+  },
+  "v2-mark": {
+    "faces": 37286,
+    "volume_cm3": 59.686066388750966,
+    "removed_mm3": 176.07637234739377,
+    "analytic_prism_volume_mm3": 176.149367851258,
+    "delta_mm3": -0.07299550386423448,
+    "hash": "5d992220a9dee545f8ba8bc339701c60308e4457b12948c584666eb59c4940cc",
+    "measurements": [
+      {
+        "length_mm": 5.400000190839029,
+        "width_mm": 2.6000016548932035,
+        "center_xy_error_mm": 2.437222810686339e-07,
+        "boundary_length_error_mm": 1.9083902902394811e-07,
+        "boundary_width_error_mm": 1.6548932033622066e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.498002529144287,
+          3.498323917388916
+        ]
+      },
+      {
+        "length_mm": 5.400000876907931,
+        "width_mm": 2.6000009304549367,
+        "center_xy_error_mm": 2.577008862563564e-07,
+        "boundary_length_error_mm": 8.769079302695104e-07,
+        "boundary_width_error_mm": 9.304549366540016e-07,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4978795051574707,
+          3.4981327056884766
+        ]
+      },
+      {
+        "length_mm": 5.4000007444286275,
+        "width_mm": 2.6000019875594753,
+        "center_xy_error_mm": 1.5456086104457546e-07,
+        "boundary_length_error_mm": 7.444286271862666e-07,
+        "boundary_width_error_mm": 1.987559475224998e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4977874755859375,
+          3.4981393814086914
+        ]
+      },
+      {
+        "length_mm": 5.400000055084533,
+        "width_mm": 2.6000018836837264,
+        "center_xy_error_mm": 1.4916859720709672e-07,
+        "boundary_length_error_mm": 5.5084532490923266e-08,
+        "boundary_width_error_mm": 1.8836837263336292e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497891426086426,
+          3.498049736022949
+        ]
+      }
+    ],
+    "cgal_pairs": 0,
+    "boundary_edges": 0,
+    "winding_conflicts": 0,
+    "duplicate_excess_faces": 0,
+    "degenerate_faces": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "euler_characteristic": -6,
+    "edge_connected_components": 1,
+    "single_closed_oriented_shell_check": true,
+    "whole_model_chord_p00_p01_p50_mm": [
+      2.054377317428589,
+      3.4872450828552246,
+      5.499340534210205
+    ]
+  },
+  "v2-mark-round": {
+    "faces": 37218,
+    "volume_cm3": 59.78792977426607,
+    "removed_mm3": 74.21298683228815,
+    "analytic_prism_volume_mm3": 74.28760785125797,
+    "delta_mm3": -0.07462101896982176,
+    "hash": "a4f0e6f4f489de06a6148a43a5273fe149f67fdb8952ac2f553b67608928bbd8",
+    "measurements": [
+      {
+        "length_mm": 2.599999814945516,
+        "width_mm": 2.6000011222348096,
+        "center_xy_error_mm": 2.895420539418929e-07,
+        "boundary_length_error_mm": 1.8505448418082437e-07,
+        "boundary_width_error_mm": 1.1222348095252244e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.498126983642578,
+          3.498347759246826
+        ]
+      },
+      {
+        "length_mm": 2.599999813250763,
+        "width_mm": 2.6000002775435895,
+        "center_xy_error_mm": 7.590647764549616e-07,
+        "boundary_length_error_mm": 1.8674923696337942e-07,
+        "boundary_width_error_mm": 2.7754358944420687e-07,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497958183288574,
+          3.498141288757324
+        ]
+      },
+      {
+        "length_mm": 2.5999999207379902,
+        "width_mm": 2.6000012079403367,
+        "center_xy_error_mm": 5.045241072659482e-07,
+        "boundary_length_error_mm": 7.926200984442744e-08,
+        "boundary_width_error_mm": 1.2079403366449526e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497767448425293,
+          3.4981398582458496
+        ]
+      },
+      {
+        "length_mm": 2.600000024282645,
+        "width_mm": 2.6000005553641277,
+        "center_xy_error_mm": 7.682378473510966e-07,
+        "boundary_length_error_mm": 2.4282644783824026e-08,
+        "boundary_width_error_mm": 5.553641275746202e-07,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497981548309326,
+          3.4980521202087402
+        ]
+      }
+    ],
+    "cgal_pairs": 0,
+    "boundary_edges": 0,
+    "winding_conflicts": 0,
+    "duplicate_excess_faces": 0,
+    "degenerate_faces": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "euler_characteristic": -6,
+    "edge_connected_components": 1,
+    "single_closed_oriented_shell_check": true,
+    "whole_model_chord_p00_p01_p50_mm": [
+      2.0543768405914307,
+      3.487281084060669,
+      5.499324321746826
+    ]
+  },
+  "v2-solid": {
+    "faces": 570078,
+    "volume_cm3": 573.7284462173275,
+    "removed_mm3": 176.07564976019785,
+    "analytic_prism_volume_mm3": 176.149367851258,
+    "delta_mm3": -0.07371809106015803,
+    "hash": "1942adaef95ce24f71b80e143deb2fe90e9f5ed9f0efc0b3539e8ad2648ffa56",
+    "measurements": [
+      {
+        "length_mm": 5.399999782558541,
+        "width_mm": 2.6000017009580656,
+        "center_xy_error_mm": 8.22106619030753e-09,
+        "boundary_length_error_mm": 2.1744145950464144e-07,
+        "boundary_width_error_mm": 1.7009580655091838e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4979896545410156,
+          3.4981508255004883
+        ]
+      },
+      {
+        "length_mm": 5.400000827408438,
+        "width_mm": 2.600000575869302,
+        "center_xy_error_mm": 5.779740487801537e-07,
+        "boundary_length_error_mm": 8.274084377646318e-07,
+        "boundary_width_error_mm": 5.758693020219141e-07,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4978318214416504,
+          3.498025417327881
+        ]
+      },
+      {
+        "length_mm": 5.400000346447679,
+        "width_mm": 2.600001868012592,
+        "center_xy_error_mm": 1.0032442781204323e-07,
+        "boundary_length_error_mm": 3.46447678545303e-07,
+        "boundary_width_error_mm": 1.868012591721424e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4979939460754395,
+          3.4982142448425293
+        ]
+      },
+      {
+        "length_mm": 5.399999657700739,
+        "width_mm": 2.600001458917027,
+        "center_xy_error_mm": 3.9333589504130565e-07,
+        "boundary_length_error_mm": 3.4229926093587437e-07,
+        "boundary_width_error_mm": 1.458917026742057e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497939109802246,
+          3.498037338256836
+        ]
+      }
+    ],
+    "cgal_pairs": 0,
+    "boundary_edges": 0,
+    "winding_conflicts": 0,
+    "duplicate_excess_faces": 0,
+    "degenerate_faces": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "euler_characteristic": -144,
+    "edge_connected_components": 1,
+    "single_closed_oriented_shell_check": true,
+    "whole_model_chord_p00_p01_p50_mm": [
+      0.3931124210357666,
+      3.4979312419891357,
+      3.499976873397827
+    ]
+  },
+  "v2-solid-round": {
+    "faces": 569986,
+    "volume_cm3": 573.830309457518,
+    "removed_mm3": 74.21240956976544,
+    "analytic_prism_volume_mm3": 74.28760785125797,
+    "delta_mm3": -0.07519828149253271,
+    "hash": "c7dab93fa20d96907536add1f5c99e5ee224df9ba76832eed512aff7530e73be",
+    "measurements": [
+      {
+        "length_mm": 2.600001098409815,
+        "width_mm": 2.6000015573517774,
+        "center_xy_error_mm": 7.784528494753677e-08,
+        "boundary_length_error_mm": 1.0984098151034516e-06,
+        "boundary_width_error_mm": 1.5573517773148637e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.49802303314209,
+          3.4981374740600586
+        ]
+      },
+      {
+        "length_mm": 2.6000002678369567,
+        "width_mm": 2.600000407729506,
+        "center_xy_error_mm": 7.203839505220639e-07,
+        "boundary_length_error_mm": 2.6783695661336537e-07,
+        "boundary_width_error_mm": 4.0772950571366096e-07,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497929573059082,
+          3.498006820678711
+        ]
+      },
+      {
+        "length_mm": 2.6000003985809776,
+        "width_mm": 2.600000505680294,
+        "center_xy_error_mm": 3.538525837527185e-07,
+        "boundary_length_error_mm": 3.985809775564064e-07,
+        "boundary_width_error_mm": 5.05680294082822e-07,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.498091220855713,
+          3.4982118606567383
+        ]
+      },
+      {
+        "length_mm": 2.600000322009432,
+        "width_mm": 2.6000002325137643,
+        "center_xy_error_mm": 5.667039575797735e-07,
+        "boundary_length_error_mm": 3.220094320077749e-07,
+        "boundary_width_error_mm": 2.3251376424227033e-07,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4979634284973145,
+          3.4980287551879883
+        ]
+      }
+    ],
+    "cgal_pairs": 0,
+    "boundary_edges": 0,
+    "winding_conflicts": 0,
+    "duplicate_excess_faces": 0,
+    "degenerate_faces": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "euler_characteristic": -144,
+    "edge_connected_components": 1,
+    "single_closed_oriented_shell_check": true,
+    "whole_model_chord_p00_p01_p50_mm": [
+      0.3931095004081726,
+      3.497931480407715,
+      3.499976873397827
+    ]
+  },
+  "v3-back-blank": {
+    "faces": 584950,
+    "volume_cm3": 574.2940424904691,
+    "removed_mm3": 176.07564978604205,
+    "analytic_prism_volume_mm3": 176.149367851258,
+    "delta_mm3": -0.07371806521595659,
+    "hash": "f40ccf12396d93ae6c38d568cd872fee27e873fa77f26bee1c6c27cfa3dec9ff",
+    "measurements": [
+      {
+        "length_mm": 5.399999782558541,
+        "width_mm": 2.6000017009580656,
+        "center_xy_error_mm": 8.22106619030753e-09,
+        "boundary_length_error_mm": 2.1744145950464144e-07,
+        "boundary_width_error_mm": 1.7009580655091838e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4979896545410156,
+          3.4981508255004883
+        ]
+      },
+      {
+        "length_mm": 5.400000827408438,
+        "width_mm": 2.600000575869302,
+        "center_xy_error_mm": 5.779740487801537e-07,
+        "boundary_length_error_mm": 8.274084377646318e-07,
+        "boundary_width_error_mm": 5.758693020219141e-07,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4978318214416504,
+          3.498025417327881
+        ]
+      },
+      {
+        "length_mm": 5.400000346447679,
+        "width_mm": 2.600001868012592,
+        "center_xy_error_mm": 1.0032442781204323e-07,
+        "boundary_length_error_mm": 3.46447678545303e-07,
+        "boundary_width_error_mm": 1.868012591721424e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.4979939460754395,
+          3.4982142448425293
+        ]
+      },
+      {
+        "length_mm": 5.399999657700739,
+        "width_mm": 2.600001458917027,
+        "center_xy_error_mm": 3.9333589504130565e-07,
+        "boundary_length_error_mm": 3.4229926093587437e-07,
+        "boundary_width_error_mm": 1.458917026742057e-06,
+        "inside_pass_rays": 2174,
+        "blocked": 0,
+        "outside_support_rays": 724,
+        "rim_chord_min_max_mm": [
+          3.497939109802246,
+          3.498037338256836
+        ]
+      }
+    ],
+    "cgal_pairs": 0,
+    "boundary_edges": 0,
+    "winding_conflicts": 0,
+    "duplicate_excess_faces": 0,
+    "degenerate_faces": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "euler_characteristic": -144,
+    "edge_connected_components": 1,
+    "single_closed_oriented_shell_check": true,
+    "whole_model_chord_p00_p01_p50_mm": [
+      0.2753515839576721,
+      3.497962713241577,
+      3.4999771118164062
+    ]
+  }
+}

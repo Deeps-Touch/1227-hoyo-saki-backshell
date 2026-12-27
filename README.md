@@ -1,6 +1,22 @@
 # 河妖 · Kigurumi 后壳
 
-## 十版对比与试制选择
+## 从其他款后壳开始
+
+[填写一个新项目](https://deeps-touch.github.io/splat-atlas/records/hoyo-backshell/prepare.html)　·　[完整提示词](prompts/hoyo-master.txt)　·　[参考库](prompts/hoyo-07-resources.txt)　·　[公开脱敏对话](prompts/hoyo-transcript.txt)　·　[分类工程资料](https://deeps-touch.github.io/splat-atlas/#docs/hoyo-backshell-v21?doc=hoyo-master)
+
+也可下载 docs/prepare.html，双击打开后在本机填写 18 项项目卡，生成完整或单阶段的委托。手册中用河妖的数字作示例，其他实物须重新标定和试配。
+
+## ★ v2.1 精修版与装配孔
+
+[字牌近景](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v21?view=3)　·　[头顶凸台](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v21?view=6)　·　[新旧对照](https://deeps-touch.github.io/splat-atlas/compare/?a=v20&b=v21&view=0.000276,-0.0265,0.0435,0.000276,-0.134848,0.021662)　·　[打印件、视图及 2K60 原片](https://github.com/Deeps-Touch/splat-atlas/releases/tag/hoyo-backshell-1227-refined)
+
+「房、河、妖」保留分开的笔画与字内空隙。壳顶凸台按原轮廓加密，舌片根部过渡更平顺。默认网页视频为 720p30，可切换至 1080p60。模型的后壳外形、69 个通风孔与复核版锁座保留。四槽整壳 595040 面，几何检查通过，未实际试装。
+
+- [固定孔径、位置和独立补偿](docs/装配孔.md) · [62 cm 五组导出复量](micro/audit21/draft21-audit.md) · [座面坐标](micro/holesdata/README.md)
+- [v2.1 复现](micro/README21.md) · [v2.0 凹刻初版](micro/README.md) · [七款打印壳对比](delta4/README.md) · [网页工作台](atlas/site/print)
+- 网站主仓库 [splat-atlas](https://github.com/Deeps-Touch/splat-atlas) 提供完整页面和网格资源。本站代码快照仅附实现及网格清单，大型模型、视频、厂商库使用网站仓库对应路径。复制其 print、vendor 和 mark.svg 到 atlas/site 后，运行 python atlas/offline21.py 可内嵌打印网格。
+
+## v1.0 至 v1.9 对比与试制选择
 
 [并排看首版与复核版](https://deeps-touch.github.io/splat-atlas/compare/?a=v12&b=v16)　·　[原厚与均衡的热图](https://deeps-touch.github.io/splat-atlas/compare/?a=v16&b=v18&m=heat)　·　[两版装配滑动对比](https://deeps-touch.github.io/splat-atlas/compare/?a=v11&b=v19&m=wipe)　·　[新增文件](https://github.com/Deeps-Touch/splat-atlas/releases/tag/hoyo-backshell-1227-compare)
 

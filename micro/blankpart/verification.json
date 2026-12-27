@@ -1,0 +1,113 @@
+{
+  "method": "Distances in mm sample all vertices and face centroids in both directions. They are not a strict Hausdorff bound. Single closed shell and CGAL are audited from exported STL before packing. Recut tests refer to double precision in-memory Manifold.",
+  "results": {
+    "v1-light": {
+      "pack_lossless": true,
+      "single_closed_oriented_shell": true,
+      "cgal_pairs": 0,
+      "blank_handles": 69,
+      "recut_handles": 73,
+      "blank_hash": "a2d9bcd379fca75aab33d456492d8babba6005d2b100570e8af8ff1203073ad6",
+      "source_hash": "8f89dd092c4becd9919caeba24377fe9041b4b7e8eab914397a4801b09623355",
+      "max_abs_bounds_change_mm": 0.0,
+      "pre_stl_cad_delta_mm3": 0.0,
+      "original_stl_volume_mm3": 552386.9717152318,
+      "recut_volume_mm3": 552387.0691817174,
+      "recut_volume_error_mm3": 0.0974664855748415,
+      "recut_removed_mm3": 175.95693885989022,
+      "original_to_recut": {
+        "count": 651570,
+        "p99": 2.95110562224397e-14,
+        "max": 0.0032258884661922477,
+        "n_over_01mm": 0
+      },
+      "recut_to_original": {
+        "count": 651561,
+        "p99": 2.95110562224397e-14,
+        "max": 0.002473753361260717,
+        "n_over_01mm": 0
+      }
+    },
+    "v2-light": {
+      "pack_lossless": true,
+      "single_closed_oriented_shell": true,
+      "cgal_pairs": 0,
+      "blank_handles": 69,
+      "recut_handles": 73,
+      "blank_hash": "594c40efd816a0158c0f3ce76866aea18b6d95fe47cffdb3e0f0e23888c0abe9",
+      "source_hash": "3df7b23c439741d086e00eb56059adb552fc6ccaf09ade6bf4337106573c622d",
+      "max_abs_bounds_change_mm": 0.0,
+      "pre_stl_cad_delta_mm3": 0.0,
+      "original_stl_volume_mm3": 553534.8595216126,
+      "recut_volume_mm3": 553534.9083606771,
+      "recut_volume_error_mm3": 0.048839064431376755,
+      "recut_removed_mm3": 175.9399277420016,
+      "original_to_recut": {
+        "count": 854541,
+        "p99": 2.935023183045314e-14,
+        "max": 0.0016331263965631618,
+        "n_over_01mm": 0
+      },
+      "recut_to_original": {
+        "count": 854592,
+        "p99": 2.935023183045314e-14,
+        "max": 0.0016360404397430673,
+        "n_over_01mm": 0
+      }
+    },
+    "v2-balance": {
+      "pack_lossless": true,
+      "single_closed_oriented_shell": true,
+      "cgal_pairs": 0,
+      "blank_handles": 69,
+      "recut_handles": 73,
+      "blank_hash": "f79b819d111a371dc4de384936db414a5f4d7ded8932a9812088ecc1ef035c6f",
+      "source_hash": "10454d21e16185985e04562ddb5c284b7ae17104625db7a3e355dd3eca1436a5",
+      "max_abs_bounds_change_mm": 0.0,
+      "pre_stl_cad_delta_mm3": 0.0,
+      "original_stl_volume_mm3": 562204.1313455281,
+      "recut_volume_mm3": 562204.180213331,
+      "recut_volume_error_mm3": 0.048867802950553596,
+      "recut_removed_mm3": 175.9399277420016,
+      "original_to_recut": {
+        "count": 854658,
+        "p99": 2.935023183045314e-14,
+        "max": 0.0016331263965631618,
+        "n_over_01mm": 0
+      },
+      "recut_to_original": {
+        "count": 854709,
+        "p99": 2.936450703167247e-14,
+        "max": 0.0016360404397430673,
+        "n_over_01mm": 0
+      }
+    },
+    "v3-back": {
+      "pack_lossless": true,
+      "single_closed_oriented_shell": true,
+      "cgal_pairs": 0,
+      "blank_handles": 69,
+      "recut_handles": 73,
+      "blank_hash": "bb27ba8b111df06a3772d930411f3f4939eea6a2b0aa1792cd33f6396d391cb0",
+      "source_hash": "1ca2b2d11b4c545e3cf56659b4bb0026363f6deedaea8b3870d95dafacfbfe02",
+      "max_abs_bounds_change_mm": 0.0,
+      "pre_stl_cad_delta_mm3": 0.0,
+      "original_stl_volume_mm3": 574294.1293734488,
+      "recut_volume_mm3": 574294.1782125131,
+      "recut_volume_error_mm3": 0.04883906431496143,
+      "recut_removed_mm3": 175.9399277420016,
+      "original_to_recut": {
+        "count": 876378,
+        "p99": 2.95110562224397e-14,
+        "max": 0.0016331263965631618,
+        "n_over_01mm": 0
+      },
+      "recut_to_original": {
+        "count": 876429,
+        "p99": 2.95110562224397e-14,
+        "max": 0.0016360404397430673,
+        "n_over_01mm": 0
+      }
+    }
+  }
+}

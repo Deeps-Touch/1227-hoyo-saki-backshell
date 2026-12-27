@@ -1,0 +1,450 @@
+{
+  "passed": true,
+  "unit": "mm",
+  "volumeUnit": "cm3",
+  "tests": [
+    {
+      "case": "fixed",
+      "label": "固定原扣",
+      "passed": true,
+      "zipSettingsEqual3MF": true,
+      "workOrderSHA256": "dc4922f6630aeea6a0ea724d1194d066c14f5f15e4013a427d08d85250cbff3a",
+      "equalFloat32": true,
+      "maxAbsError": {
+        "lengthWidth": 4.903917908194444e-06,
+        "pitch": 3.235694165937275e-07,
+        "along": 1.0080912371535078e-07,
+        "edge": 0.0007330220988137626,
+        "origin3D": 1.4403754305014734e-06,
+        "rimAtHole": 0.0004325063673711327,
+        "depthVariation": 7.308155845819897e-06,
+        "box": 6.4655885694264725e-06,
+        "volumeCC": 1.628514382900903e-06,
+        "profile": 0.0010105206862465188,
+        "STLvs3MF": 7.62939453125e-06
+      },
+      "extents": [
+        243.58418299788138,
+        307.65283047950874,
+        236.5547725871458
+      ],
+      "clearanceOK": false,
+      "printerSpace": [
+        256,
+        256,
+        256
+      ],
+      "margin": 3,
+      "target": {
+        "A": {
+          "length": 5.4,
+          "width": 2.6,
+          "pitch": 20.14,
+          "edge": 8.422307,
+          "dx": 0.0,
+          "dy": -0.42825289830508595
+        },
+        "B": {
+          "length": 5.4,
+          "width": 2.6,
+          "pitch": 20.46,
+          "edge": 8.517863,
+          "dx": 0.0,
+          "dy": -0.43311167796610306
+        }
+      },
+      "files": [
+        {
+          "file": "draft21-fixed.stl",
+          "sha256": "71844a6ca8d1235bdeb4142b98e01fa87e2cca6096cc3e837921863739f3061b",
+          "topology": {
+            "edges": 893361,
+            "unpaired": 0,
+            "orientationOK": true,
+            "vertices": 297643,
+            "faces": 595574,
+            "volumeCm3": 666.2916332657351,
+            "zeroArea": 0,
+            "ok": true
+          }
+        },
+        {
+          "file": "draft21-fixed.3mf",
+          "sha256": "e5facfd7cd2176f31c31c431532139998040d170069ab611579325c4b35a55b4",
+          "topology": {
+            "edges": 893361,
+            "unpaired": 0,
+            "orientationOK": true,
+            "indexed3MF": {
+              "edges": 893361,
+              "unpaired": 0,
+              "orientationOK": true
+            },
+            "vertices": 297643,
+            "faces": 595574,
+            "volumeCm3": 666.2916348942451,
+            "zeroArea": 0,
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "scaled",
+      "label": "整件等比",
+      "passed": true,
+      "zipSettingsEqual3MF": true,
+      "workOrderSHA256": "bfae4d50ce92341f68900bc1a979181ba05a42efeb1b0053552063199082cf68",
+      "equalFloat32": true,
+      "maxAbsError": {
+        "lengthWidth": 3.523862685650414e-06,
+        "pitch": 2.799734595271275e-07,
+        "along": 1.1547558642632794e-07,
+        "edge": 1.8316094401171767e-06,
+        "origin3D": 3.4202274866559375e-06,
+        "rimAtHole": 0.000661081890587667,
+        "depthVariation": 3.661437604329798e-06,
+        "box": 6.4655885694264725e-06,
+        "volumeCC": 2.4784534389254986e-06,
+        "profile": 0.0029347444535812173,
+        "STLvs3MF": 7.62939453125e-06
+      },
+      "extents": [
+        243.58418299788138,
+        307.65283047950874,
+        236.5547725871458
+      ],
+      "clearanceOK": false,
+      "printerSpace": [
+        256,
+        256,
+        256
+      ],
+      "margin": 3,
+      "target": {
+        "A": {
+          "length": 5.674576271186441,
+          "width": 2.732203389830509,
+          "pitch": 21.164067796610173,
+          "edge": 8.850559898305086,
+          "dx": 0.0,
+          "dy": 0.0
+        },
+        "B": {
+          "length": 5.674576271186441,
+          "width": 2.732203389830509,
+          "pitch": 21.50033898305085,
+          "edge": 8.950974677966103,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      },
+      "files": [
+        {
+          "file": "draft21-scaled.stl",
+          "sha256": "167494f7c7b9c478a7c09b4e0d62f4d53fce6664c623994e3e772b05b3c17b32",
+          "topology": {
+            "edges": 892560,
+            "unpaired": 0,
+            "orientationOK": true,
+            "vertices": 297376,
+            "faces": 595040,
+            "volumeCm3": 666.2724385984131,
+            "zeroArea": 0,
+            "ok": true
+          }
+        },
+        {
+          "file": "draft21-scaled.3mf",
+          "sha256": "484b98612d2a88746c56f20b5d478ac3f98e12efa84130cecd02179982f31c1a",
+          "topology": {
+            "edges": 892560,
+            "unpaired": 0,
+            "orientationOK": true,
+            "indexed3MF": {
+              "edges": 892560,
+              "unpaired": 0,
+              "orientationOK": true
+            },
+            "vertices": 297376,
+            "faces": 595040,
+            "volumeCm3": 666.2724410768666,
+            "zeroArea": 0,
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "custom",
+      "label": "自定长槽",
+      "passed": true,
+      "zipSettingsEqual3MF": true,
+      "workOrderSHA256": "0f64e3855381be0150746a3e51884f3d127e8906649e768bb21d938a74f5d6d2",
+      "equalFloat32": true,
+      "maxAbsError": {
+        "lengthWidth": 9.690580965227014e-06,
+        "pitch": 3.6570206773944847e-07,
+        "along": 2.824722322714024e-07,
+        "edge": 0.000733347550815111,
+        "origin3D": 4.020017142725458e-06,
+        "rimAtHole": 0.0004048419451194718,
+        "depthVariation": 4.822851996433286e-06,
+        "box": 6.4655885694264725e-06,
+        "volumeCC": 1.743686539157352e-06,
+        "profile": 0.0011292796580213427,
+        "STLvs3MF": 7.62939453125e-06
+      },
+      "extents": [
+        243.58418299788138,
+        307.65283047950874,
+        236.5547725871458
+      ],
+      "clearanceOK": false,
+      "printerSpace": [
+        256,
+        256,
+        256
+      ],
+      "margin": 3,
+      "target": {
+        "A": {
+          "length": 5.75,
+          "width": 2.9,
+          "pitch": 20.1,
+          "edge": 8.722307,
+          "dx": 0.25,
+          "dy": -0.12825289830508524
+        },
+        "B": {
+          "length": 5.75,
+          "width": 2.9,
+          "pitch": 20.33,
+          "edge": 8.5,
+          "dx": -0.1,
+          "dy": -0.45097467796610324
+        }
+      },
+      "files": [
+        {
+          "file": "draft21-custom.stl",
+          "sha256": "daf17f4b3c1ada46ce72b78efc2f1b07c70a1939fa00843323028960a6ef39eb",
+          "topology": {
+            "edges": 893463,
+            "unpaired": 0,
+            "orientationOK": true,
+            "vertices": 297677,
+            "faces": 595642,
+            "volumeCm3": 666.2581149332399,
+            "zeroArea": 0,
+            "ok": true
+          }
+        },
+        {
+          "file": "draft21-custom.3mf",
+          "sha256": "600e890cce6259d6bd6ed0f835ee799a3c71a416664b9c418edeaafc0eec1bc2",
+          "topology": {
+            "edges": 893463,
+            "unpaired": 0,
+            "orientationOK": true,
+            "indexed3MF": {
+              "edges": 893463,
+              "unpaired": 0,
+              "orientationOK": true
+            },
+            "vertices": 297677,
+            "faces": 595642,
+            "volumeCm3": 666.2581166769247,
+            "zeroArea": 0,
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "circle",
+      "label": "自定圆孔",
+      "passed": true,
+      "zipSettingsEqual3MF": true,
+      "workOrderSHA256": "1d2b8b6c73287689f591e82214d0f2c6cbceeae0b15e3dadb7cc33fa26eb1858",
+      "equalFloat32": true,
+      "maxAbsError": {
+        "lengthWidth": 8.961644683669334e-06,
+        "pitch": 3.72582004359856e-07,
+        "along": 2.5441121956348844e-07,
+        "edge": 0.0007336209303989705,
+        "origin3D": 3.2908925996687783e-06,
+        "rimAtHole": 0.0004056010252462272,
+        "depthVariation": 4.391587899998939e-06,
+        "box": 6.4655885694264725e-06,
+        "volumeCC": 1.55073450969212e-06,
+        "profile": 0.0011288869094125964,
+        "STLvs3MF": 7.62939453125e-06
+      },
+      "extents": [
+        243.58418299788138,
+        307.65283047950874,
+        236.5547725871458
+      ],
+      "clearanceOK": false,
+      "printerSpace": [
+        256,
+        256,
+        256
+      ],
+      "margin": 3,
+      "target": {
+        "A": {
+          "length": 2.9,
+          "width": 2.9,
+          "pitch": 20.1,
+          "edge": 8.722307,
+          "dx": 0.25,
+          "dy": -0.12825289830508524
+        },
+        "B": {
+          "length": 2.9,
+          "width": 2.9,
+          "pitch": 20.33,
+          "edge": 8.5,
+          "dx": -0.1,
+          "dy": -0.45097467796610324
+        }
+      },
+      "files": [
+        {
+          "file": "draft21-circle.stl",
+          "sha256": "f58c721f94b93b0dc83d527b298dcf764dd86198e6b1023008e67e69d8e8b239",
+          "topology": {
+            "edges": 893337,
+            "unpaired": 0,
+            "orientationOK": true,
+            "vertices": 297635,
+            "faces": 595558,
+            "volumeCm3": 666.3796412900518,
+            "zeroArea": 0,
+            "ok": true
+          }
+        },
+        {
+          "file": "draft21-circle.3mf",
+          "sha256": "130df387330595a07bde44e3692951f7293d3ec8e0feb67bfda5a21a0d57a855",
+          "topology": {
+            "edges": 893337,
+            "unpaired": 0,
+            "orientationOK": true,
+            "indexed3MF": {
+              "edges": 893337,
+              "unpaired": 0,
+              "orientationOK": true
+            },
+            "vertices": 297635,
+            "faces": 595558,
+            "volumeCm3": 666.3796428407815,
+            "zeroArea": 0,
+            "ok": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "strip",
+      "label": "圆孔试条",
+      "passed": true,
+      "zipSettingsEqual3MF": true,
+      "workOrderSHA256": "425cbb8cb774c802347348f48262f7faeda2040fa1726dac8ea7632d1af3aba0",
+      "equalFloat32": true,
+      "maxAbsError": {
+        "lengthWidth": 9.475692662075375e-06,
+        "pitch": 4.345959006002431e-07,
+        "along": 2.0020495838934949e-07,
+        "edge": 0.0015726626594982918,
+        "origin3D": 1.7889700671970356e-06,
+        "rimAtHole": 0.0004054640431334633,
+        "depthVariation": 5.5711865565299945e-06,
+        "box": 7.144475375753245e-06,
+        "volumeCC": 6.256467486309703e-07,
+        "profile": 0.00112467627905799,
+        "STLvs3MF": 7.62939453125e-06
+      },
+      "extents": [
+        243.58244323730472,
+        51.49236523903023,
+        183.61745501372775
+      ],
+      "clearanceOK": true,
+      "printerSpace": [
+        256,
+        256,
+        256
+      ],
+      "margin": 3,
+      "target": {
+        "A": {
+          "length": 2.9,
+          "width": 2.9,
+          "pitch": 20.1,
+          "edge": 8.722307,
+          "dx": 0.25,
+          "dy": -0.12825289830508524
+        },
+        "B": {
+          "length": 2.9,
+          "width": 2.9,
+          "pitch": 20.33,
+          "edge": 8.5,
+          "dx": -0.1,
+          "dy": -0.45097467796610324
+        }
+      },
+      "files": [
+        {
+          "file": "draft21-strip.stl",
+          "sha256": "175c3f4367ca1cd0414284355a09f160c14d5bef8e8ca6b3c3aa7e4f0e3c137e",
+          "topology": {
+            "edges": 55836,
+            "unpaired": 0,
+            "orientationOK": true,
+            "vertices": 18606,
+            "faces": 37224,
+            "volumeCm3": 69.36881744227325,
+            "zeroArea": 0,
+            "ok": true
+          }
+        },
+        {
+          "file": "draft21-strip.3mf",
+          "sha256": "2e1e70d287053b84ec1e2eb17503417bbecc80edc237481ff8e2637671d8b7c8",
+          "topology": {
+            "edges": 55836,
+            "unpaired": 0,
+            "orientationOK": true,
+            "indexed3MF": {
+              "edges": 55836,
+              "unpaired": 0,
+              "orientationOK": true
+            },
+            "vertices": 18606,
+            "faces": 37224,
+            "volumeCm3": 69.36881806792059,
+            "zeroArea": 0,
+            "ok": true
+          }
+        }
+      ]
+    }
+  ],
+  "maxAbsError": {
+    "lengthWidth": 9.690580965227014e-06,
+    "pitch": 4.345959006002431e-07,
+    "along": 2.824722322714024e-07,
+    "edge": 0.0015726626594982918,
+    "origin3D": 4.020017142725458e-06,
+    "rimAtHole": 0.000661081890587667,
+    "depthVariation": 7.308155845819897e-06,
+    "box": 7.144475375753245e-06,
+    "volumeCC": 2.4784534389254986e-06,
+    "profile": 0.0029347444535812173,
+    "STLvs3MF": 7.62939453125e-06
+  }
+}

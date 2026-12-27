@@ -1,0 +1,10 @@
+const {chromium}=require('playwright'),assert=require('assert');
+(async()=>{const live=process.argv.includes('live'),v=process.argv.includes('new')?'21':'20',b=await chromium.launch({channel:'msedge',headless:true,args:['--disable-quic','--ignore-gpu-blocklist']});
+try{const p=await b.newPage({viewport:{width:390,height:844}});const requests=[],errors=[];
+p.on('request',r=>{if(r.url().includes('.mp4'))requests.push(r.url().split('/').pop())});
+p.on('pageerror',e=>errors.push(e.message));p.setDefaultTimeout(live?90000:27000);
+const url=(live?'https://deeps-touch.github.io/splat-atlas/':'http://127.0.0.1:19287/')+'#work/hoyo-backshell-v'+v+'?view=3';
+await p.goto(url);await p.locator('#movie').waitFor();await p.screenshot({path:'micro/exports/web'+v+'-badge.jpg'});await p.click('#movie');
+const loaded=async(w)=>{await p.waitForFunction(w=>{const x=document.querySelector('#stage video');return x?.readyState>=2&&x.videoWidth===w},w);return p.locator('#stage video').evaluate(x=>[x.videoWidth,x.videoHeight,x.currentTime,x.paused,x.duration])};
+console.log('first',await loaded(1280),requests);assert(!requests.includes('preview.mp4'));await p.locator('#stage video').evaluate(x=>{x.pause();x.currentTime=48.2});await p.waitForFunction(()=>!document.querySelector('#stage video').seeking);await p.waitForTimeout(350);console.log(await loaded(1280),await p.locator('#bottom').boundingBox());await p.screenshot({path:'micro/exports/web'+v+'-small.jpg'});
+await p.selectOption('#movieResolution','1080');const q=await loaded(1920);console.log('HD',q,requests);assert(q[3]&&Math.abs(q[2]-48.2)<.08);await p.locator('#stage video').evaluate(x=>x.play());await p.selectOption('#movieResolution','720');await loaded(1280);await p.waitForFunction(()=>!document.querySelector('#stage video').paused&&document.querySelector('#stage video').currentTime>48.25);await p.click('#retry');await p.locator('#movie').waitFor();assert(!errors.length);console.log('PASS',v)}finally{await b.close()}})().catch(e=>{console.error(e);process.exitCode=1})
