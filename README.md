@@ -6,7 +6,13 @@
 
 也可下载 docs/prepare.html，双击打开后在本机填写 18 项项目卡，生成完整或单阶段的委托。按「手动测量」「AI 可分析」「你来提供」筛选字段，或下载[空白测量单](docs/measurement-sheet.txt)。案例和自己的草稿分开，关闭前请下载。案例中的口沿外跨来自尺照估读，槽孔是模型设计值，其他实物须重新标定和试配。
 
-## ★ v2.1 精修版与装配孔
+## ★ v2.2 字形精修
+
+[三版字牌与工作报告](https://deeps-touch.github.io/splat-atlas/#docs/hoyo-backshell-v22?doc=hoyo-report) · [新版字牌近景](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v22?view=3) · [打印件和影像](https://github.com/Deeps-Touch/splat-atlas/releases/tag/hoyo-backshell-1227-lettering-refined) · [复现与审计](micro/README22.md)
+
+按实拍收低「房」字的顶点，收紧女旁，略加厚「河妖」。实际打印网格三层均保持 4、5、2 个独立刻区。字牌试片与双锁试条仍需实物验证。
+
+## v2.1 精修版与装配孔
 
 [字牌近景](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v21?view=3)　·　[头顶凸台](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v21?view=6)　·　[新旧对照](https://deeps-touch.github.io/splat-atlas/compare/?a=v20&b=v21&view=0.000276,-0.0265,0.0435,0.000276,-0.134848,0.021662)　·　[打印件、视图及 2K60 原片](https://github.com/Deeps-Touch/splat-atlas/releases/tag/hoyo-backshell-1227-refined)
 

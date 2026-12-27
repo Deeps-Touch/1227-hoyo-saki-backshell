@@ -1,0 +1,811 @@
+{
+  "tag": "v2.2",
+  "ok": true,
+  "parts": {
+    "back": {
+      "stl_sha256": "c35fb9667a803836dc3e42f9bdb1593a715cd2f68e1b663323afb03fa6db40b7",
+      "photo_stl_sha256": "a7c238d65851946d9a27ee630bc482c478288b5a4dce32fd967daec16e33fa10",
+      "photo_max_mm": 1.6884333895652487e-05,
+      "triangles": 597206,
+      "vertices": 298459,
+      "genus": 73,
+      "components": 1,
+      "cgal_pairs": 0,
+      "euler": -144,
+      "volume_cm3": 574.1498563391166,
+      "extents_mm": [
+        231.7978515625,
+        292.7664031982422,
+        225.10857391357422
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_conflicts": 0,
+      "degenerate_faces": 0,
+      "duplicate_excess_faces": 0,
+      "thickness": {
+        "valid_faces": 531377,
+        "area_coverage": 0.9140463701362957,
+        "flagged_faces": 1476,
+        "flagged_area_mm2": 248.02657211293928,
+        "flag_below_mm": 2.5,
+        "area_weighted_quantiles_mm": {
+          "p00": 0.27535080909729004,
+          "p01": 3.4979355335235596,
+          "p05": 3.499361038208008,
+          "p10": 3.4997801780700684,
+          "p25": 3.4999425411224365,
+          "p50": 3.4999773502349854,
+          "p75": 5.499746799468994,
+          "p90": 5.499976634979248,
+          "p95": 5.534063816070557,
+          "p99": 7.350016117095947,
+          "p100": 11.927743911743164
+        },
+        "min_face0": 590453
+      },
+      "mf3_sha256": "62cbd2b43e72169b3015954033befe6ae8dfe9ce84fd6d1729963759936f313b",
+      "mf3_unit": "millimeter",
+      "mf3_geometry_equal": true,
+      "lettering": {
+        "房": {
+          "expected": 4,
+          "sections": {
+            "0.12": {
+              "count": 4,
+              "island_areas_mm2": [
+                0.2992,
+                0.36000000000000004,
+                4.8324,
+                6.5388
+              ],
+              "tiny_excluded": 0
+            },
+            "0.55": {
+              "count": 4,
+              "island_areas_mm2": [
+                0.26280000000000003,
+                0.32320000000000004,
+                4.534,
+                6.1612
+              ],
+              "tiny_excluded": 0
+            },
+            "1.03": {
+              "count": 4,
+              "island_areas_mm2": [
+                0.23240000000000002,
+                0.2832,
+                4.222,
+                5.7452000000000005
+              ],
+              "tiny_excluded": 0
+            }
+          },
+          "min_projected_gap_mm": 0.30194372779338957,
+          "cut_depth_mm": [
+            0.500001930128251,
+            0.846958938030137,
+            1.1194579002769527,
+            1.1199611211570812,
+            1.1211319062011649
+          ],
+          "residual_z_span_mm": [
+            5.3775482177734375,
+            5.386001110076904,
+            5.410932540893555,
+            5.6784467697143555,
+            6.048443794250488
+          ],
+          "deep_samples": 28431
+        },
+        "河": {
+          "expected": 5,
+          "sections": {
+            "0.12": {
+              "count": 5,
+              "island_areas_mm2": [
+                1.4412,
+                1.4848000000000001,
+                3.1032,
+                7.0732,
+                12.6712
+              ],
+              "tiny_excluded": 0
+            },
+            "0.55": {
+              "count": 5,
+              "island_areas_mm2": [
+                1.3672,
+                1.4144,
+                2.9876,
+                6.808400000000001,
+                12.266
+              ],
+              "tiny_excluded": 0
+            },
+            "1.03": {
+              "count": 5,
+              "island_areas_mm2": [
+                1.2916,
+                1.336,
+                2.8568000000000002,
+                6.5156,
+                11.820400000000001
+              ],
+              "tiny_excluded": 0
+            }
+          },
+          "min_projected_gap_mm": 0.354179289409993,
+          "cut_depth_mm": [
+            0.5001899551161246,
+            1.079752135053347,
+            1.1183761794966653,
+            1.1197152229940857,
+            1.120850361275255
+          ],
+          "residual_z_span_mm": [
+            5.380840301513672,
+            5.396606922149658,
+            5.436678886413574,
+            5.4969987869262695,
+            6.098996162414551
+          ],
+          "deep_samples": 62396
+        },
+        "妖": {
+          "expected": 2,
+          "sections": {
+            "0.12": {
+              "count": 2,
+              "island_areas_mm2": [
+                13.122,
+                16.5756
+              ],
+              "tiny_excluded": 0
+            },
+            "0.55": {
+              "count": 2,
+              "island_areas_mm2": [
+                12.6516,
+                16.0612
+              ],
+              "tiny_excluded": 0
+            },
+            "1.03": {
+              "count": 2,
+              "island_areas_mm2": [
+                12.143600000000001,
+                15.512400000000001
+              ],
+              "tiny_excluded": 0
+            }
+          },
+          "min_projected_gap_mm": 0.33106021497271165,
+          "cut_depth_mm": [
+            0.5000479395239346,
+            1.089114436374438,
+            1.1188738783452479,
+            1.1198043781254652,
+            1.120937870169687
+          ],
+          "residual_z_span_mm": [
+            5.489284515380859,
+            5.5099376201629635,
+            5.590545177459717,
+            5.6796080589294435,
+            6.287717819213867
+          ],
+          "deep_samples": 72148
+        }
+      },
+      "openings": {
+        "vents": 69,
+        "vent_rays": 8349,
+        "blocked": 0,
+        "seats": {
+          "A": {
+            "pitch_mm": 20.14,
+            "samples": 9242,
+            "open_count": 9242
+          },
+          "B": {
+            "pitch_mm": 20.46,
+            "samples": 9242,
+            "open_count": 9242
+          }
+        }
+      },
+      "vs_v21": {
+        "new_to_old": {
+          "changed_inside": 3552,
+          "changed_outside": 23,
+          "outside_max_sample_to_surface_mm": 0.01394661450302534,
+          "off_plate_max_mm": 0.0
+        },
+        "old_to_new": {
+          "changed_inside": 2467,
+          "changed_outside": 25,
+          "outside_max_sample_to_surface_mm": 0.04599108300070696,
+          "off_plate_max_mm": 0.0
+        },
+        "bounds_max_change_mm": 0.0,
+        "volume_change_mm3": -9.989234738517553
+      }
+    },
+    "badge": {
+      "stl_sha256": "88f938795147c9a33fea816d9553b6564c66905ab4cb5c658542cfbdee95353f",
+      "photo_stl_sha256": "027f3069641b6fe3249881b6b1aa9868c7298ade1f3cb633dda130b8782cc330",
+      "photo_max_mm": 1.1222831692891028e-05,
+      "triangles": 38566,
+      "vertices": 19285,
+      "genus": 0,
+      "components": 1,
+      "cgal_pairs": 0,
+      "euler": 2,
+      "volume_cm3": 23.871919006178405,
+      "extents_mm": [
+        91.49000549316406,
+        23.537124633789062,
+        47.18780297040939
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_conflicts": 0,
+      "degenerate_faces": 0,
+      "duplicate_excess_faces": 0,
+      "thickness": {
+        "valid_faces": 21191,
+        "area_coverage": 0.7771546384498756,
+        "flagged_faces": 1391,
+        "flagged_area_mm2": 248.73187534790725,
+        "flag_below_mm": 2.5,
+        "area_weighted_quantiles_mm": {
+          "p00": 0.27535194158554077,
+          "p01": 1.4567983150482178,
+          "p05": 3.4992756843566895,
+          "p10": 3.5001437664031982,
+          "p25": 5.362791061401367,
+          "p50": 6.454742908477783,
+          "p75": 6.625601768493652,
+          "p90": 6.725167274475098,
+          "p95": 6.748965263366699,
+          "p99": 6.79214334487915,
+          "p100": 11.977461814880371
+        },
+        "min_face0": 32533
+      },
+      "mf3_sha256": "d6f05007f05e3a7176391a649f700fed97ed2501641ffbd761176b604755000f",
+      "mf3_unit": "millimeter",
+      "mf3_geometry_equal": true,
+      "lettering": {
+        "房": {
+          "expected": 4,
+          "sections": {
+            "0.12": {
+              "count": 4,
+              "island_areas_mm2": [
+                0.2984,
+                0.35960000000000003,
+                4.8312,
+                6.5388
+              ],
+              "tiny_excluded": 0
+            },
+            "0.55": {
+              "count": 4,
+              "island_areas_mm2": [
+                0.26280000000000003,
+                0.32280000000000003,
+                4.53,
+                6.1608
+              ],
+              "tiny_excluded": 0
+            },
+            "1.03": {
+              "count": 4,
+              "island_areas_mm2": [
+                0.2316,
+                0.2812,
+                4.2184,
+                5.744400000000001
+              ],
+              "tiny_excluded": 0
+            }
+          },
+          "min_projected_gap_mm": 0.30194372779338957,
+          "cut_depth_mm": [
+            0.500001930128251,
+            0.8467105473660513,
+            1.119461164916683,
+            1.1199809217457366,
+            1.1222825721646394
+          ],
+          "residual_z_span_mm": [
+            5.377002716064453,
+            5.385127592086792,
+            5.411877155303955,
+            5.6770837783813475,
+            6.049783706665039
+          ],
+          "deep_samples": 28412
+        },
+        "河": {
+          "expected": 5,
+          "sections": {
+            "0.12": {
+              "count": 5,
+              "island_areas_mm2": [
+                1.4408,
+                1.484,
+                3.1020000000000003,
+                7.0704,
+                12.6692
+              ],
+              "tiny_excluded": 0
+            },
+            "0.55": {
+              "count": 5,
+              "island_areas_mm2": [
+                1.3672,
+                1.4140000000000001,
+                2.9872,
+                6.8072,
+                12.2652
+              ],
+              "tiny_excluded": 0
+            },
+            "1.03": {
+              "count": 5,
+              "island_areas_mm2": [
+                1.2904,
+                1.3356000000000001,
+                2.8564000000000003,
+                6.5156,
+                11.818000000000001
+              ],
+              "tiny_excluded": 0
+            }
+          },
+          "min_projected_gap_mm": 0.354179289409993,
+          "cut_depth_mm": [
+            0.5001899551161246,
+            1.0806032999371566,
+            1.1183719059184594,
+            1.119715408669096,
+            1.121498220898749
+          ],
+          "residual_z_span_mm": [
+            5.379741668701172,
+            5.396883153915406,
+            5.4368438720703125,
+            5.496912336349487,
+            6.098996162414551
+          ],
+          "deep_samples": 62378
+        },
+        "妖": {
+          "expected": 2,
+          "sections": {
+            "0.12": {
+              "count": 2,
+              "island_areas_mm2": [
+                13.1196,
+                16.5748
+              ],
+              "tiny_excluded": 0
+            },
+            "0.55": {
+              "count": 2,
+              "island_areas_mm2": [
+                12.6472,
+                16.0704
+              ],
+              "tiny_excluded": 0
+            },
+            "1.03": {
+              "count": 2,
+              "island_areas_mm2": [
+                12.140400000000001,
+                15.508000000000001
+              ],
+              "tiny_excluded": 0
+            }
+          },
+          "min_projected_gap_mm": 0.33106021497271165,
+          "cut_depth_mm": [
+            0.5000020083755861,
+            1.089136253072446,
+            1.118876371077238,
+            1.1198087275521111,
+            1.1216207743100466
+          ],
+          "residual_z_span_mm": [
+            5.489284515380859,
+            5.50993709564209,
+            5.590546607971191,
+            5.679672431945801,
+            6.301703453063965
+          ],
+          "deep_samples": 72137
+        }
+      },
+      "depth_delta_vs_back_mm": [
+        0.0,
+        0.0,
+        7.82012939453125e-05,
+        0.0011425018310546875,
+        0.07085227966308594
+      ],
+      "section_iou_vs_back": {
+        "0.12": 0.9995730690175746,
+        "0.55": 0.9995160391470557,
+        "1.03": 0.9996295509063857
+      },
+      "vs_v21": {
+        "new_to_old": {
+          "changed_inside": 3351,
+          "changed_outside": 38,
+          "outside_max_sample_to_surface_mm": 0.01394661450302534,
+          "off_plate_max_mm": 0.0
+        },
+        "old_to_new": {
+          "changed_inside": 2357,
+          "changed_outside": 36,
+          "outside_max_sample_to_surface_mm": 0.04599108300070696,
+          "off_plate_max_mm": 0.0
+        },
+        "bounds_max_change_mm": 0.0,
+        "volume_change_mm3": -9.997791925339698
+      }
+    },
+    "solid": {
+      "stl_sha256": "e5947ea03c5136571906401c48e49dbe8de83aaf5b73cb47f84b7d1e334bdbdc",
+      "photo_stl_sha256": "7e86a9371539f7022929f21c34351156103955b466ad627d810e8f4958cb854c",
+      "photo_max_mm": 1.6884333895652487e-05,
+      "triangles": 596300,
+      "vertices": 298014,
+      "genus": 69,
+      "components": 1,
+      "cgal_pairs": 0,
+      "euler": -136,
+      "volume_cm3": 574.3258451059231,
+      "extents_mm": [
+        231.7978515625,
+        292.7664031982422,
+        225.10857391357422
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "winding_conflicts": 0,
+      "degenerate_faces": 0,
+      "duplicate_excess_faces": 0,
+      "thickness": {
+        "valid_faces": 530684,
+        "area_coverage": 0.9142694558492789,
+        "flagged_faces": 1476,
+        "flagged_area_mm2": 248.02657211293928,
+        "flag_below_mm": 2.5,
+        "area_weighted_quantiles_mm": {
+          "p00": 0.2753518521785736,
+          "p01": 3.4979875087738037,
+          "p05": 3.499356269836426,
+          "p10": 3.4997780323028564,
+          "p25": 3.4999425411224365,
+          "p50": 3.4999773502349854,
+          "p75": 5.499739646911621,
+          "p90": 5.49997615814209,
+          "p95": 5.527313709259033,
+          "p99": 7.349913597106934,
+          "p100": 11.927743911743164
+        },
+        "min_face0": 589747
+      },
+      "lettering": {
+        "房": {
+          "expected": 4,
+          "sections": {
+            "0.12": {
+              "count": 4,
+              "island_areas_mm2": [
+                0.2992,
+                0.36000000000000004,
+                4.8324,
+                6.5388
+              ],
+              "tiny_excluded": 0
+            },
+            "0.55": {
+              "count": 4,
+              "island_areas_mm2": [
+                0.26280000000000003,
+                0.32320000000000004,
+                4.534,
+                6.1612
+              ],
+              "tiny_excluded": 0
+            },
+            "1.03": {
+              "count": 4,
+              "island_areas_mm2": [
+                0.23240000000000002,
+                0.2832,
+                4.222,
+                5.7452000000000005
+              ],
+              "tiny_excluded": 0
+            }
+          },
+          "min_projected_gap_mm": 0.30194372779338957,
+          "cut_depth_mm": [
+            0.500001930128251,
+            0.846958938030137,
+            1.1194582219271845,
+            1.1199610507392308,
+            1.1211319062011649
+          ],
+          "residual_z_span_mm": [
+            5.3775482177734375,
+            5.386001110076904,
+            5.410932540893555,
+            5.6784467697143555,
+            6.048443794250488
+          ],
+          "deep_samples": 28431
+        },
+        "河": {
+          "expected": 5,
+          "sections": {
+            "0.12": {
+              "count": 5,
+              "island_areas_mm2": [
+                1.4412,
+                1.4848000000000001,
+                3.1032,
+                7.0732,
+                12.6712
+              ],
+              "tiny_excluded": 0
+            },
+            "0.55": {
+              "count": 5,
+              "island_areas_mm2": [
+                1.3672,
+                1.4144,
+                2.9876,
+                6.808400000000001,
+                12.266
+              ],
+              "tiny_excluded": 0
+            },
+            "1.03": {
+              "count": 5,
+              "island_areas_mm2": [
+                1.2916,
+                1.336,
+                2.8568000000000002,
+                6.5156,
+                11.820400000000001
+              ],
+              "tiny_excluded": 0
+            }
+          },
+          "min_projected_gap_mm": 0.354179289409993,
+          "cut_depth_mm": [
+            0.5001899551161246,
+            1.079752135053347,
+            1.1183763495777,
+            1.1197151372453704,
+            1.120850361275255
+          ],
+          "residual_z_span_mm": [
+            5.380840301513672,
+            5.396606922149658,
+            5.436677932739258,
+            5.4969987869262695,
+            6.098996162414551
+          ],
+          "deep_samples": 62396
+        },
+        "妖": {
+          "expected": 2,
+          "sections": {
+            "0.12": {
+              "count": 2,
+              "island_areas_mm2": [
+                13.122,
+                16.5756
+              ],
+              "tiny_excluded": 0
+            },
+            "0.55": {
+              "count": 2,
+              "island_areas_mm2": [
+                12.6516,
+                16.0612
+              ],
+              "tiny_excluded": 0
+            },
+            "1.03": {
+              "count": 2,
+              "island_areas_mm2": [
+                12.143600000000001,
+                15.512400000000001
+              ],
+              "tiny_excluded": 0
+            }
+          },
+          "min_projected_gap_mm": 0.33106021497271165,
+          "cut_depth_mm": [
+            0.5000479395239346,
+            1.089114436374438,
+            1.1188740659252003,
+            1.119803992099631,
+            1.120937870169687
+          ],
+          "residual_z_span_mm": [
+            5.489284515380859,
+            5.5099376201629635,
+            5.5905442237854,
+            5.679609394073486,
+            6.287717819213867
+          ],
+          "deep_samples": 72148
+        }
+      },
+      "depth_delta_vs_back_mm": [
+        0.0,
+        0.0,
+        0.0,
+        1.9073486328125e-06,
+        7.62939453125e-06
+      ],
+      "section_iou_vs_back": {
+        "0.12": 1.0,
+        "0.55": 1.0,
+        "1.03": 1.0
+      },
+      "openings": {
+        "vents": 69,
+        "vent_rays": 8349,
+        "blocked": 0,
+        "seats": {
+          "A": {
+            "pitch_mm": 20.14,
+            "samples": 9242,
+            "open_count": 0,
+            "span_mm": [
+              3.497844696044922,
+              3.497910499572754,
+              3.4980149269104004,
+              3.4981231689453125,
+              3.4981422424316406
+            ]
+          },
+          "B": {
+            "pitch_mm": 20.46,
+            "samples": 9242,
+            "open_count": 0,
+            "span_mm": [
+              3.4979543685913086,
+              3.49796199798584,
+              3.4980363845825195,
+              3.4981889724731445,
+              3.4982118606567383
+            ]
+          }
+        }
+      },
+      "vs_v21": {
+        "new_to_old": {
+          "changed_inside": 3552,
+          "changed_outside": 23,
+          "outside_max_sample_to_surface_mm": 0.01394661450302534,
+          "off_plate_max_mm": 0.0
+        },
+        "old_to_new": {
+          "changed_inside": 2467,
+          "changed_outside": 25,
+          "outside_max_sample_to_surface_mm": 0.04599108300070696,
+          "off_plate_max_mm": 0.0
+        },
+        "bounds_max_change_mm": 0.0,
+        "volume_change_mm3": -9.989234738401137
+      }
+    }
+  },
+  "percentiles": [
+    0,
+    5,
+    50,
+    95,
+    100
+  ],
+  "input_sha256": {
+    "offset.json": "75f1f861d72374eca82537693b5a9c38fcd4f40825e89fec66cd6033b1f435a1",
+    "datum.json": "f3bb7f3f3e6f5f3d3ac9e7f595ec2d65575367a38283aa83c6048f4691b2c3a3",
+    "settings.json": "b82a4781cf973ac0e6eff84173f6984d6a06233d755037263bc6709319591e1d",
+    "letters.geojson": "dc145bbcb6cc3502047ebd014265881cca748f4479941bbe24bfa0ad123aa70e"
+  },
+  "design_depth_mm": {
+    "letters": 1.12,
+    "border": 0.91,
+    "divider": 0.27,
+    "tail": 0.14
+  },
+  "grid_step_mm": 0.02,
+  "scan_limits_mm": [
+    -2,
+    26,
+    -14,
+    0
+  ],
+  "assembly": {
+    "A": {
+      "plate_min_max_mm": [
+        -0.6710586547851562,
+        0.0019092559814453125
+      ],
+      "plate_p05_p50_p95_mm": [
+        -0.4239616394042969,
+        -4.9591064453125e-05,
+        6.389617919921875e-05
+      ],
+      "head_min_max_mm": [
+        -3.498013496398926,
+        -3.497995376586914
+      ],
+      "support_mm": [
+        3.4979629516601562,
+        3.498004913330078,
+        3.49804892539978
+      ],
+      "bore_width_-1": 2.58,
+      "bore_width_1": 2.58,
+      "static_intersection_mm3": {
+        "01_carrier": 0.0,
+        "minus_shaft": 0.0,
+        "minus_inside_washer": 0.0,
+        "minus_inside_phillips": 0.0,
+        "plus_shaft": 0.0,
+        "plus_inside_washer": 0.0,
+        "plus_inside_phillips": 0.0
+      }
+    },
+    "B": {
+      "plate_min_max_mm": [
+        -1.1151466369628906,
+        0.00228118896484375
+      ],
+      "plate_p05_p50_p95_mm": [
+        -0.7282318115234375,
+        -2.765655517578125e-05,
+        1.1444091796875e-05
+      ],
+      "head_min_max_mm": [
+        -3.498019218444824,
+        -3.4979944229125977
+      ],
+      "support_mm": [
+        3.497995376586914,
+        3.4979991912841797,
+        3.4980087280273438
+      ],
+      "bore_width_-1": 2.58,
+      "bore_width_1": 2.58,
+      "static_intersection_mm3": {
+        "01_carrier": 0.0,
+        "minus_shaft": 0.0,
+        "minus_inside_washer": 0.0,
+        "minus_inside_phillips": 0.0,
+        "plus_shaft": 0.0,
+        "plus_inside_washer": 0.0,
+        "plus_inside_phillips": 0.0
+      }
+    }
+  },
+  "seconds": 20.309
+}

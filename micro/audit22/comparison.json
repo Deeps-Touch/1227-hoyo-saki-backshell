@@ -1,0 +1,953 @@
+{
+  "说明": "河妖后壳三字的相对轮廓比较。全部版本共用同一坐标、同一照片、同一采样方式。数据不可用作实物尺寸、打印公差或工艺精度。",
+  "方法": {
+    "坐标": "字框左上为原点，X 向右、Y 向下。局部投影弦长 53.935 × 24.748 mm。按原字列归组完整多边形，不裁切、不配准、不单字缩放。",
+    "照片": "53 是 v2.0 描摹来源，54 是另一次近拍。两图相近，不能视作完全独立的测量。相机锐化、材质、阴影及槽底边线都会影响距离。",
+    "偏差": "对外轮廓及内孔每 0.04 mm 取样。每点到最近 Canny 边缘像素中心的单向欧氏距离。数值小表示更贴近可见边缘，不代表字形更正确或容易印制。",
+    "抽样": "OpenCV BGR 灰度，Gaussian σ 1.05 px，Canny 13/34，L2gradient。三字整体统计合并全部轮廓点，按实际采样点数量计权。",
+    "间距": "最小笔距仅指同一字的两个独立刻区之间的最短平面距离。字连成一块时为 null，不代表零间隙或没有粘连。该值不覆盖一个连通区内部的细缝及最细笔画。独立区数量同时列出。",
+    "曲面": "registered_xy 用 incise.register 的映射与 style.json 的三条基线，在相同投影面复量独立区间距。该值不是曲面测地距离。端点为转换后的平面坐标。",
+    "拓扑": "v2.1 独立区数量仅作留白参考。0.1148 mm 内缩为设计拔模测试，核对连通区与内孔数量，不能代替最终网格核验。IoU 为与 v2.0 平面轮廓的交并面积比。",
+    "差值": "Δ 为当前版本减 v2.1，负数表示相对于照片边缘的偏差降低。所有 mm 为局部投影单位，小数位仅用于复算。"
+  },
+  "plate_size_mm": [
+    53.935,
+    24.748
+  ],
+  "sample_step_mm": 0.04,
+  "images": {
+    "53": {
+      "file": "glyph/plate53.png",
+      "sha256": "86b8d6b0da8f37f9028a9c2e2c85a1e90686ad599a2e8772a8359ee99a24a6a4",
+      "pixels_wh": [
+        2157,
+        990
+      ],
+      "pixel_step_mm": [
+        0.025005,
+        0.024998
+      ],
+      "edge_pixels": 88853
+    },
+    "54": {
+      "file": "glyph/plate54.png",
+      "sha256": "eca005187990bb68d2911842d2b112fd92dd229b0846682818f182b15bd624f3",
+      "pixels_wh": [
+        2157,
+        990
+      ],
+      "pixel_step_mm": [
+        0.025005,
+        0.024998
+      ],
+      "edge_pixels": 61674
+    }
+  },
+  "style": {
+    "file": "style.json",
+    "sha256": "4f35126100cd2df99acae909fa05b3ea423e5292120df70d7a27481874215b69"
+  },
+  "versions": {
+    "v2.0": {
+      "source": {
+        "file": "glyph/letters.geojson",
+        "sha256": "69bfbaac4ffbb9d06dedee02a5a068558a9db65b546e96ea9bab1935ba8bd11f"
+      },
+      "other14_symdiff_mm2": 0.0,
+      "characters": {
+        "房": {
+          "bbox_xyxy_mm": [
+            27.631315,
+            4.104597,
+            32.552355,
+            10.260731
+          ],
+          "size_wh_mm": [
+            4.92104,
+            6.156134
+          ],
+          "area_mm2": 17.428532,
+          "components": 1,
+          "counters": 1,
+          "v21_component_count": 4,
+          "same_components_as_v21": false,
+          "counter_boxes_mm": [
+            [
+              2.779727,
+              0.747423
+            ]
+          ],
+          "min_component_gap_flat": null,
+          "min_component_gap_registered_xy": null,
+          "nominal_inset_0_1148_mm": {
+            "components": 1,
+            "counters": 1,
+            "topology_count_preserved": true
+          },
+          "relative_to_v20": {
+            "area_change_pct": 0.0,
+            "silhouette_IoU": 1.0,
+            "bbox_change_xyxy_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "centroid_shift_xy_mm": [
+              0.0,
+              0.0
+            ]
+          },
+          "photo": {
+            "53": {
+              "samples": 1026,
+              "median_mm": 0.021955,
+              "p90_mm": 0.046187,
+              "p95_mm": 0.050213,
+              "under_0_10_pct": 100.0,
+              "under_0_20_pct": 100.0
+            },
+            "54": {
+              "samples": 1026,
+              "median_mm": 0.030364,
+              "p90_mm": 0.069748,
+              "p95_mm": 0.0795,
+              "under_0_10_pct": 98.732943,
+              "under_0_20_pct": 100.0
+            }
+          }
+        },
+        "河": {
+          "bbox_xyxy_mm": [
+            34.108125,
+            2.499714,
+            41.372063,
+            11.210997
+          ],
+          "size_wh_mm": [
+            7.263938,
+            8.711283
+          ],
+          "area_mm2": 30.148819,
+          "components": 3,
+          "counters": 1,
+          "v21_component_count": 5,
+          "same_components_as_v21": false,
+          "counter_boxes_mm": [
+            [
+              0.622327,
+              1.281461
+            ]
+          ],
+          "min_component_gap_flat": {
+            "distance_mm": 0.55327,
+            "endpoints_xy_mm": [
+              [
+                39.801246,
+                5.137976
+              ],
+              [
+                39.248085,
+                5.148913
+              ]
+            ]
+          },
+          "min_component_gap_registered_xy": {
+            "distance_mm": 0.551928,
+            "endpoints_xy_mm": [
+              [
+                12.724421,
+                -9.37369
+              ],
+              [
+                12.172615,
+                -9.362077
+              ]
+            ]
+          },
+          "nominal_inset_0_1148_mm": {
+            "components": 3,
+            "counters": 1,
+            "topology_count_preserved": true
+          },
+          "relative_to_v20": {
+            "area_change_pct": 0.0,
+            "silhouette_IoU": 1.0,
+            "bbox_change_xyxy_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "centroid_shift_xy_mm": [
+              0.0,
+              0.0
+            ]
+          },
+          "photo": {
+            "53": {
+              "samples": 1515,
+              "median_mm": 0.019207,
+              "p90_mm": 0.048856,
+              "p95_mm": 0.065948,
+              "under_0_10_pct": 98.613861,
+              "under_0_20_pct": 99.867987
+            },
+            "54": {
+              "samples": 1515,
+              "median_mm": 0.026376,
+              "p90_mm": 0.07581,
+              "p95_mm": 0.098905,
+              "under_0_10_pct": 95.643564,
+              "under_0_20_pct": 100.0
+            }
+          }
+        },
+        "妖": {
+          "bbox_xyxy_mm": [
+            44.029918,
+            2.455653,
+            51.40251,
+            11.047791
+          ],
+          "size_wh_mm": [
+            7.372593,
+            8.592138
+          ],
+          "area_mm2": 36.842686,
+          "components": 1,
+          "counters": 2,
+          "v21_component_count": 2,
+          "same_components_as_v21": false,
+          "counter_boxes_mm": [
+            [
+              0.66281,
+              2.063906
+            ],
+            [
+              2.030395,
+              2.767275
+            ]
+          ],
+          "min_component_gap_flat": null,
+          "min_component_gap_registered_xy": null,
+          "nominal_inset_0_1148_mm": {
+            "components": 1,
+            "counters": 2,
+            "topology_count_preserved": true
+          },
+          "relative_to_v20": {
+            "area_change_pct": 0.0,
+            "silhouette_IoU": 1.0,
+            "bbox_change_xyxy_mm": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "centroid_shift_xy_mm": [
+              0.0,
+              0.0
+            ]
+          },
+          "photo": {
+            "53": {
+              "samples": 1401,
+              "median_mm": 0.023497,
+              "p90_mm": 0.061544,
+              "p95_mm": 0.074727,
+              "under_0_10_pct": 97.216274,
+              "under_0_20_pct": 99.286224
+            },
+            "54": {
+              "samples": 1401,
+              "median_mm": 0.029457,
+              "p90_mm": 0.070475,
+              "p95_mm": 0.106963,
+              "under_0_10_pct": 94.361171,
+              "under_0_20_pct": 98.072805
+            }
+          }
+        }
+      },
+      "pooled": {
+        "53": {
+          "samples": 3942,
+          "median_mm": 0.021085,
+          "p90_mm": 0.051636,
+          "p95_mm": 0.065829,
+          "under_0_10_pct": 98.47793,
+          "under_0_20_pct": 99.695586
+        },
+        "54": {
+          "samples": 3942,
+          "median_mm": 0.028634,
+          "p90_mm": 0.072155,
+          "p95_mm": 0.095337,
+          "under_0_10_pct": 95.991882,
+          "under_0_20_pct": 99.315068
+        }
+      }
+    },
+    "v2.1": {
+      "source": {
+        "file": "glyph21/letters.geojson",
+        "sha256": "b55201a72c6ad647f679d61a0ed3743246b7fe94d3676a1959a12faa998d78b2"
+      },
+      "other14_symdiff_mm2": 0.0,
+      "characters": {
+        "房": {
+          "bbox_xyxy_mm": [
+            27.535062,
+            3.391639,
+            32.651419,
+            10.380872
+          ],
+          "size_wh_mm": [
+            5.116357,
+            6.989234
+          ],
+          "area_mm2": 13.22233,
+          "components": 4,
+          "counters": 1,
+          "v21_component_count": 4,
+          "same_components_as_v21": true,
+          "counter_boxes_mm": [
+            [
+              3.2361,
+              0.47752
+            ]
+          ],
+          "min_component_gap_flat": {
+            "distance_mm": 0.404761,
+            "endpoints_xy_mm": [
+              [
+                30.538827,
+                4.20716
+              ],
+              [
+                30.538346,
+                4.611921
+              ]
+            ]
+          },
+          "min_component_gap_registered_xy": {
+            "distance_mm": 0.37295,
+            "endpoints_xy_mm": [
+              [
+                3.469009,
+                -10.692729
+              ],
+              [
+                3.459578,
+                -10.319899
+              ]
+            ]
+          },
+          "nominal_inset_0_1148_mm": {
+            "components": 4,
+            "counters": 1,
+            "topology_count_preserved": true
+          },
+          "relative_to_v20": {
+            "area_change_pct": -24.134002,
+            "silhouette_IoU": 0.579226,
+            "bbox_change_xyxy_mm": [
+              -0.096253,
+              -0.712958,
+              0.099064,
+              0.120141
+            ],
+            "centroid_shift_xy_mm": [
+              -0.068666,
+              0.050966
+            ]
+          },
+          "photo": {
+            "53": {
+              "samples": 1322,
+              "median_mm": 0.070499,
+              "p90_mm": 0.214215,
+              "p95_mm": 0.282946,
+              "under_0_10_pct": 63.464448,
+              "under_0_20_pct": 88.804841
+            },
+            "54": {
+              "samples": 1322,
+              "median_mm": 0.114642,
+              "p90_mm": 0.386083,
+              "p95_mm": 0.523748,
+              "under_0_10_pct": 46.822995,
+              "under_0_20_pct": 71.406959
+            }
+          }
+        },
+        "河": {
+          "bbox_xyxy_mm": [
+            33.987348,
+            2.499714,
+            41.488462,
+            11.211342
+          ],
+          "size_wh_mm": [
+            7.501114,
+            8.711628
+          ],
+          "area_mm2": 27.331043,
+          "components": 5,
+          "counters": 1,
+          "v21_component_count": 5,
+          "same_components_as_v21": true,
+          "counter_boxes_mm": [
+            [
+              0.995723,
+              1.827034
+            ]
+          ],
+          "min_component_gap_flat": {
+            "distance_mm": 0.533144,
+            "endpoints_xy_mm": [
+              [
+                36.641343,
+                8.259618
+              ],
+              [
+                36.108238,
+                8.253209
+              ]
+            ]
+          },
+          "min_component_gap_registered_xy": {
+            "distance_mm": 0.533247,
+            "endpoints_xy_mm": [
+              [
+                9.56801,
+                -6.663492
+              ],
+              [
+                9.034806,
+                -6.670258
+              ]
+            ]
+          },
+          "nominal_inset_0_1148_mm": {
+            "components": 5,
+            "counters": 1,
+            "topology_count_preserved": true
+          },
+          "relative_to_v20": {
+            "area_change_pct": -9.346223,
+            "silhouette_IoU": 0.823237,
+            "bbox_change_xyxy_mm": [
+              -0.120778,
+              0.0,
+              0.116398,
+              0.000346
+            ],
+            "centroid_shift_xy_mm": [
+              0.034922,
+              0.08172
+            ]
+          },
+          "photo": {
+            "53": {
+              "samples": 1632,
+              "median_mm": 0.037411,
+              "p90_mm": 0.123969,
+              "p95_mm": 0.190229,
+              "under_0_10_pct": 83.762255,
+              "under_0_20_pct": 96.20098
+            },
+            "54": {
+              "samples": 1632,
+              "median_mm": 0.047582,
+              "p90_mm": 0.215128,
+              "p95_mm": 0.273159,
+              "under_0_10_pct": 75.980392,
+              "under_0_20_pct": 88.970588
+            }
+          }
+        },
+        "妖": {
+          "bbox_xyxy_mm": [
+            43.355442,
+            2.408362,
+            51.692964,
+            11.043587
+          ],
+          "size_wh_mm": [
+            8.337521,
+            8.635225
+          ],
+          "area_mm2": 30.903995,
+          "components": 2,
+          "counters": 1,
+          "v21_component_count": 2,
+          "same_components_as_v21": true,
+          "counter_boxes_mm": [
+            [
+              1.244654,
+              2.574456
+            ]
+          ],
+          "min_component_gap_flat": {
+            "distance_mm": 0.525217,
+            "endpoints_xy_mm": [
+              [
+                46.826554,
+                9.901563
+              ],
+              [
+                47.213869,
+                10.256302
+              ]
+            ]
+          },
+          "min_component_gap_registered_xy": {
+            "distance_mm": 0.558987,
+            "endpoints_xy_mm": [
+              [
+                19.754335,
+                -3.975397
+              ],
+              [
+                20.133231,
+                -3.564418
+              ]
+            ]
+          },
+          "nominal_inset_0_1148_mm": {
+            "components": 2,
+            "counters": 1,
+            "topology_count_preserved": true
+          },
+          "relative_to_v20": {
+            "area_change_pct": -16.119051,
+            "silhouette_IoU": 0.661318,
+            "bbox_change_xyxy_mm": [
+              -0.674476,
+              -0.047291,
+              0.290453,
+              -0.004203
+            ],
+            "centroid_shift_xy_mm": [
+              0.008507,
+              -0.030555
+            ]
+          },
+          "photo": {
+            "53": {
+              "samples": 1730,
+              "median_mm": 0.107784,
+              "p90_mm": 0.314509,
+              "p95_mm": 0.370026,
+              "under_0_10_pct": 47.109827,
+              "under_0_20_pct": 74.16185
+            },
+            "54": {
+              "samples": 1730,
+              "median_mm": 0.146483,
+              "p90_mm": 0.465317,
+              "p95_mm": 0.561703,
+              "under_0_10_pct": 35.953757,
+              "under_0_20_pct": 60.751445
+            }
+          }
+        }
+      },
+      "pooled": {
+        "53": {
+          "samples": 4684,
+          "median_mm": 0.064476,
+          "p90_mm": 0.243384,
+          "p95_mm": 0.311741,
+          "under_0_10_pct": 64.496157,
+          "under_0_20_pct": 85.973527
+        },
+        "54": {
+          "samples": 4684,
+          "median_mm": 0.08931,
+          "p90_mm": 0.358291,
+          "p95_mm": 0.493039,
+          "under_0_10_pct": 52.967549,
+          "under_0_20_pct": 73.590948
+        }
+      }
+    },
+    "v2.2": {
+      "source": {
+        "file": "glyph22/letters.geojson",
+        "sha256": "dc145bbcb6cc3502047ebd014265881cca748f4479941bbe24bfa0ad123aa70e"
+      },
+      "other14_symdiff_mm2": 0.0,
+      "characters": {
+        "房": {
+          "bbox_xyxy_mm": [
+            27.607608,
+            3.57102,
+            32.574205,
+            10.339349
+          ],
+          "size_wh_mm": [
+            4.966597,
+            6.768329
+          ],
+          "area_mm2": 15.421931,
+          "components": 4,
+          "counters": 1,
+          "v21_component_count": 4,
+          "same_components_as_v21": true,
+          "counter_boxes_mm": [
+            [
+              2.821215,
+              0.560567
+            ]
+          ],
+          "min_component_gap_flat": {
+            "distance_mm": 0.32269,
+            "endpoints_xy_mm": [
+              [
+                30.701462,
+                7.132813
+              ],
+              [
+                30.700658,
+                7.455502
+              ]
+            ]
+          },
+          "min_component_gap_registered_xy": {
+            "distance_mm": 0.301944,
+            "endpoints_xy_mm": [
+              [
+                3.282876,
+                -8.864216
+              ],
+              [
+                3.27566,
+                -8.562359
+              ]
+            ]
+          },
+          "nominal_inset_0_1148_mm": {
+            "components": 4,
+            "counters": 1,
+            "topology_count_preserved": true
+          },
+          "relative_to_v20": {
+            "area_change_pct": -11.513311,
+            "silhouette_IoU": 0.732499,
+            "bbox_change_xyxy_mm": [
+              -0.023708,
+              -0.533577,
+              0.02185,
+              0.078618
+            ],
+            "centroid_shift_xy_mm": [
+              -0.099759,
+              0.041325
+            ]
+          },
+          "photo": {
+            "53": {
+              "samples": 1280,
+              "median_mm": 0.039439,
+              "p90_mm": 0.162776,
+              "p95_mm": 0.230903,
+              "under_0_10_pct": 79.765625,
+              "under_0_20_pct": 92.265625
+            },
+            "54": {
+              "samples": 1280,
+              "median_mm": 0.045908,
+              "p90_mm": 0.380347,
+              "p95_mm": 0.541528,
+              "under_0_10_pct": 68.4375,
+              "under_0_20_pct": 80.78125
+            }
+          }
+        },
+        "河": {
+          "bbox_xyxy_mm": [
+            34.037953,
+            2.463727,
+            41.446973,
+            11.224967
+          ],
+          "size_wh_mm": [
+            7.40902,
+            8.76124
+          ],
+          "area_mm2": 30.600889,
+          "components": 5,
+          "counters": 1,
+          "v21_component_count": 5,
+          "same_components_as_v21": true,
+          "counter_boxes_mm": [
+            [
+              0.829769,
+              1.66094
+            ]
+          ],
+          "min_component_gap_flat": {
+            "distance_mm": 0.354117,
+            "endpoints_xy_mm": [
+              [
+                36.59892,
+                8.159715
+              ],
+              [
+                36.244828,
+                8.155552
+              ]
+            ]
+          },
+          "min_component_gap_registered_xy": {
+            "distance_mm": 0.354179,
+            "endpoints_xy_mm": [
+              [
+                9.52546,
+                -6.749386
+              ],
+              [
+                9.171308,
+                -6.753782
+              ]
+            ]
+          },
+          "nominal_inset_0_1148_mm": {
+            "components": 5,
+            "counters": 1,
+            "topology_count_preserved": true
+          },
+          "relative_to_v20": {
+            "area_change_pct": 1.499463,
+            "silhouette_IoU": 0.880195,
+            "bbox_change_xyxy_mm": [
+              -0.070172,
+              -0.035987,
+              0.07491,
+              0.013971
+            ],
+            "centroid_shift_xy_mm": [
+              -0.002062,
+              0.072704
+            ]
+          },
+          "photo": {
+            "53": {
+              "samples": 1604,
+              "median_mm": 0.035017,
+              "p90_mm": 0.103288,
+              "p95_mm": 0.124374,
+              "under_0_10_pct": 89.089776,
+              "under_0_20_pct": 99.501247
+            },
+            "54": {
+              "samples": 1604,
+              "median_mm": 0.037755,
+              "p90_mm": 0.122215,
+              "p95_mm": 0.175725,
+              "under_0_10_pct": 86.471322,
+              "under_0_20_pct": 96.882793
+            }
+          }
+        },
+        "妖": {
+          "bbox_xyxy_mm": [
+            43.592519,
+            2.408362,
+            51.487181,
+            11.057112
+          ],
+          "size_wh_mm": [
+            7.894662,
+            8.64875
+          ],
+          "area_mm2": 34.112844,
+          "components": 2,
+          "counters": 1,
+          "v21_component_count": 2,
+          "same_components_as_v21": true,
+          "counter_boxes_mm": [
+            [
+              1.136323,
+              2.577532
+            ]
+          ],
+          "min_component_gap_flat": {
+            "distance_mm": 0.310948,
+            "endpoints_xy_mm": [
+              [
+                46.766315,
+                10.058729
+              ],
+              [
+                47.006427,
+                10.256302
+              ]
+            ]
+          },
+          "min_component_gap_registered_xy": {
+            "distance_mm": 0.33106,
+            "endpoints_xy_mm": [
+              [
+                19.686917,
+                -3.824084
+              ],
+              [
+                19.925923,
+                -3.595005
+              ]
+            ]
+          },
+          "nominal_inset_0_1148_mm": {
+            "components": 2,
+            "counters": 1,
+            "topology_count_preserved": true
+          },
+          "relative_to_v20": {
+            "area_change_pct": -7.409454,
+            "silhouette_IoU": 0.804997,
+            "bbox_change_xyxy_mm": [
+              -0.437399,
+              -0.047291,
+              0.08467,
+              0.009322
+            ],
+            "centroid_shift_xy_mm": [
+              0.037901,
+              -0.017331
+            ]
+          },
+          "photo": {
+            "53": {
+              "samples": 1634,
+              "median_mm": 0.063478,
+              "p90_mm": 0.232044,
+              "p95_mm": 0.274369,
+              "under_0_10_pct": 68.72705,
+              "under_0_20_pct": 85.250918
+            },
+            "54": {
+              "samples": 1634,
+              "median_mm": 0.06889,
+              "p90_mm": 0.320168,
+              "p95_mm": 0.391791,
+              "under_0_10_pct": 61.689106,
+              "under_0_20_pct": 79.620563
+            }
+          }
+        }
+      },
+      "pooled": {
+        "53": {
+          "samples": 4518,
+          "median_mm": 0.043875,
+          "p90_mm": 0.169967,
+          "p95_mm": 0.232739,
+          "under_0_10_pct": 79.083665,
+          "under_0_20_pct": 92.297477
+        },
+        "54": {
+          "samples": 4518,
+          "median_mm": 0.048409,
+          "p90_mm": 0.267137,
+          "p95_mm": 0.377351,
+          "under_0_10_pct": 72.399292,
+          "under_0_20_pct": 86.077911
+        }
+      }
+    }
+  },
+  "comparison": {
+    "房": {
+      "v2.0": {
+        "independent_regions": 1,
+        "gap_flat_mm": null,
+        "gap_registered_xy_mm": null,
+        "photo_53_p90_mm": 0.046187,
+        "photo_54_p90_mm": 0.069748,
+        "delta_vs_v21_53_p90_mm": -0.168028,
+        "delta_vs_v21_54_p90_mm": -0.316335
+      },
+      "v2.1": {
+        "independent_regions": 4,
+        "gap_flat_mm": 0.404761,
+        "gap_registered_xy_mm": 0.37295,
+        "photo_53_p90_mm": 0.214215,
+        "photo_54_p90_mm": 0.386083,
+        "delta_vs_v21_53_p90_mm": 0.0,
+        "delta_vs_v21_54_p90_mm": 0.0
+      },
+      "v2.2": {
+        "independent_regions": 4,
+        "gap_flat_mm": 0.32269,
+        "gap_registered_xy_mm": 0.301944,
+        "photo_53_p90_mm": 0.162776,
+        "photo_54_p90_mm": 0.380347,
+        "delta_vs_v21_53_p90_mm": -0.051439,
+        "delta_vs_v21_54_p90_mm": -0.005736
+      }
+    },
+    "河": {
+      "v2.0": {
+        "independent_regions": 3,
+        "gap_flat_mm": 0.55327,
+        "gap_registered_xy_mm": 0.551928,
+        "photo_53_p90_mm": 0.048856,
+        "photo_54_p90_mm": 0.07581,
+        "delta_vs_v21_53_p90_mm": -0.075113,
+        "delta_vs_v21_54_p90_mm": -0.139318
+      },
+      "v2.1": {
+        "independent_regions": 5,
+        "gap_flat_mm": 0.533144,
+        "gap_registered_xy_mm": 0.533247,
+        "photo_53_p90_mm": 0.123969,
+        "photo_54_p90_mm": 0.215128,
+        "delta_vs_v21_53_p90_mm": 0.0,
+        "delta_vs_v21_54_p90_mm": 0.0
+      },
+      "v2.2": {
+        "independent_regions": 5,
+        "gap_flat_mm": 0.354117,
+        "gap_registered_xy_mm": 0.354179,
+        "photo_53_p90_mm": 0.103288,
+        "photo_54_p90_mm": 0.122215,
+        "delta_vs_v21_53_p90_mm": -0.02068,
+        "delta_vs_v21_54_p90_mm": -0.092913
+      }
+    },
+    "妖": {
+      "v2.0": {
+        "independent_regions": 1,
+        "gap_flat_mm": null,
+        "gap_registered_xy_mm": null,
+        "photo_53_p90_mm": 0.061544,
+        "photo_54_p90_mm": 0.070475,
+        "delta_vs_v21_53_p90_mm": -0.252965,
+        "delta_vs_v21_54_p90_mm": -0.394842
+      },
+      "v2.1": {
+        "independent_regions": 2,
+        "gap_flat_mm": 0.525217,
+        "gap_registered_xy_mm": 0.558987,
+        "photo_53_p90_mm": 0.314509,
+        "photo_54_p90_mm": 0.465317,
+        "delta_vs_v21_53_p90_mm": 0.0,
+        "delta_vs_v21_54_p90_mm": 0.0
+      },
+      "v2.2": {
+        "independent_regions": 2,
+        "gap_flat_mm": 0.310948,
+        "gap_registered_xy_mm": 0.33106,
+        "photo_53_p90_mm": 0.232044,
+        "photo_54_p90_mm": 0.320168,
+        "delta_vs_v21_53_p90_mm": -0.082465,
+        "delta_vs_v21_54_p90_mm": -0.145149
+      }
+    }
+  },
+  "includes_v22": true
+}

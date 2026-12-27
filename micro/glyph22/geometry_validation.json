@@ -1,0 +1,79 @@
+{
+  "06": {
+    "projection": {
+      "06_fang_top": {
+        "minProjectedDistance": 0.3156854921356296,
+        "near": "06_fang_hu"
+      },
+      "06_fang_hu": {
+        "minProjectedDistance": 0.30194372779338957,
+        "near": "06_fang_dot"
+      },
+      "06_fang_dot": {
+        "minProjectedDistance": 0.30194372779338957,
+        "near": "06_fang_hu"
+      },
+      "06_fang_fang": {
+        "minProjectedDistance": 0.3022504384260884,
+        "near": "06_fang_dot"
+      }
+    },
+    "componentsByDepth": {
+      "0.12": 4,
+      "0.55": 4,
+      "1.03": 4
+    },
+    "expected": 4,
+    "measuredMedianDepth": 1.1194414336346243
+  },
+  "07": {
+    "projection": {
+      "07_he_top": {
+        "minProjectedDistance": 0.36519471153846433,
+        "near": "07_he_ding"
+      },
+      "07_he_mid": {
+        "minProjectedDistance": 0.7256711943445301,
+        "near": "07_he_kou"
+      },
+      "07_he_lift": {
+        "minProjectedDistance": 0.354179289409993,
+        "near": "07_he_kou"
+      },
+      "07_he_kou": {
+        "minProjectedDistance": 0.354179289409993,
+        "near": "07_he_lift"
+      },
+      "07_he_ding": {
+        "minProjectedDistance": 0.36519471153846433,
+        "near": "07_he_top"
+      }
+    },
+    "componentsByDepth": {
+      "0.12": 5,
+      "0.55": 5,
+      "1.03": 5
+    },
+    "expected": 5,
+    "measuredMedianDepth": 1.1183588200649592
+  },
+  "08": {
+    "projection": {
+      "08_yao_nv": {
+        "minProjectedDistance": 0.33106021497271165,
+        "near": "08_yao_yao"
+      },
+      "08_yao_yao": {
+        "minProjectedDistance": 0.33106021497271165,
+        "near": "08_yao_nv"
+      }
+    },
+    "componentsByDepth": {
+      "0.12": 2,
+      "0.55": 2,
+      "1.03": 2
+    },
+    "expected": 2,
+    "measuredMedianDepth": 1.1188319012861554
+  }
+}
