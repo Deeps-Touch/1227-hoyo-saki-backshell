@@ -18,7 +18,8 @@ def main():
  out=here/'site/print/models';out.mkdir(parents=True,exist_ok=True);d={}
  for group in ['v2','v1']:
   for p in ['solid','back','mark','strip','light']:
-   key=group+'-'+p;src=here.parent/('light2' if (group,p)==('v2','light') else group)
+   key=group+'-'+p;src=here.parent/group
    d[key]=one(src,p,key,out)
+ d['v2-balance']=one(here.parent/'balanced','light','v2-balance',out)
  (out/'parts.json').write_text(json.dumps(d,indent=1))
 if __name__=='__main__':main()

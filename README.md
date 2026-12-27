@@ -1,5 +1,13 @@
 # 河妖 · Kigurumi 后壳
 
+## 十版对比与试制选择
+
+[并排看首版与复核版](https://deeps-touch.github.io/splat-atlas/compare/?a=v12&b=v16)　·　[原厚与均衡的热图](https://deeps-touch.github.io/splat-atlas/compare/?a=v16&b=v18&m=heat)　·　[两版装配滑动对比](https://deeps-touch.github.io/splat-atlas/compare/?a=v11&b=v19&m=wipe)　·　[新增文件](https://github.com/Deeps-Touch/splat-atlas/releases/tag/hoyo-backshell-1227-compare)
+
+**★ v1.6 首选试制。** 十二组照片复核过壳形，保留 3.50 mm 面板设计厚度，配套试条可先验证两侧锁扣。v1.8 局部减薄 0.20 mm，净体积减少约 2.01%。v1.7 减薄 0.35 mm，减量更大，模拟按压时也更容易变形。v1.9 是带扣装配预览。版本号按制作顺序排列。
+
+[选版、方法与复跑](docs/版本对比.md)　·　[均衡壳质检](balanced/均衡减薄壳_质检与对照.md)　·　[表面距离与离线版](delta/README.md)　·　[对比页代码](atlas/site/compare)
+
 ## 后续实拍与打印工作台
 
 [头围、两点测距、切层与导出](https://deeps-touch.github.io/splat-atlas/print/?series=v2&part=mark)　·　[十二组重建](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v15)　·　[复核裸壳](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v16)　·　[复核轻量壳](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v17)

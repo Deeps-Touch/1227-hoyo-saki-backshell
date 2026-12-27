@@ -1,0 +1,491 @@
+{
+  "version": "v1.8",
+  "name": "均衡减薄壳",
+  "configuration_delta": {
+    "panel_reduction_mm": 0.2
+  },
+  "datum_identical": true,
+  "stl_3mf_match": {
+    "exists": true,
+    "matches": true,
+    "sha256": "7330c152035939c764ce21e9596d32981e5732b45139fe77a3f9e28be02acb79",
+    "unit": "millimeter",
+    "faces": 569868,
+    "volume_cm3": 562.204131345528,
+    "is_volume": true,
+    "max_vertex_delta_mm": 0.0
+  },
+  "stl_sha256": "1e80f8e04e7501c97cba072564322743351026ba6dbcb1a9e1fa9ee735cee229",
+  "glb": {
+    "triangles": 569868,
+    "max_symmetric_nearest_vertex_delta_mm": 2.0331824943280176e-05,
+    "sha256": "41e125fdbf544ecf6455af328863df1fa467a70df38716d6d08e794dd1385873"
+  },
+  "geometry": {
+    "dimensions_mm": [
+      231.7978515625,
+      292.7664031982422,
+      225.10857391357422
+    ],
+    "vertices": 284790,
+    "faces": 569868,
+    "cgal_pairs": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "winding_conflicts": 0,
+    "degenerate_faces": 0,
+    "duplicate_excess_faces": 0,
+    "edge_connected_components": 1,
+    "euler_characteristic": -144,
+    "single_closed_oriented_shell_check": true
+  },
+  "ray_scan": {
+    "ray_offset_mm": 0.00029971018362222763,
+    "max_distance_mm": 12.0,
+    "max_normal_deviation_deg": 35.0,
+    "inward": {
+      "valid_faces": 523003,
+      "area_coverage": 0.9124503725918863,
+      "flagged_faces": 2785,
+      "flagged_area_mm2": 449.3845402879362,
+      "flag_below_mm": 2.5,
+      "area_weighted_quantiles_mm": {
+        "p00": 0.393115371465683,
+        "p01": 3.298952341079712,
+        "p05": 3.299717664718628,
+        "p10": 3.2999415397644043,
+        "p25": 3.299966335296631,
+        "p50": 3.4987447261810303,
+        "p75": 5.499770641326904,
+        "p90": 5.499978065490723,
+        "p95": 5.558477401733398,
+        "p99": 7.3500447273254395,
+        "p100": 11.84428596496582
+      },
+      "min_face0": 272777
+    },
+    "outward": {
+      "valid_faces": 1644,
+      "area_coverage": 0.0012000227627718997,
+      "flagged_faces": 24,
+      "flagged_area_mm2": 3.2161142121846376,
+      "flag_below_mm": 0.25,
+      "area_weighted_quantiles_mm": {
+        "p00": 0.04229195788502693,
+        "p01": 0.28178128600120544,
+        "p05": 0.5624391436576843,
+        "p10": 1.0428777933120728,
+        "p25": 1.9956814050674438,
+        "p50": 2.5999958515167236,
+        "p75": 2.6797094345092773,
+        "p90": 5.209506988525391,
+        "p95": 5.568910121917725,
+        "p99": 11.642709732055664,
+        "p100": 11.760204315185547
+      },
+      "min_face0": 269812
+    },
+    "geometry_pass": true
+  },
+  "flagged_regions": {
+    "inward": {
+      "nameplate": {
+        "flagged_faces": 2782,
+        "minimum_mm": 0.393115371465683,
+        "face0": 272777,
+        "center_mm": [
+          -23.63883336385091,
+          133.6145222981771,
+          -24.635196685791016
+        ],
+        "bounds_mm": [
+          [
+            -27.29153823852539,
+            129.7087656656901,
+            -37.139261881510414
+          ],
+          [
+            26.741863250732422,
+            139.21160380045572,
+            -12.138641675313314
+          ]
+        ]
+      },
+      "seat_A": {
+        "flagged_faces": 3,
+        "minimum_mm": 2.054377794265747,
+        "face0": 569446,
+        "center_mm": [
+          106.59327443440755,
+          15.415969212849935,
+          5.281795342763265
+        ],
+        "bounds_mm": [
+          [
+            106.59324645996094,
+            15.415969212849935,
+            5.271228790283203
+          ],
+          [
+            106.65739440917969,
+            15.494248708089193,
+            5.281795342763265
+          ]
+        ]
+      }
+    },
+    "outward": {
+      "nameplate": {
+        "flagged_faces": 24,
+        "minimum_mm": 0.04229195788502693,
+        "face0": 269812,
+        "center_mm": [
+          -19.453791936238606,
+          132.98657735188803,
+          -31.499462763468426
+        ],
+        "bounds_mm": [
+          [
+            -19.45985730489095,
+            132.8030751546224,
+            -31.499462763468426
+          ],
+          [
+            -1.0476878881454468,
+            137.79708862304688,
+            -19.69537099202474
+          ]
+        ]
+      }
+    }
+  },
+  "vents": {
+    "holes": 69,
+    "rays": 8349,
+    "obstructed_rays": 0,
+    "obstructed_centers": [],
+    "obstructed_holes": []
+  },
+  "locks": {
+    "A": {
+      "pitch_nominal_mm": 20.14,
+      "pitch_sampled_mm": 20.14,
+      "slots": [
+        {
+          "valid": true,
+          "center_xy_mm": [
+            -10.07,
+            0.0
+          ],
+          "length_mm": 5.375000000000002,
+          "width_mm": 2.575,
+          "n": 20013
+        },
+        {
+          "valid": true,
+          "center_xy_mm": [
+            10.07,
+            0.0
+          ],
+          "length_mm": 5.375000000000002,
+          "width_mm": 2.575,
+          "n": 20013
+        }
+      ],
+      "slot_grid_mm": 0.025,
+      "support_p05_p50_p95_mm": [
+        3.4979629516601562,
+        3.498004913330078,
+        3.49804892539978
+      ],
+      "nominal_static_intersection_mm3": {
+        "01_carrier": 0.0,
+        "minus_shaft": 0.0,
+        "minus_inside_washer": 0.0,
+        "minus_inside_phillips": 0.0,
+        "plus_shaft": 0.0,
+        "plus_inside_washer": 0.0,
+        "plus_inside_phillips": 0.0
+      },
+      "seat_grid_mm": 0.1,
+      "seat_points": 58793,
+      "seat_both_hit": 56341,
+      "seat_mask_mismatch": 0,
+      "seat_abs_depth_delta_vs_back_mm": {
+        "count": 112682,
+        "minimum": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      }
+    },
+    "B": {
+      "pitch_nominal_mm": 20.46,
+      "pitch_sampled_mm": 20.46000381842584,
+      "slots": [
+        {
+          "valid": true,
+          "center_xy_mm": [
+            -10.23,
+            0.012499999999999956
+          ],
+          "length_mm": 5.375000000000002,
+          "width_mm": 2.6,
+          "n": 20038
+        },
+        {
+          "valid": true,
+          "center_xy_mm": [
+            10.23,
+            0.0
+          ],
+          "length_mm": 5.375000000000002,
+          "width_mm": 2.575,
+          "n": 20013
+        }
+      ],
+      "slot_grid_mm": 0.025,
+      "support_p05_p50_p95_mm": [
+        3.497995376586914,
+        3.4979991912841797,
+        3.4980087280273438
+      ],
+      "nominal_static_intersection_mm3": {
+        "01_carrier": 0.0,
+        "minus_shaft": 0.0,
+        "minus_inside_washer": 0.0,
+        "minus_inside_phillips": 0.0,
+        "plus_shaft": 0.0,
+        "plus_inside_washer": 0.0,
+        "plus_inside_phillips": 0.0
+      },
+      "seat_grid_mm": 0.1,
+      "seat_points": 58793,
+      "seat_both_hit": 56335,
+      "seat_mask_mismatch": 0,
+      "seat_abs_depth_delta_vs_back_mm": {
+        "count": 112670,
+        "minimum": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "maximum": 0.0
+      }
+    }
+  },
+  "actual_mesh_volumes": [
+    {
+      "type": "reference",
+      "reduction_mm": 0.0,
+      "panel_mm": 3.5,
+      "volume_cm3": 573.7285331002814,
+      "saved_cm3": 0.0,
+      "saved_pct": 0.0
+    },
+    {
+      "type": "balanced",
+      "reduction_mm": 0.2,
+      "panel_mm": 3.3,
+      "volume_cm3": 562.204131345528,
+      "saved_cm3": 11.524401754753399,
+      "saved_pct": 2.008685482745384
+    },
+    {
+      "type": "light",
+      "reduction_mm": 0.35,
+      "panel_mm": 3.15,
+      "volume_cm3": 553.5348595216126,
+      "saved_cm3": 20.193673578668836,
+      "saved_pct": 3.5197262143382373
+    }
+  ],
+  "sim_input_hashes_verified": true,
+  "simulation": [
+    {
+      "pitch_mm": 5.2,
+      "support": "both",
+      "light_mm": 0.0,
+      "mass_saving_pct": 0.0,
+      "min_nodal_thickness_mm": 3.5,
+      "mean_load_defl_increase_pct": 0.0,
+      "max_load_defl_increase_pct": 0.0,
+      "max_peak_disp_increase_pct": 0.0,
+      "worst_case": "back",
+      "case_load_displacement_change_pct": {
+        "back": 0.0,
+        "side_A": 0.0,
+        "side_B": 0.0,
+        "tongue_side": 0.0,
+        "letter_side": 0.0,
+        "squeeze_AB": 0.0
+      }
+    },
+    {
+      "pitch_mm": 5.2,
+      "support": "both",
+      "light_mm": 0.2,
+      "mass_saving_pct": 2.0296697099808525,
+      "min_nodal_thickness_mm": 3.299999952316284,
+      "mean_load_defl_increase_pct": 4.349763999486241,
+      "max_load_defl_increase_pct": 5.5414259553383305,
+      "max_peak_disp_increase_pct": 6.256738871720913,
+      "worst_case": "squeeze_AB",
+      "case_load_displacement_change_pct": {
+        "back": 4.903995236432301,
+        "side_A": 2.9361271621122675,
+        "side_B": 2.9721099179993216,
+        "tongue_side": 4.658240803473679,
+        "letter_side": 5.086684921561546,
+        "squeeze_AB": 5.5414259553383305
+      }
+    },
+    {
+      "pitch_mm": 5.2,
+      "support": "both",
+      "light_mm": 0.35,
+      "mass_saving_pct": 3.555765152363155,
+      "min_nodal_thickness_mm": 3.1500000953674316,
+      "mean_load_defl_increase_pct": 7.921882450863056,
+      "max_load_defl_increase_pct": 10.108051190445044,
+      "max_peak_disp_increase_pct": 11.489179870098344,
+      "worst_case": "squeeze_AB",
+      "case_load_displacement_change_pct": {
+        "back": 8.90369279271166,
+        "side_A": 5.290488821432793,
+        "side_B": 5.365096377521694,
+        "tongue_side": 8.604525413035912,
+        "letter_side": 9.259440110031235,
+        "squeeze_AB": 10.108051190445044
+      }
+    },
+    {
+      "pitch_mm": 3.2,
+      "support": "both",
+      "light_mm": 0.0,
+      "mass_saving_pct": 0.0,
+      "min_nodal_thickness_mm": 3.5,
+      "mean_load_defl_increase_pct": 0.0,
+      "max_load_defl_increase_pct": 0.0,
+      "max_peak_disp_increase_pct": 0.0,
+      "worst_case": "back",
+      "case_load_displacement_change_pct": {
+        "back": 0.0,
+        "side_A": 0.0,
+        "side_B": 0.0,
+        "tongue_side": 0.0,
+        "letter_side": 0.0,
+        "squeeze_AB": 0.0
+      }
+    },
+    {
+      "pitch_mm": 3.2,
+      "support": "both",
+      "light_mm": 0.2,
+      "mass_saving_pct": 2.029463078945104,
+      "min_nodal_thickness_mm": 3.299999952316284,
+      "mean_load_defl_increase_pct": 4.402987393320808,
+      "max_load_defl_increase_pct": 5.5761773494947375,
+      "max_peak_disp_increase_pct": 6.192323696294699,
+      "worst_case": "squeeze_AB",
+      "case_load_displacement_change_pct": {
+        "back": 4.8617851627392294,
+        "side_A": 3.033527918029244,
+        "side_B": 3.0988992300440943,
+        "tongue_side": 4.6791362680703275,
+        "letter_side": 5.1683984315472165,
+        "squeeze_AB": 5.5761773494947375
+      }
+    },
+    {
+      "pitch_mm": 3.2,
+      "support": "both",
+      "light_mm": 0.35,
+      "mass_saving_pct": 3.5554641486472693,
+      "min_nodal_thickness_mm": 3.1500000953674316,
+      "mean_load_defl_increase_pct": 8.020287055380651,
+      "max_load_defl_increase_pct": 10.173316788941023,
+      "max_peak_disp_increase_pct": 11.534303608026386,
+      "worst_case": "squeeze_AB",
+      "case_load_displacement_change_pct": {
+        "back": 8.82616916922332,
+        "side_A": 5.466830101896725,
+        "side_B": 5.597817770188995,
+        "tongue_side": 8.648992532186227,
+        "letter_side": 9.408595969847621,
+        "squeeze_AB": 10.173316788941023
+      }
+    },
+    {
+      "pitch_mm": 5.2,
+      "support": "both_tongue",
+      "light_mm": 0.0,
+      "mass_saving_pct": 0.0,
+      "min_nodal_thickness_mm": 3.5,
+      "mean_load_defl_increase_pct": 0.0,
+      "max_load_defl_increase_pct": 0.0,
+      "max_peak_disp_increase_pct": 0.0,
+      "worst_case": "back",
+      "case_load_displacement_change_pct": {
+        "back": 0.0,
+        "side_A": 0.0,
+        "side_B": 0.0,
+        "tongue_side": 0.0,
+        "letter_side": 0.0,
+        "squeeze_AB": 0.0
+      }
+    },
+    {
+      "pitch_mm": 5.2,
+      "support": "both_tongue",
+      "light_mm": 0.2,
+      "mass_saving_pct": 2.0296697099808525,
+      "min_nodal_thickness_mm": 3.299999952316284,
+      "mean_load_defl_increase_pct": 5.0623554425551545,
+      "max_load_defl_increase_pct": 6.437406801570256,
+      "max_peak_disp_increase_pct": 7.243391945889099,
+      "worst_case": "tongue_side",
+      "case_load_displacement_change_pct": {
+        "back": 5.0668869971377095,
+        "side_A": 4.010791674176306,
+        "side_B": 4.031605541832661,
+        "tongue_side": 6.437406801570256,
+        "letter_side": 5.096293912232452,
+        "squeeze_AB": 5.731147728381547
+      }
+    },
+    {
+      "pitch_mm": 5.2,
+      "support": "both_tongue",
+      "light_mm": 0.35,
+      "mass_saving_pct": 3.555765152363155,
+      "min_nodal_thickness_mm": 3.1500000953674316,
+      "mean_load_defl_increase_pct": 9.244362165205091,
+      "max_load_defl_increase_pct": 11.894160558231626,
+      "max_peak_disp_increase_pct": 13.462248747058059,
+      "worst_case": "tongue_side",
+      "case_load_displacement_change_pct": {
+        "back": 9.202172730164481,
+        "side_A": 7.290532276022321,
+        "side_B": 7.343010389199356,
+        "tongue_side": 11.894160558231626,
+        "letter_side": 9.276892104151013,
+        "squeeze_AB": 10.459404933461759
+      }
+    }
+  ],
+  "limits": "网格几何与仿真仅用于尺寸复核和相对选型。材料、打印、装配、承载及疲劳性能未实测。",
+  "flagged_vs_original": {
+    "inward": {
+      "matched": 2785,
+      "max_center_shift_mm": 0.0,
+      "max_chord_delta_mm": 7.748603820800781e-06
+    },
+    "outward": {
+      "matched": 24,
+      "max_center_shift_mm": 0.0,
+      "max_chord_delta_mm": 2.6151537895202637e-06
+    }
+  }
+}
