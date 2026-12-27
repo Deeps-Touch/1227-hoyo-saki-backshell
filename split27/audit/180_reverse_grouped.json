@@ -1,0 +1,206 @@
+{
+  "plan_sha256": "f53979db31db1d4315e3c0c8dfa0a92c82001d965053698bf1c98415053c5e48",
+  "assembly_sha256": {
+    "A": "0cfa70004a1ce6ae1c881d89417fe0f5e73094f8f3b9c881703e368b16f44a28",
+    "B": "581724a2ac00c826716b06b444cb92effce9074d374e1a34da7ab2d29cd451e5",
+    "C": "8bf647ff6ae4a58ca74b0c1c149aa6dcd517efe473160611c27151564615cc2b",
+    "D": "ba60389144653cec3b7234522ed709b41470495415e25de2b1f09244ac58ac4c",
+    "E": "9221636af1f1c47d477804ac4719a6576dda523c27cce20a3cc91c7fc9cded71",
+    "K01": "57578782b1c64198424f037d2e413f0402f5514ad2d6c0032fa048059a40b18c",
+    "K02": "7770ede3aedd2e6dac1cbed10f847448100d358de81e249b1aecdb02217457cf",
+    "K03": "ca701dad2fd07d4454b0a44dc1a4060bba47cf9ebcdb5b9435b2d39abd8ebfb5",
+    "K04": "4b70363244b879d653a8cde8db50ff7ca0f65f9843aeb80ea491831fd71196a9",
+    "K05": "4bdd418e7d0e4561caa71e129e6ddd89496df67d737634235e9d16d469c99164",
+    "K06": "82c06ff37b1217be8e82c67092d916a23042f9cea26d28d289a3ac82beaf9198",
+    "K07": "a2707385dd95a8ead2b1dcc8cb4da973aa179875e11f853c836dc11f30b55f09",
+    "K08": "467e93d00bcd8d35774fc3995d5649e1dafdef6e362b15fbc2a65d054e3419f9",
+    "K09": "b4e36327b719f15bc6ba376e2fb3f6961cc46610244109b2b719aea8aa3c4e0b",
+    "K10": "adda2b96f45137961d7e987c768919479728c6c5abf03454007608865e268e3a",
+    "K11": "cad1a46971f0d2c5056c73a75103c6b08c050922d5c93f99c1b480ecc1dbae58",
+    "K12": "02c078ae25d3d4d0ea794958a2d39540b0f2f23fb58da94417c341acbe09f760"
+  },
+  "steps": [
+    {
+      "fixed": "D",
+      "moving": "C",
+      "seam": "B",
+      "offset_mm": -38.672433651352954,
+      "keys": [
+        {
+          "pin": "K10",
+          "fixed_receiver": "D",
+          "moving_receiver": "C",
+          "interference": []
+        },
+        {
+          "pin": "K11",
+          "fixed_receiver": "D",
+          "moving_receiver": "C",
+          "interference": []
+        },
+        {
+          "pin": "K12",
+          "fixed_receiver": "D",
+          "moving_receiver": "C",
+          "interference": []
+        }
+      ],
+      "movement_per_mm": [
+        0.00773244673027059,
+        0.773244673027059,
+        0.6340606318821883
+      ],
+      "stationary_margin_mm": {
+        "D": -7.64217725901517e-06
+      },
+      "moving_margin_mm": {
+        "C": -7.4934418279326565e-06
+      },
+      "minimum_mm": -7.64217725901517e-06,
+      "ok": true
+    },
+    {
+      "fixed": "B",
+      "moving": "CD",
+      "seam": "T",
+      "offset_mm": -85.43550091709938,
+      "keys": [
+        {
+          "pin": "K07",
+          "fixed_receiver": "B",
+          "moving_receiver": "C",
+          "interference": []
+        },
+        {
+          "pin": "K08",
+          "fixed_receiver": "B",
+          "moving_receiver": "C",
+          "interference": []
+        },
+        {
+          "pin": "K09",
+          "fixed_receiver": "B",
+          "moving_receiver": "C",
+          "interference": []
+        }
+      ],
+      "movement_per_mm": [
+        -0.017022258792938588,
+        -1.1348172528625726,
+        0.23983622029103818
+      ],
+      "stationary_margin_mm": {
+        "B": -4.054024074662266e-06
+      },
+      "moving_margin_mm": {
+        "C": -4.156023720724988e-06,
+        "D": 93.15193781117624,
+        "K10": 100.27006110261583,
+        "K11": 98.51082631696829,
+        "K12": 99.7543064656355
+      },
+      "minimum_mm": -4.156023720724988e-06,
+      "ok": true
+    },
+    {
+      "fixed": "E",
+      "moving": "BCD",
+      "seam": "R",
+      "offset_mm": 80.19903687724945,
+      "keys": [
+        {
+          "pin": "K04",
+          "fixed_receiver": "E",
+          "moving_receiver": "B",
+          "interference": []
+        },
+        {
+          "pin": "K05",
+          "fixed_receiver": "E",
+          "moving_receiver": "C",
+          "interference": []
+        },
+        {
+          "pin": "K06",
+          "fixed_receiver": "E",
+          "moving_receiver": "D",
+          "interference": []
+        }
+      ],
+      "movement_per_mm": [
+        1.060571929492069,
+        0.04061990489954625,
+        0.5033370877558723
+      ],
+      "stationary_margin_mm": {
+        "E": -4.533465258305114e-06
+      },
+      "moving_margin_mm": {
+        "B": -5.074507015478957e-06,
+        "C": -5.074507015478957e-06,
+        "D": -4.245835029337286e-06,
+        "K07": 65.86300932205955,
+        "K08": 25.535380502496352,
+        "K09": 106.24131486261608,
+        "K10": 62.86363890376651,
+        "K11": 99.53965912053516,
+        "K12": 28.264014909432902
+      },
+      "minimum_mm": -5.074507015478957e-06,
+      "ok": true
+    },
+    {
+      "fixed": "A",
+      "moving": "BCDE",
+      "seam": "L",
+      "offset_mm": -81.68129440787675,
+      "keys": [
+        {
+          "pin": "K01",
+          "fixed_receiver": "A",
+          "moving_receiver": "B",
+          "interference": []
+        },
+        {
+          "pin": "K02",
+          "fixed_receiver": "A",
+          "moving_receiver": "C",
+          "interference": []
+        },
+        {
+          "pin": "K03",
+          "fixed_receiver": "A",
+          "moving_receiver": "D",
+          "interference": []
+        }
+      ],
+      "movement_per_mm": [
+        -1.0453636324768403,
+        0.038469381675147726,
+        0.5363709094018527
+      ],
+      "stationary_margin_mm": {
+        "A": -4.368954535038938e-06
+      },
+      "moving_margin_mm": {
+        "B": -5.479106505390519e-06,
+        "C": -5.479106505390519e-06,
+        "D": -4.153669053152953e-06,
+        "E": 132.7971115337691,
+        "K04": 144.56148353278763,
+        "K05": 130.84384287307262,
+        "K06": 131.4348250867142,
+        "K07": 62.73467223577538,
+        "K08": 106.30748815036736,
+        "K09": 25.708197269546375,
+        "K10": 61.5296979818042,
+        "K11": 28.17784269286898,
+        "K12": 99.22476042875851
+      },
+      "minimum_mm": -5.479106505390519e-06,
+      "ok": true
+    }
+  ],
+  "ok": true,
+  "scope": "Isolated subassemblies. Positive translation means motion along listed vector in assembly coordinates. First seat the new keys halfway into the fixed side, then slide the moving side along the same vector with all new keys engaged together. Opposed half-spaces protect all previously installed pins and shells during approach. A swept convex envelope and exact triangle contact test verify each pin against both subassemblies. Allows 0.0001 mm float plane tolerance. Does not simulate glue, warping, physical fit or retention."
+}

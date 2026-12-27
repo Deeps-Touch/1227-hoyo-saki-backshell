@@ -1,5 +1,7 @@
 # 河妖 · Kigurumi 后壳
 
+[小平台分件与定位扁榫](split27/README.md)　·　[打开 v2.6 自动分件](https://deeps-touch.github.io/splat-atlas/print/?series=v8&part=back&origin=v26&split=1&bed=180x180x180)　·　[v2.2 内壁光影修复](clean22/README.md)　·　[滑动查看修复前后](https://deeps-touch.github.io/splat-atlas/records/hoyo-backshell/inside22.html)
+
 ## v2.3 至 v2.6　从原厚裸壳到分段风口
 
 [在线看最新设计](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v26)　·　[四款试印与结构说明](prompts/hoyo-structure.txt)　·　[实物字牌对照](https://deeps-touch.github.io/splat-atlas/#docs/hoyo-backshell-v26?doc=hoyo-report)　·　[对照两款锋翼](https://deeps-touch.github.io/splat-atlas/compare/?a=v25&b=v26)

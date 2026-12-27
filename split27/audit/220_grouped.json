@@ -1,0 +1,53 @@
+{
+  "plan_sha256": "afd4b6218cb57a2408c3f582751ee51dc95913468cb6087365ead21ac9807b6b",
+  "assembly_sha256": {
+    "A": "860c18366ec06d6368be81304004ad4cf718712a593073efcf3a016d5b8e341a",
+    "B": "2728294c716041864e2e6b66da0bc14c41af016b46df1663869ac5e357f87266",
+    "K01": "53d8c15b7a7636481c0100fa03641087121cc94409198a7fbb2e4e1fc5c5b2df",
+    "K02": "62985141bcbc8b983ccc9a397604f0776f7a75c89c182de9512047818426c797",
+    "K03": "1623c4be497633a90ad7b2150539226c0a3145e6389c19fbd517f292f9029e01"
+  },
+  "steps": [
+    {
+      "fixed": "A",
+      "moving": "B",
+      "seam": "Y5",
+      "offset_mm": -50.69431339982739,
+      "keys": [
+        {
+          "pin": "K01",
+          "fixed_receiver": "A",
+          "moving_receiver": "B",
+          "interference": []
+        },
+        {
+          "pin": "K02",
+          "fixed_receiver": "A",
+          "moving_receiver": "B",
+          "interference": []
+        },
+        {
+          "pin": "K03",
+          "fixed_receiver": "A",
+          "moving_receiver": "B",
+          "interference": []
+        }
+      ],
+      "movement_per_mm": [
+        -0.007475453085352439,
+        -0.8692387308549347,
+        -0.4943360662372014
+      ],
+      "stationary_margin_mm": {
+        "A": -5.0758566487729695e-06
+      },
+      "moving_margin_mm": {
+        "B": -5.32921718132684e-06
+      },
+      "minimum_mm": -5.32921718132684e-06,
+      "ok": true
+    }
+  ],
+  "ok": true,
+  "scope": "Isolated subassemblies. Positive translation means motion along listed vector in assembly coordinates. First seat the new keys halfway into the fixed side, then slide the moving side along the same vector with all new keys engaged together. Opposed half-spaces protect all previously installed pins and shells during approach. A swept convex envelope and exact triangle contact test verify each pin against both subassemblies. Allows 0.0001 mm float plane tolerance. Does not simulate glue, warping, physical fit or retention."
+}

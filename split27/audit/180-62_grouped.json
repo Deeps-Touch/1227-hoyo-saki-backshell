@@ -1,0 +1,319 @@
+{
+  "plan_sha256": "80fe22928620016b047eb16e37cd976e7573824d83ab934b243b339c4f7ae570",
+  "assembly_sha256": {
+    "A": "a3c23951e59120cdb13a1b4af45a6f6a5ebe8c051797bbb7135b1ebb9500aac3",
+    "B": "8cf15488dc666f6a00e4ba8f42fbbf156291c6db1d9e32139ed4408ed93fabf1",
+    "C": "0c871c42f8592eae6411aeb40316c7a01adf2218d51b60b73ab5774300350bf3",
+    "D": "44e11a0754a354c6275ab6c43cd3d39756c6411be1b66958e47e1cb69444fec5",
+    "E": "f54d73c0504e8a94f874acc2e645f36457bdbb24e86c78f3ce0ea034c1521975",
+    "F": "3508bcf9c1cbb611b489c89bc4f7a783435bf09b0b751396426a38cf43273525",
+    "G": "fa24068dc8aba1a1d748e9a7a4aa60baf821634140a06e36b7598602b55fe8cf",
+    "K01": "1d3ee57004d67bfc1d9eeac971378f99d465ec78e736ad3bf9fc5b4926db68dc",
+    "K02": "89cd8419105afe1afa8069ec8d49e5ea8a4af70b4bdd29be971d8bd589a050a6",
+    "K03": "01b016d8d2b16baf1f50ca877cf02f637e191a9e3a8a7a42079c2a5c944beebe",
+    "K04": "83a347837c7d07f9a5112a1216d0f03973675550c2f4cd9b12fc25416a424f38",
+    "K05": "e34db63562af07412c8b85392c1182a616aeeb23655599be2e5f70886f39b99d",
+    "K06": "a733bfc848718a3f86b38eb75871d789a52456d84afa4b87955f168d46361c78",
+    "K07": "8341cdb75d65fd6904a854f7e4ec3fffffeb6f70e3b4414ea01381cb0d8fc0e2",
+    "K08": "24e58c4c9478dcc4fa590a3b16f285b641816071bc7ffac2a72c158d75c7e765",
+    "K09": "949e0aa7bca5bc2fd524b799168f4d951e39e84c0bf7617af5d75816dcb798ee",
+    "K10": "4df8e747660f6285c3b9ca6fce19669bbf46966dcb029a30dc350b297dff636d",
+    "K11": "d41b74a292507a759793ed12586b36a0e781a12a018accc028a9d72a65f0708e",
+    "K12": "e02cd2078c283891450fed389e6658414a5b57143b9840943a3be599d7d70dd0",
+    "K13": "4d0def7fbd29ed0cfbd76d6d63105bd70226de07791850dee686e5431751bca7",
+    "K14": "9576b6f808566a70ea79b9c752539dca428bfc91059b8e3a2759a2eecb6fe875",
+    "K15": "72aac9be46410eb23da554de0dd18ea60c084cc16f85603cd526fb65802d4712",
+    "K16": "c397e3498d91b523005b6ee8f02ac4185a467197588e630e351f2c145af77d43",
+    "K17": "c6285e36f5b2d1a665136c157006e3c735b9751e800d34b62743c15154d1ff2c",
+    "K18": "42b81abf5627b66edeace03ae92240869e051c342324d800672487f7f6416eba",
+    "K19": "b707146d64587ef89112d45a9f8291c122a02e6144e35ed93fbd556e9ff294c5",
+    "K20": "ee2bcbf7769d711df4ecd471e0b16cecf7b82acfb05d2cdb2c60e131d891a96c"
+  },
+  "steps": [
+    {
+      "fixed": "A",
+      "moving": "B",
+      "seam": "Y5",
+      "offset_mm": -53.31192594558132,
+      "keys": [
+        {
+          "pin": "K05",
+          "fixed_receiver": "A",
+          "moving_receiver": "B",
+          "interference": []
+        },
+        {
+          "pin": "K06",
+          "fixed_receiver": "A",
+          "moving_receiver": "B",
+          "interference": []
+        },
+        {
+          "pin": "K07",
+          "fixed_receiver": "A",
+          "moving_receiver": "B",
+          "interference": []
+        }
+      ],
+      "movement_per_mm": [
+        -0.007475453085352439,
+        -0.8692387308549347,
+        -0.4943360662372014
+      ],
+      "stationary_margin_mm": {
+        "A": -4.070389522325968e-06
+      },
+      "moving_margin_mm": {
+        "B": -4.212685240645442e-06
+      },
+      "minimum_mm": -4.212685240645442e-06,
+      "ok": true
+    },
+    {
+      "fixed": "F",
+      "moving": "G",
+      "seam": "Y5",
+      "offset_mm": -53.27112594558132,
+      "keys": [
+        {
+          "pin": "K18",
+          "fixed_receiver": "F",
+          "moving_receiver": "G",
+          "interference": []
+        },
+        {
+          "pin": "K19",
+          "fixed_receiver": "F",
+          "moving_receiver": "G",
+          "interference": []
+        },
+        {
+          "pin": "K20",
+          "fixed_receiver": "F",
+          "moving_receiver": "G",
+          "interference": []
+        }
+      ],
+      "movement_per_mm": [
+        -0.007475453085352439,
+        -0.8692387308549347,
+        -0.4943360662372014
+      ],
+      "stationary_margin_mm": {
+        "F": -4.011067730402829e-06
+      },
+      "moving_margin_mm": {
+        "G": -4.363525391681833e-06
+      },
+      "minimum_mm": -4.363525391681833e-06,
+      "ok": true
+    },
+    {
+      "fixed": "D",
+      "moving": "E",
+      "seam": "B",
+      "offset_mm": -40.6791099387099,
+      "keys": [
+        {
+          "pin": "K15",
+          "fixed_receiver": "D",
+          "moving_receiver": "E",
+          "interference": []
+        },
+        {
+          "pin": "K16",
+          "fixed_receiver": "D",
+          "moving_receiver": "E",
+          "interference": []
+        },
+        {
+          "pin": "K17",
+          "fixed_receiver": "D",
+          "moving_receiver": "E",
+          "interference": []
+        }
+      ],
+      "movement_per_mm": [
+        -0.00773244673027059,
+        -0.773244673027059,
+        -0.6340606318821883
+      ],
+      "stationary_margin_mm": {
+        "D": -7.444070242001999e-06
+      },
+      "moving_margin_mm": {
+        "E": -7.732107135893784e-06
+      },
+      "minimum_mm": -7.732107135893784e-06,
+      "ok": true
+    },
+    {
+      "fixed": "DE",
+      "moving": "C",
+      "seam": "T",
+      "offset_mm": -89.77771960779936,
+      "keys": [
+        {
+          "pin": "K12",
+          "fixed_receiver": "D",
+          "moving_receiver": "C",
+          "interference": []
+        },
+        {
+          "pin": "K13",
+          "fixed_receiver": "D",
+          "moving_receiver": "C",
+          "interference": []
+        },
+        {
+          "pin": "K14",
+          "fixed_receiver": "D",
+          "moving_receiver": "C",
+          "interference": []
+        }
+      ],
+      "movement_per_mm": [
+        0.017022258792938588,
+        1.1348172528625726,
+        -0.23983622029103818
+      ],
+      "stationary_margin_mm": {
+        "D": -4.204821223652289e-06,
+        "E": 97.70827682677049,
+        "K15": 105.39780195275706,
+        "K16": 104.6258376248156,
+        "K17": 103.7328069827791
+      },
+      "moving_margin_mm": {
+        "C": -4.0775617833332944e-06
+      },
+      "minimum_mm": -4.204821223652289e-06,
+      "ok": true
+    },
+    {
+      "fixed": "CDE",
+      "moving": "FG",
+      "seam": "XR",
+      "offset_mm": 76.86607882424107,
+      "keys": [
+        {
+          "pin": "K08",
+          "fixed_receiver": "C",
+          "moving_receiver": "F",
+          "interference": []
+        },
+        {
+          "pin": "K09",
+          "fixed_receiver": "D",
+          "moving_receiver": "F",
+          "interference": []
+        },
+        {
+          "pin": "K10",
+          "fixed_receiver": "D",
+          "moving_receiver": "G",
+          "interference": []
+        },
+        {
+          "pin": "K11",
+          "fixed_receiver": "E",
+          "moving_receiver": "G",
+          "interference": []
+        }
+      ],
+      "movement_per_mm": [
+        -1.0216257823115562,
+        -0.03626771527206025,
+        -0.5820976834762411
+      ],
+      "stationary_margin_mm": {
+        "C": -5.869148623105502e-06,
+        "D": -5.869148623105502e-06,
+        "E": -5.2717910818955716e-06,
+        "K12": 74.29012616870043,
+        "K13": 30.720527696226014,
+        "K14": 116.3355598945025,
+        "K15": 70.62836529795678,
+        "K16": 33.10570530174233,
+        "K17": 107.3972415271488
+      },
+      "moving_margin_mm": {
+        "F": -3.966678448819039e-06,
+        "G": -3.9758216701102356e-06,
+        "K18": 38.632437379440546,
+        "K19": 35.66510439634091,
+        "K20": 37.499431573548165
+      },
+      "minimum_mm": -5.869148623105502e-06,
+      "ok": true
+    },
+    {
+      "fixed": "CDEFG",
+      "moving": "AB",
+      "seam": "XL",
+      "offset_mm": -81.42706139901344,
+      "keys": [
+        {
+          "pin": "K01",
+          "fixed_receiver": "C",
+          "moving_receiver": "A",
+          "interference": []
+        },
+        {
+          "pin": "K02",
+          "fixed_receiver": "D",
+          "moving_receiver": "A",
+          "interference": []
+        },
+        {
+          "pin": "K03",
+          "fixed_receiver": "E",
+          "moving_receiver": "B",
+          "interference": []
+        },
+        {
+          "pin": "K04",
+          "fixed_receiver": "D",
+          "moving_receiver": "B",
+          "interference": []
+        }
+      ],
+      "movement_per_mm": [
+        1.0200961392529473,
+        -0.0367234610131061,
+        -0.5848066831957732
+      ],
+      "stationary_margin_mm": {
+        "C": -5.1705066965723745e-06,
+        "D": -5.1705066965723745e-06,
+        "E": -3.909408633262501e-06,
+        "F": 145.8671099588541,
+        "G": 144.23402671884924,
+        "K08": 154.07149072109752,
+        "K09": 146.44755612938465,
+        "K10": 143.46787502666197,
+        "K11": 142.08210368616216,
+        "K12": 68.94084585704218,
+        "K13": 113.98010128482224,
+        "K14": 29.36431949119278,
+        "K15": 66.42498205354678,
+        "K16": 105.97347700591132,
+        "K17": 32.415285194574004,
+        "K18": 197.92193887254933,
+        "K19": 196.84947350389754,
+        "K20": 189.50886655992235
+      },
+      "moving_margin_mm": {
+        "A": -4.041986130687292e-06,
+        "B": -3.908637381755398e-06,
+        "K05": 34.7246134708586,
+        "K06": 26.430953074252244,
+        "K07": 33.74828164299001
+      },
+      "minimum_mm": -5.1705066965723745e-06,
+      "ok": true
+    }
+  ],
+  "ok": true,
+  "scope": "Isolated subassemblies. Positive translation means motion along listed vector in assembly coordinates. First seat the new keys halfway into the fixed side, then slide the moving side along the same vector with all new keys engaged together. Opposed half-spaces protect all previously installed pins and shells during approach. A swept convex envelope and exact triangle contact test verify each pin against both subassemblies. Allows 0.0001 mm float plane tolerance. Does not simulate glue, warping, physical fit or retention."
+}

@@ -1,0 +1,1376 @@
+{
+  "plan": "9f20f149f4f3a013e4482657f177666fc90c8861e14804eb5ea80b23dd64d616",
+  "source": "4428e628b604a9e5405c76cdc98d07a1f36b39e0030433afbb6e860132d161e0",
+  "size_mm": [
+    200.0,
+    200.0,
+    200.0
+  ],
+  "margin_mm": 3.0,
+  "files": {
+    "A": {
+      "assembly": {
+        "sha256": "32bda27d985bc7e0ef34929c874ac84f9d9782df2272b2067cabab960e6c7d8c",
+        "vertices": 221430,
+        "triangles": 442968,
+        "components": 1,
+        "volume_mm3": 195967.90561726652,
+        "min_area_mm2": 1.0208404492959741e-08,
+        "euler": -54,
+        "genus": 28.0,
+        "bounds_mm": [
+          [
+            -115.59497833251953,
+            -146.6630401611328,
+            -166.6935272216797
+          ],
+          [
+            85.77361297607422,
+            33.546539306640625,
+            22.753787994384766
+          ]
+        ],
+        "size_mm": [
+          201.36859130859375,
+          180.20957946777344,
+          189.44731521606445
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "printed": {
+        "sha256": "c19d135a420e0571a76191161cdfa108fff568d698a80758ae2e530c7c08fb16",
+        "vertices": 221430,
+        "triangles": 442968,
+        "components": 1,
+        "volume_mm3": 195967.9060063228,
+        "min_area_mm2": 8.80368241288722e-09,
+        "euler": -54,
+        "genus": 28.0,
+        "bounds_mm": [
+          [
+            5.353508472442627,
+            10.074620246887207,
+            0.0
+          ],
+          [
+            194.646484375,
+            189.92538452148438,
+            192.3754119873047
+          ]
+        ],
+        "size_mm": [
+          189.29297590255737,
+          179.85076427459717,
+          192.3754119873047
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "alignment": {
+        "given_transform": true,
+        "det": 0.9999999999999994,
+        "orthogonality_error": 5.551115123125783e-16,
+        "max_symmetric_vertex_deviation_mm": 1.1120905306068214e-05,
+        "zero_based_bed_placement_ok": true,
+        "centered_xy_frame": false,
+        "fits_with_xy_margin": true,
+        "free_mm": [
+          4.707024097442627,
+          14.149235725402832,
+          7.6245880126953125
+        ],
+        "height_spare_mm": 7.6245880126953125,
+        "body_ok": true,
+        "ok": true
+      },
+      "ok": true
+    },
+    "B": {
+      "assembly": {
+        "sha256": "31318b32e50ba7cef238cc1341badfa36b61919fc244cde283b24151dd23f0e0",
+        "vertices": 203745,
+        "triangles": 407602,
+        "components": 1,
+        "volume_mm3": 186179.08381436448,
+        "min_area_mm2": 3.6384378183004014e-08,
+        "euler": -56,
+        "genus": 29.0,
+        "bounds_mm": [
+          [
+            -115.88825988769531,
+            -62.15555191040039,
+            -161.5699005126953
+          ],
+          [
+            83.59833526611328,
+            146.1030731201172,
+            58.41442108154297
+          ]
+        ],
+        "size_mm": [
+          199.4865951538086,
+          208.25862503051758,
+          219.98432159423828
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "printed": {
+        "sha256": "fecfed41ded3cff6fa2ec49bd2706dd9c51b778b853010cf3bbb78f9348100f5",
+        "vertices": 203745,
+        "triangles": 407602,
+        "components": 1,
+        "volume_mm3": 186179.08568481184,
+        "min_area_mm2": 3.979772432260188e-08,
+        "euler": -56,
+        "genus": 29.0,
+        "bounds_mm": [
+          [
+            5.934685707092285,
+            6.666161060333252,
+            0.0
+          ],
+          [
+            194.0653076171875,
+            193.33383178710938,
+            192.57676696777344
+          ]
+        ],
+        "size_mm": [
+          188.13062191009521,
+          186.66767072677612,
+          192.57676696777344
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "alignment": {
+        "given_transform": true,
+        "det": 0.9999999999999993,
+        "orthogonality_error": 6.661338147750939e-16,
+        "max_symmetric_vertex_deviation_mm": 1.2950411302185759e-05,
+        "zero_based_bed_placement_ok": true,
+        "centered_xy_frame": false,
+        "fits_with_xy_margin": true,
+        "free_mm": [
+          5.869378089904785,
+          7.332329273223877,
+          7.4232330322265625
+        ],
+        "height_spare_mm": 7.4232330322265625,
+        "body_ok": true,
+        "ok": true
+      },
+      "ok": true
+    },
+    "C": {
+      "assembly": {
+        "sha256": "48730548a1c338547ab7c65088fa7b9b702db73f34808a67d360e04665d8ada6",
+        "vertices": 111199,
+        "triangles": 222478,
+        "components": 1,
+        "volume_mm3": 113706.60423074984,
+        "min_area_mm2": 1.0208404492959741e-08,
+        "euler": -40,
+        "genus": 21.0,
+        "bounds_mm": [
+          [
+            63.87120819091797,
+            -118.2669677734375,
+            -147.7364501953125
+          ],
+          [
+            115.90733337402344,
+            112.35337829589844,
+            51.11637496948242
+          ]
+        ],
+        "size_mm": [
+          52.03612518310547,
+          230.62034606933594,
+          198.85282516479492
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "printed": {
+        "sha256": "57d1c430c257e18a7801f244a97bcff0543be6953e857875044fb05d2491cd90",
+        "vertices": 111199,
+        "triangles": 222478,
+        "components": 1,
+        "volume_mm3": 113706.60415405652,
+        "min_area_mm2": 1.3631657564971635e-08,
+        "euler": -40,
+        "genus": 21.0,
+        "bounds_mm": [
+          [
+            15.343149185180664,
+            13.564435958862305,
+            0.0
+          ],
+          [
+            184.65704345703125,
+            186.43336486816406,
+            169.3217315673828
+          ]
+        ],
+        "size_mm": [
+          169.3138942718506,
+          172.86892890930176,
+          169.3217315673828
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "alignment": {
+        "given_transform": true,
+        "det": 1.0000000000000007,
+        "orthogonality_error": 6.661338147750939e-16,
+        "max_symmetric_vertex_deviation_mm": 1.2587603264550435e-05,
+        "zero_based_bed_placement_ok": true,
+        "centered_xy_frame": false,
+        "fits_with_xy_margin": true,
+        "free_mm": [
+          24.686105728149414,
+          21.131071090698242,
+          30.678268432617188
+        ],
+        "height_spare_mm": 30.678268432617188,
+        "body_ok": true,
+        "ok": true
+      },
+      "ok": true
+    },
+    "K01": {
+      "assembly": {
+        "sha256": "31218b28362e934e02172b15d7aaee99f3e57ca06b786666b0263cca07ebadf1",
+        "vertices": 32,
+        "triangles": 60,
+        "components": 1,
+        "volume_mm3": 21.419554763319727,
+        "min_area_mm2": 0.051967673240153514,
+        "euler": 2,
+        "genus": 0.0,
+        "bounds_mm": [
+          [
+            63.10795974731445,
+            -15.505635261535645,
+            -146.2089080810547
+          ],
+          [
+            67.61837768554688,
+            -11.28848934173584,
+            -142.721435546875
+          ]
+        ],
+        "size_mm": [
+          4.510417938232422,
+          4.217145919799805,
+          3.4874725341796875
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "printed": {
+        "sha256": "e7625841a8bb78a6030f378fa7a35f6a8f80744f88e9732eae7bf4fe02d089af",
+        "vertices": 32,
+        "triangles": 60,
+        "components": 1,
+        "volume_mm3": 21.419556194762396,
+        "min_area_mm2": 0.051967866897588026,
+        "euler": 2,
+        "genus": 0.0,
+        "bounds_mm": [
+          [
+            97.88291931152344,
+            97.3831558227539,
+            0.0
+          ],
+          [
+            102.11708068847656,
+            102.6168441772461,
+            1.193906307220459
+          ]
+        ],
+        "size_mm": [
+          4.234161376953125,
+          5.2336883544921875,
+          1.193906307220459
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "alignment": {
+        "given_transform": true,
+        "det": 0.9999999999999997,
+        "orthogonality_error": 7.771561172376096e-16,
+        "max_symmetric_vertex_deviation_mm": 4.166642676685419e-06,
+        "zero_based_bed_placement_ok": true,
+        "centered_xy_frame": false,
+        "fits_with_xy_margin": true,
+        "free_mm": [
+          189.76583862304688,
+          188.7663116455078,
+          198.80609369277954
+        ],
+        "height_spare_mm": 198.80609369277954,
+        "body_ok": true,
+        "ok": true
+      },
+      "ok": true
+    },
+    "K02": {
+      "assembly": {
+        "sha256": "3fff15dc2473f5a1052e4f2079d3ebe687325e188b01c55e271be451ad7c1b9e",
+        "vertices": 32,
+        "triangles": 60,
+        "components": 1,
+        "volume_mm3": 51.092486735348835,
+        "min_area_mm2": 0.050207923933051214,
+        "euler": 2,
+        "genus": 0.0,
+        "bounds_mm": [
+          [
+            61.75176239013672,
+            50.41402816772461,
+            -130.99472045898438
+          ],
+          [
+            67.57103729248047,
+            55.985164642333984,
+            -124.3195571899414
+          ]
+        ],
+        "size_mm": [
+          5.81927490234375,
+          5.571136474609375,
+          6.675163269042969
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "printed": {
+        "sha256": "7793dd2ccdbb4b8a863ea3f20dc33bd4dd6109b7c2ed17a011bb7b7a143bbea6",
+        "vertices": 32,
+        "triangles": 60,
+        "components": 1,
+        "volume_mm3": 51.09247120102115,
+        "min_area_mm2": 0.05020808567397718,
+        "euler": 2,
+        "genus": 0.0,
+        "bounds_mm": [
+          [
+            96.4002914428711,
+            96.75624084472656,
+            0.0
+          ],
+          [
+            103.5997085571289,
+            103.24375915527344,
+            1.6042609214782715
+          ]
+        ],
+        "size_mm": [
+          7.1994171142578125,
+          6.487518310546875,
+          1.6042609214782715
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "alignment": {
+        "given_transform": true,
+        "det": 0.9999999999999997,
+        "orthogonality_error": 6.661338147750939e-16,
+        "max_symmetric_vertex_deviation_mm": 4.533522547022575e-06,
+        "zero_based_bed_placement_ok": true,
+        "centered_xy_frame": false,
+        "fits_with_xy_margin": true,
+        "free_mm": [
+          186.8005828857422,
+          187.51248168945312,
+          198.39573907852173
+        ],
+        "height_spare_mm": 198.39573907852173,
+        "body_ok": true,
+        "ok": true
+      },
+      "ok": true
+    },
+    "K03": {
+      "assembly": {
+        "sha256": "84e7b2a369af986202dec2e7a8ad0e3d7a2e48bfb325a1ff23f34977ff2d05f3",
+        "vertices": 32,
+        "triangles": 60,
+        "components": 1,
+        "volume_mm3": 51.092517975200245,
+        "min_area_mm2": 0.06398716262938636,
+        "euler": 2,
+        "genus": 0.0,
+        "bounds_mm": [
+          [
+            -113.1588363647461,
+            -43.80667495727539,
+            -33.75251388549805
+          ],
+          [
+            -110.8804931640625,
+            -36.66707992553711,
+            -26.524152755737305
+          ]
+        ],
+        "size_mm": [
+          2.2783432006835938,
+          7.139595031738281,
+          7.228361129760742
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "printed": {
+        "sha256": "38c91f2851f2888256608629acb687c858c00196c5a7208a13d278defb967c78",
+        "vertices": 32,
+        "triangles": 60,
+        "components": 1,
+        "volume_mm3": 51.09250952592205,
+        "min_area_mm2": 0.06398609627997581,
+        "euler": 2,
+        "genus": 0.0,
+        "bounds_mm": [
+          [
+            97.19999694824219,
+            97.4000015258789,
+            0.0
+          ],
+          [
+            102.80000305175781,
+            102.5999984741211,
+            1.8000015020370483
+          ]
+        ],
+        "size_mm": [
+          5.600006103515625,
+          5.1999969482421875,
+          1.8000015020370483
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "alignment": {
+        "given_transform": true,
+        "det": 1.0000000000000002,
+        "orthogonality_error": 4.440892098500626e-16,
+        "max_symmetric_vertex_deviation_mm": 5.013987369946904e-06,
+        "zero_based_bed_placement_ok": true,
+        "centered_xy_frame": false,
+        "fits_with_xy_margin": true,
+        "free_mm": [
+          188.39999389648438,
+          188.8000030517578,
+          198.19999849796295
+        ],
+        "height_spare_mm": 198.19999849796295,
+        "body_ok": true,
+        "ok": true
+      },
+      "ok": true
+    },
+    "K04": {
+      "assembly": {
+        "sha256": "46e242968c30e4bb8bb3d71a5c3adf051e465f1b83251e4aa3de9d8f282b5611",
+        "vertices": 32,
+        "triangles": 60,
+        "components": 1,
+        "volume_mm3": 51.09258179864582,
+        "min_area_mm2": 0.0639862271832559,
+        "euler": 2,
+        "genus": 0.0,
+        "bounds_mm": [
+          [
+            -6.744651794433594,
+            29.434913635253906,
+            -160.9301300048828
+          ],
+          [
+            -1.0683873891830444,
+            34.71543884277344,
+            -156.9228515625
+          ]
+        ],
+        "size_mm": [
+          5.676264405250549,
+          5.280525207519531,
+          4.0072784423828125
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "printed": {
+        "sha256": "60aacbfd6afb90a18a6a00b0b5551df4c0c7016cd167e4aa3119b1cf43e63100",
+        "vertices": 32,
+        "triangles": 60,
+        "components": 1,
+        "volume_mm3": 51.092651928131126,
+        "min_area_mm2": 0.06398650004575011,
+        "euler": 2,
+        "genus": 0.0,
+        "bounds_mm": [
+          [
+            97.19999694824219,
+            97.39999389648438,
+            0.0
+          ],
+          [
+            102.80000305175781,
+            102.60000610351562,
+            1.8000088930130005
+          ]
+        ],
+        "size_mm": [
+          5.600006103515625,
+          5.20001220703125,
+          1.8000088930130005
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "alignment": {
+        "given_transform": true,
+        "det": 0.9999999999999998,
+        "orthogonality_error": 3.3306690738754696e-16,
+        "max_symmetric_vertex_deviation_mm": 4.8465861342661125e-06,
+        "zero_based_bed_placement_ok": true,
+        "centered_xy_frame": false,
+        "fits_with_xy_margin": true,
+        "free_mm": [
+          188.39999389648438,
+          188.79998779296875,
+          198.199991106987
+        ],
+        "height_spare_mm": 198.199991106987,
+        "body_ok": true,
+        "ok": true
+      },
+      "ok": true
+    },
+    "K05": {
+      "assembly": {
+        "sha256": "3cd7fa8c7adc55636b95c2f3cde2d7b2fb2de8741ee22b12704d548bf7b590ca",
+        "vertices": 32,
+        "triangles": 60,
+        "components": 1,
+        "volume_mm3": 35.274670407442024,
+        "min_area_mm2": 0.06398559457737063,
+        "euler": 2,
+        "genus": 0.0,
+        "bounds_mm": [
+          [
+            -73.3520736694336,
+            17.578506469726562,
+            -140.1401824951172
+          ],
+          [
+            -68.79937744140625,
+            23.271013259887695,
+            -134.70919799804688
+          ]
+        ],
+        "size_mm": [
+          4.552696228027344,
+          5.692506790161133,
+          5.4309844970703125
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "printed": {
+        "sha256": "e03874738a804922878657536aa8282e3e4f3319d8df05eb48f3068eaa54b4ba",
+        "vertices": 32,
+        "triangles": 60,
+        "components": 1,
+        "volume_mm3": 35.27467954959326,
+        "min_area_mm2": 0.06398522914260522,
+        "euler": 2,
+        "genus": 0.0,
+        "bounds_mm": [
+          [
+            97.5999984741211,
+            97.69999694824219,
+            0.0
+          ],
+          [
+            102.4000015258789,
+            102.30000305175781,
+            1.650009036064148
+          ]
+        ],
+        "size_mm": [
+          4.8000030517578125,
+          4.600006103515625,
+          1.650009036064148
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "winding_conflicts": 0,
+        "duplicates": 0,
+        "degenerate": 0,
+        "cgal_pairs": 0,
+        "ok": true
+      },
+      "alignment": {
+        "given_transform": true,
+        "det": 0.9999999999999998,
+        "orthogonality_error": 8.846341359645473e-17,
+        "max_symmetric_vertex_deviation_mm": 5.003776612660447e-06,
+        "zero_based_bed_placement_ok": true,
+        "centered_xy_frame": false,
+        "fits_with_xy_margin": true,
+        "free_mm": [
+          189.1999969482422,
+          189.39999389648438,
+          198.34999096393585
+        ],
+        "height_spare_mm": 198.34999096393585,
+        "body_ok": true,
+        "ok": true
+      },
+      "ok": true
+    }
+  },
+  "joints": [
+    {
+      "dimensions_mm": [
+        4.000000985377605,
+        1.4000137745148749,
+        4.000002782234467
+      ],
+      "center_deviation_mm": [
+        2.910163288127876e-08,
+        7.483427899579453e-08,
+        -1.0166298851643774e-06
+      ],
+      "target_mm": [
+        4.0,
+        1.4,
+        4.0
+      ],
+      "removed_mm3": 36.72674,
+      "both_sides": [
+        {
+          "axis_mm_per_normal_mm": 1.174653573702111,
+          "perpendicular_side_clearance_nominal": [
+            0.19952737300106457,
+            0.17055635933654564
+          ],
+          "axial": {
+            "min": 2.3499957047131534,
+            "p01": 2.3499958427322576,
+            "median": 2.3500007789449193,
+            "p95": 2.350003661108562,
+            "p99": 2.3500043633822387,
+            "max": 2.3500044323917906,
+            "n": 35
+          },
+          "side_clearance_each": {
+            "min": 0.1999950408935547,
+            "p01": 0.199995453953743,
+            "median": 0.20000028610229492,
+            "p95": 0.20000625550746917,
+            "p99": 0.20000748813152314,
+            "max": 0.20000779628753662,
+            "n": 12
+          },
+          "bottom_allowance_mm": {
+            "min": 0.34999570471315333,
+            "p01": 0.34999584273225726,
+            "median": 0.3500007789449192,
+            "p95": 0.350003661108562,
+            "p99": 0.3500043633822384,
+            "max": 0.35000443239179047,
+            "n": 35
+          },
+          "misses": 0,
+          "adjacent_solid_samples": 4,
+          "ok": true,
+          "part": "A",
+          "sign": -1,
+          "insertion_sweep_cgal_pairs": 0
+        },
+        {
+          "axis_mm_per_normal_mm": 1.174653573702111,
+          "perpendicular_side_clearance_nominal": [
+            0.19952737300106457,
+            0.17055635933654564
+          ],
+          "axial": {
+            "min": 2.3499934720511764,
+            "p01": 2.349993541060728,
+            "median": 2.3499989522214833,
+            "p95": 2.3500028492314797,
+            "p99": 2.3500036854648747,
+            "max": 2.350003823483979,
+            "n": 35
+          },
+          "side_clearance_each": {
+            "min": 0.1999887228012085,
+            "p01": 0.19998963415622711,
+            "median": 0.20000064373016357,
+            "p95": 0.20000606775283813,
+            "p99": 0.2000097393989563,
+            "max": 0.20001065731048584,
+            "n": 12
+          },
+          "bottom_allowance_mm": {
+            "min": 0.34999347205117626,
+            "p01": 0.34999354106072833,
+            "median": 0.34999895222148314,
+            "p95": 0.35000284923147956,
+            "p99": 0.35000368546487465,
+            "max": 0.35000382348397874,
+            "n": 35
+          },
+          "misses": 0,
+          "adjacent_solid_samples": 4,
+          "ok": true,
+          "part": "C",
+          "sign": 1,
+          "insertion_sweep_cgal_pairs": 0
+        }
+      ],
+      "static_cgal_pairs": 0,
+      "ok": true
+    },
+    {
+      "dimensions_mm": [
+        5.600004282673924,
+        1.8000035720327343,
+        5.200004563038291
+      ],
+      "center_deviation_mm": [
+        -1.005458052816266e-06,
+        1.7631695454767282e-06,
+        6.352199062309438e-07
+      ],
+      "target_mm": [
+        5.6,
+        1.8,
+        5.2
+      ],
+      "removed_mm3": 77.25578000000002,
+      "both_sides": [
+        {
+          "axis_mm_per_normal_mm": 1.174653573702111,
+          "perpendicular_side_clearance_nominal": [
+            0.18890677171576464,
+            0.17825085389346484
+          ],
+          "axial": {
+            "min": 2.9499945864182675,
+            "p01": 2.9499946554278194,
+            "median": 2.950000066588575,
+            "p95": 2.9500047957725806,
+            "p99": 2.9500053397302257,
+            "max": 2.9500055467588817,
+            "n": 35
+          },
+          "side_clearance_each": {
+            "min": 0.19999301433563232,
+            "p01": 0.1999934732913971,
+            "median": 0.20000004768371582,
+            "p95": 0.20000535249710083,
+            "p99": 0.20000587701797484,
+            "max": 0.20000600814819336,
+            "n": 12
+          },
+          "bottom_allowance_mm": {
+            "min": 0.3499945864182673,
+            "p01": 0.3499946554278194,
+            "median": 0.35000006658857463,
+            "p95": 0.35000479577258026,
+            "p99": 0.3500053397302255,
+            "max": 0.3500055467588815,
+            "n": 35
+          },
+          "misses": 0,
+          "adjacent_solid_samples": 4,
+          "ok": true,
+          "part": "B",
+          "sign": -1,
+          "insertion_sweep_cgal_pairs": 0
+        },
+        {
+          "axis_mm_per_normal_mm": 1.174653573702111,
+          "perpendicular_side_clearance_nominal": [
+            0.18890677171576464,
+            0.17825085389346484
+          ],
+          "axial": {
+            "min": 2.9499933686026436,
+            "p01": 2.9499937136504037,
+            "median": 2.9499984428344095,
+            "p95": 2.950002705189093,
+            "p99": 2.9500039108265605,
+            "max": 2.9500045319125285,
+            "n": 35
+          },
+          "side_clearance_each": {
+            "min": 0.1999967098236084,
+            "p01": 0.19999684095382692,
+            "median": 0.20000094175338745,
+            "p95": 0.20000431537628174,
+            "p99": 0.20000452518463135,
+            "max": 0.20000457763671875,
+            "n": 12
+          },
+          "bottom_allowance_mm": {
+            "min": 0.3499933686026434,
+            "p01": 0.3499937136504035,
+            "median": 0.3499984428344093,
+            "p95": 0.3500027051890927,
+            "p99": 0.35000391082656024,
+            "max": 0.35000453191252834,
+            "n": 35
+          },
+          "misses": 0,
+          "adjacent_solid_samples": 4,
+          "ok": true,
+          "part": "C",
+          "sign": 1,
+          "insertion_sweep_cgal_pairs": 0
+        }
+      ],
+      "static_cgal_pairs": 0,
+      "ok": true
+    },
+    {
+      "dimensions_mm": [
+        5.600002215251804,
+        1.8000014889564215,
+        5.200002521269161
+      ],
+      "center_deviation_mm": [
+        -9.338347941589831e-07,
+        9.18381847070382e-07,
+        -2.0751373952521135e-08
+      ],
+      "target_mm": [
+        5.6,
+        1.8,
+        5.2
+      ],
+      "removed_mm3": 77.25578000000002,
+      "both_sides": [
+        {
+          "axis_mm_per_normal_mm": 0.9999999999999998,
+          "perpendicular_side_clearance_nominal": [
+            0.2,
+            0.2
+          ],
+          "axial": {
+            "min": 2.949997701644898,
+            "p01": 2.949997701644898,
+            "median": 2.94999984741211,
+            "p95": 2.9500015878677375,
+            "p99": 2.9500017547607427,
+            "max": 2.9500017547607427,
+            "n": 35
+          },
+          "side_clearance_each": {
+            "min": 0.1999962329864502,
+            "p01": 0.1999964690208435,
+            "median": 0.2000008225440979,
+            "p95": 0.20000281929969788,
+            "p99": 0.20000308156013488,
+            "max": 0.20000314712524414,
+            "n": 12
+          },
+          "bottom_allowance_mm": {
+            "min": 0.34999770164489774,
+            "p01": 0.34999770164489774,
+            "median": 0.34999984741210965,
+            "p95": 0.3500015878677371,
+            "p99": 0.35000175476074247,
+            "max": 0.35000175476074247,
+            "n": 35
+          },
+          "misses": 0,
+          "adjacent_solid_samples": 4,
+          "ok": true,
+          "part": "A",
+          "sign": -1,
+          "insertion_sweep_cgal_pairs": 0
+        },
+        {
+          "axis_mm_per_normal_mm": 0.9999999999999998,
+          "perpendicular_side_clearance_nominal": [
+            0.2,
+            0.2
+          ],
+          "axial": {
+            "min": 2.949997701644898,
+            "p01": 2.949997701644898,
+            "median": 2.9499993705749517,
+            "p95": 2.9500012779235845,
+            "p99": 2.9500012779235845,
+            "max": 2.9500012779235845,
+            "n": 35
+          },
+          "side_clearance_each": {
+            "min": 0.1999962329864502,
+            "p01": 0.1999964690208435,
+            "median": 0.20000028610229492,
+            "p95": 0.20000268816947936,
+            "p99": 0.20000305533409118,
+            "max": 0.20000314712524414,
+            "n": 12
+          },
+          "bottom_allowance_mm": {
+            "min": 0.34999770164489774,
+            "p01": 0.34999770164489774,
+            "median": 0.34999937057495145,
+            "p95": 0.35000127792358426,
+            "p99": 0.35000127792358426,
+            "max": 0.35000127792358426,
+            "n": 35
+          },
+          "misses": 0,
+          "adjacent_solid_samples": 4,
+          "ok": true,
+          "part": "B",
+          "sign": 1,
+          "insertion_sweep_cgal_pairs": 0
+        }
+      ],
+      "static_cgal_pairs": 0,
+      "ok": true
+    },
+    {
+      "dimensions_mm": [
+        5.600000279760532,
+        1.8000089500286736,
+        5.200005876320635
+      ],
+      "center_deviation_mm": [
+        2.7401889202138818e-08,
+        -1.476105672582051e-06,
+        -3.9438915933054375e-07
+      ],
+      "target_mm": [
+        5.6,
+        1.8,
+        5.2
+      ],
+      "removed_mm3": 77.25578000000002,
+      "both_sides": [
+        {
+          "axis_mm_per_normal_mm": 0.9999999999999998,
+          "perpendicular_side_clearance_nominal": [
+            0.2,
+            0.2
+          ],
+          "axial": {
+            "min": 2.949993171691895,
+            "p01": 2.9499934148788456,
+            "median": 2.949998178482056,
+            "p95": 2.9500034952163703,
+            "p99": 2.950004134178162,
+            "max": 2.950004377365113,
+            "n": 35
+          },
+          "side_clearance_each": {
+            "min": 0.19999480247497559,
+            "p01": 0.19999497294425964,
+            "median": 0.20000016689300537,
+            "p95": 0.20000579357147216,
+            "p99": 0.2000066328048706,
+            "max": 0.20000684261322021,
+            "n": 12
+          },
+          "bottom_allowance_mm": {
+            "min": 0.3499931716918948,
+            "p01": 0.3499934148788455,
+            "median": 0.34999817848205594,
+            "p95": 0.3500034952163699,
+            "p99": 0.3500041341781619,
+            "max": 0.3500043773651126,
+            "n": 35
+          },
+          "misses": 0,
+          "adjacent_solid_samples": 4,
+          "ok": true,
+          "part": "A",
+          "sign": -1,
+          "insertion_sweep_cgal_pairs": 0
+        },
+        {
+          "axis_mm_per_normal_mm": 0.9999999999999998,
+          "perpendicular_side_clearance_nominal": [
+            0.2,
+            0.2
+          ],
+          "axial": {
+            "min": 2.949995794296265,
+            "p01": 2.9499962806701663,
+            "median": 2.9500010395050054,
+            "p95": 2.9500050687789923,
+            "p99": 2.9500057268142705,
+            "max": 2.9500058078765874,
+            "n": 35
+          },
+          "side_clearance_each": {
+            "min": 0.1999959945678711,
+            "p01": 0.19999629616737366,
+            "median": 0.20000004768371582,
+            "p95": 0.20000277757644652,
+            "p99": 0.2000039315223694,
+            "max": 0.2000042200088501,
+            "n": 12
+          },
+          "bottom_allowance_mm": {
+            "min": 0.34999579429626493,
+            "p01": 0.3499962806701663,
+            "median": 0.35000103950500516,
+            "p95": 0.35000506877899196,
+            "p99": 0.3500057268142703,
+            "max": 0.3500058078765872,
+            "n": 35
+          },
+          "misses": 0,
+          "adjacent_solid_samples": 4,
+          "ok": true,
+          "part": "B",
+          "sign": 1,
+          "insertion_sweep_cgal_pairs": 0
+        }
+      ],
+      "static_cgal_pairs": 0,
+      "ok": true
+    },
+    {
+      "dimensions_mm": [
+        4.800004985403384,
+        1.65000903645511,
+        4.600008119424771
+      ],
+      "center_deviation_mm": [
+        7.526304455218735e-07,
+        -1.0558834970808562e-06,
+        -3.864932247577002e-07
+      ],
+      "target_mm": [
+        4.8,
+        1.65,
+        4.6
+      ],
+      "removed_mm3": 55.937259999999995,
+      "both_sides": [
+        {
+          "axis_mm_per_normal_mm": 0.9999999999999998,
+          "perpendicular_side_clearance_nominal": [
+            0.2,
+            0.2
+          ],
+          "axial": {
+            "min": 2.649997987747193,
+            "p01": 2.6499981498718266,
+            "median": 2.6500020408630376,
+            "p95": 2.650005140304566,
+            "p99": 2.6500056123733526,
+            "max": 2.650005855560303,
+            "n": 35
+          },
+          "side_clearance_each": {
+            "min": 0.19999313354492188,
+            "p01": 0.19999325811862945,
+            "median": 0.19999957084655762,
+            "p95": 0.2000036507844925,
+            "p99": 0.20000420153141021,
+            "max": 0.20000433921813965,
+            "n": 12
+          },
+          "bottom_allowance_mm": {
+            "min": 0.34999798774719293,
+            "p01": 0.3499981498718267,
+            "median": 0.35000204086303766,
+            "p95": 0.350005140304566,
+            "p99": 0.3500056123733526,
+            "max": 0.3500058555603033,
+            "n": 35
+          },
+          "misses": 0,
+          "adjacent_solid_samples": 4,
+          "ok": true,
+          "part": "A",
+          "sign": -1,
+          "insertion_sweep_cgal_pairs": 0
+        },
+        {
+          "axis_mm_per_normal_mm": 0.9999999999999998,
+          "perpendicular_side_clearance_nominal": [
+            0.2,
+            0.2
+          ],
+          "axial": {
+            "min": 2.649993696212769,
+            "p01": 2.6499941015243533,
+            "median": 2.6499989414215093,
+            "p95": 2.6500030422210696,
+            "p99": 2.6500038671493535,
+            "max": 2.6500039482116704,
+            "n": 35
+          },
+          "side_clearance_each": {
+            "min": 0.1999918818473816,
+            "p01": 0.19999198675155638,
+            "median": 0.19999989867210388,
+            "p95": 0.20000602304935455,
+            "p99": 0.2000072032213211,
+            "max": 0.20000749826431274,
+            "n": 12
+          },
+          "bottom_allowance_mm": {
+            "min": 0.3499936962127691,
+            "p01": 0.34999410152435356,
+            "median": 0.34999894142150934,
+            "p95": 0.35000304222106987,
+            "p99": 0.35000386714935355,
+            "max": 0.35000394821167047,
+            "n": 35
+          },
+          "misses": 0,
+          "adjacent_solid_samples": 4,
+          "ok": true,
+          "part": "B",
+          "sign": 1,
+          "insertion_sweep_cgal_pairs": 0
+        }
+      ],
+      "static_cgal_pairs": 0,
+      "ok": true
+    }
+  ],
+  "pin_pin_collisions": [],
+  "volume": {
+    "units": "mm3",
+    "source_scaled": 496178.0249768305,
+    "parts": 495853.5936623808,
+    "removed_measured": 324.43131444969913,
+    "removed_predicted": 324.43134000000003,
+    "remaining_void_after_pins": 114.45950276974247,
+    "tenons": 209.97181167995666,
+    "assembly_with_pins": 496063.5654740608,
+    "discrepancy": -2.5550300904342294e-05,
+    "ok": true
+  },
+  "envelope": {
+    "original_to_assembled_mm": {
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "max": 6.507944908617463e-06,
+      "n": 1581338
+    },
+    "external_to_original_mm": {
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "max": 4.98194228260472e-06,
+      "n": 1590379
+    },
+    "n_internal_or_seam_excluded_from_reverse": 19043,
+    "ok": true
+  },
+  "protection": {
+    "tongue": {
+      "face_samples": 13737,
+      "owners": {
+        "A": 13737
+      },
+      "nearest_mm": {
+        "min": 0.0,
+        "p01": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "n": 13737
+      },
+      "ok": true
+    },
+    "engraved_cartouche": {
+      "face_samples": 52151,
+      "owners": {
+        "B": 52151
+      },
+      "nearest_mm": {
+        "min": 0.0,
+        "p01": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "n": 52151
+      },
+      "ok": true
+    },
+    "seat_A": {
+      "face_samples": 3136,
+      "owners": {
+        "C": 3136
+      },
+      "nearest_mm": {
+        "min": 0.0,
+        "p01": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "n": 3136
+      },
+      "ok": true
+    },
+    "slot_Am": {
+      "samples": 12986,
+      "through": 7798,
+      "interior_blocked": 0,
+      "changed_pixels": 0,
+      "ok": true
+    },
+    "slot_Ap": {
+      "samples": 12986,
+      "through": 7825,
+      "interior_blocked": 0,
+      "changed_pixels": 0,
+      "ok": true
+    },
+    "seat_B": {
+      "face_samples": 3595,
+      "owners": {
+        "B": 3595
+      },
+      "nearest_mm": {
+        "min": 0.0,
+        "p01": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "n": 3595
+      },
+      "ok": true
+    },
+    "slot_Bm": {
+      "samples": 12986,
+      "through": 7818,
+      "interior_blocked": 0,
+      "changed_pixels": 0,
+      "ok": true
+    },
+    "slot_Bp": {
+      "samples": 12986,
+      "through": 7814,
+      "interior_blocked": 0,
+      "changed_pixels": 0,
+      "ok": true
+    }
+  },
+  "ok": true,
+  "seconds": 28.183605670928955,
+  "scope": "Digitized part checks in nominal settings. Swept solid is a convex upper bound for one pin entering either separated face along the specified, possibly oblique, insertion direction; whole assembly sequence, support, print distortion and material behavior require physical verification."
+}

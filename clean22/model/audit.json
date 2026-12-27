@@ -1,0 +1,38 @@
+{
+  "source_assembly_sha256": "53513b27beb805d2aecc67e507e67a9de4beef653da2b6627097266de72c3939",
+  "source_shell_sha256": "161ebabee9b018beda8f53835c7d91472b870927051e554afc7b2ec0988287ad",
+  "studio.glb": {
+    "sha256": "59bcac57814c0a7e3e538551b3e7630dec92ea107e8d732477e7d382dbb1e99e",
+    "bytes": 17901060
+  },
+  "back.glb": {
+    "sha256": "161ebabee9b018beda8f53835c7d91472b870927051e554afc7b2ec0988287ad",
+    "bytes": 17508352
+  },
+  "shell": {
+    "vertices": 323139,
+    "triangles": 597206,
+    "identical_positions_normals_indices": true,
+    "corrected_color_rgba16_unorm": true,
+    "all_corrected_shell_buffers_identical": true,
+    "identical_resin_material": true,
+    "rgb_changed_vs_u8_expanded_to_u16": 191902,
+    "sha256_per_attribute": {
+      "POSITION": "6f50556ce52a29837e03c1c953edc04c0180751beb695bc8d9f6cf61e5d437d0",
+      "NORMAL": "393c5a760eeb39dfdaf511a03a374fe40b74eb9b062e1e8fe5e0f39f181faeea",
+      "COLOR_0": "6476360983a6f4089c139c989df08be078f16a078311e4312d45266c0534fb75",
+      "indices": "0920f48d2820f6373f4eccb853611b1bb89840b74c1aa4c2e933024be87ec6c5"
+    }
+  },
+  "hardware": {
+    "mesh_counts": {
+      "A": 20,
+      "B": 20
+    },
+    "triangles": 24232,
+    "all_original_nodes_and_materials_identical": true,
+    "all_hardware_bytes_identical": true,
+    "hardware_sha256": "6b141a7b53bfc4fd06e747ade3e382d12ea9b551bda8dbd0eb3a39335a684519"
+  },
+  "unchanged_accessors": 83
+}

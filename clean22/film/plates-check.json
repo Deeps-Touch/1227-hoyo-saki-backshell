@@ -1,0 +1,165 @@
+{
+  "images": {
+    "badge.png": {
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "bytes": 2163741,
+      "sha256": "3c0821e9790be6ee03eba5ee33cb0554dca366d5cbc5e232c773462cfc09c094"
+    },
+    "four.jpg": {
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "bytes": 189315,
+      "sha256": "e862dffc6e02a2ecbd8d841f6d80b729fb811e6e610679912bdcc296c89730d6"
+    },
+    "four.png": {
+      "dimensions": [
+        3840,
+        3840
+      ],
+      "bytes": 2541159,
+      "sha256": "d6b3a453c5baf1f4e8ba15198e4a89673f8fcbdb745e40a31af8d4001f3cdcad"
+    },
+    "lock.png": {
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "bytes": 2096665,
+      "sha256": "0b199615b7c1d564bff5f71de9cc41889d49c654358a5d50390080c16c8151ce"
+    },
+    "nine.jpg": {
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "bytes": 240496,
+      "sha256": "d7df2f764f6b58ef1fdb236132b512e8ca166dd1f4fade465266f0f858d2b98b"
+    },
+    "nine.png": {
+      "dimensions": [
+        5760,
+        5760
+      ],
+      "bytes": 6020778,
+      "sha256": "2c8d867ee905f6b2d50f2a0f9324b6aed549b5a2f524b75b9a71feae771468f1"
+    },
+    "pair.png": {
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "bytes": 6219945,
+      "sha256": "bd6b1f9900cc08949c23c2f37e2db3ff8a6e49d4a14fd28e8c576a7149ad44ba"
+    },
+    "tongue.png": {
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "bytes": 2184720,
+      "sha256": "6c9497877b5c13c2049ae99d8182e63ff724efbce2401e5a5b5b49ea64a218ef"
+    },
+    "views/back.png": {
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "bytes": 2704479,
+      "sha256": "771976570befcc44feae1e65981059a88246f189d6bdee55e69b9634e05db369"
+    },
+    "views/front.png": {
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "bytes": 2851050,
+      "sha256": "554874585ac593567ac6d4a4e30e2c495ad5dd447a8f81c2c5abac01b9631e51"
+    },
+    "views/left.png": {
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "bytes": 2718899,
+      "sha256": "c8e48f772f4a7bc2970ac80f5f0c72ecb1123310ffd65e5b6ac496ca5fe7e5f1"
+    },
+    "views/lower.png": {
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "bytes": 2670079,
+      "sha256": "ad122498d1e55e1ad9c7b7b9739e2fc1def24926985239916e85ccc22456e719"
+    },
+    "views/other.png": {
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "bytes": 2815232,
+      "sha256": "a06881f1141b56ab79b92c54167a00a96667ba1c9be386ae389d8addb2c6e8c0"
+    },
+    "views/rearhigh.png": {
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "bytes": 2641854,
+      "sha256": "59e96ab14dc3a424f00cd03b9e93c985aa4538776446ebb6a3f81f7c3cb4a05e"
+    },
+    "views/rearother.png": {
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "bytes": 2681043,
+      "sha256": "78eba072c6746e130e21b8500c5bb114bc15eacc5db176ffd6133fc895579052"
+    },
+    "views/rearside.png": {
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "bytes": 2670558,
+      "sha256": "82bf5df065c28cfb9d13dee46913ce7ca17ec1bae628b57c4d158c0559a7b63a"
+    },
+    "views/right.png": {
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "bytes": 2733769,
+      "sha256": "d7495e261cba028d1ca64ccfad5e3aa2f97181c669d86210f7ab6d9a8759174e"
+    },
+    "views/three.png": {
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "bytes": 2782137,
+      "sha256": "c56e7b47e00100e65aa3e06a95652144ce9eec4d71ea3464f44014bcea260ecc"
+    },
+    "views/upper.png": {
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "bytes": 2714715,
+      "sha256": "83fd87553475173b5973a2d2c01a59307f63a2d42dd5e7b99b05cdf1dd7587d4"
+    }
+  },
+  "same_as_original_camera_track": {
+    "eye": true,
+    "targets": true,
+    "basis": true,
+    "width": true,
+    "distance": true,
+    "clearance": true,
+    "visibility": true
+  }
+}

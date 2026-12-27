@@ -1,0 +1,16 @@
+{
+  "shell_nodes": 323139,
+  "hardware_nodes": 22369,
+  "faces": 597206,
+  "indices_identical": true,
+  "max_vertex_delta_mm": 1.5494032429872184e-05,
+  "max_normal_delta": 1.3902272619159546e-07,
+  "glb_resin_rgb16_bit_identical": true,
+  "ambient_directions": 2048,
+  "edge_aware_passes": 12,
+  "directional_samples": 1024,
+  "resin_glb_sha256": "161ebabee9b018beda8f53835c7d91472b870927051e554afc7b2ec0988287ad",
+  "shell_sha256": "a7c238d65851946d9a27ee630bc482c478288b5a4dce32fd967daec16e33fa10",
+  "raw_bake_sha256": "bff86a66009a5ac5a64de4740f63772c92a014b8280928d3efcf3efa7e0043d7",
+  "directional_model": "v2.3 bare resin. Retain direct latch visibility for metal surfaces."
+}

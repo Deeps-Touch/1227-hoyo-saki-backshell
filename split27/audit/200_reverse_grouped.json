@@ -1,0 +1,93 @@
+{
+  "plan_sha256": "9f20f149f4f3a013e4482657f177666fc90c8861e14804eb5ea80b23dd64d616",
+  "assembly_sha256": {
+    "A": "32bda27d985bc7e0ef34929c874ac84f9d9782df2272b2067cabab960e6c7d8c",
+    "B": "31318b32e50ba7cef238cc1341badfa36b61919fc244cde283b24151dd23f0e0",
+    "C": "48730548a1c338547ab7c65088fa7b9b702db73f34808a67d360e04665d8ada6",
+    "K01": "31218b28362e934e02172b15d7aaee99f3e57ca06b786666b0263cca07ebadf1",
+    "K02": "3fff15dc2473f5a1052e4f2079d3ebe687325e188b01c55e271be451ad7c1b9e",
+    "K03": "84e7b2a369af986202dec2e7a8ad0e3d7a2e48bfb325a1ff23f34977ff2d05f3",
+    "K04": "46e242968c30e4bb8bb3d71a5c3adf051e465f1b83251e4aa3de9d8f282b5611",
+    "K05": "3cd7fa8c7adc55636b95c2f3cde2d7b2fb2de8741ee22b12704d548bf7b590ca"
+  },
+  "steps": [
+    {
+      "fixed": "B",
+      "moving": "A",
+      "seam": "Y5",
+      "offset_mm": -50.71131339982738,
+      "keys": [
+        {
+          "pin": "K03",
+          "fixed_receiver": "B",
+          "moving_receiver": "A",
+          "interference": []
+        },
+        {
+          "pin": "K04",
+          "fixed_receiver": "B",
+          "moving_receiver": "A",
+          "interference": []
+        },
+        {
+          "pin": "K05",
+          "fixed_receiver": "B",
+          "moving_receiver": "A",
+          "interference": []
+        }
+      ],
+      "movement_per_mm": [
+        0.007475453085352439,
+        0.8692387308549347,
+        0.4943360662372014
+      ],
+      "stationary_margin_mm": {
+        "B": -4.893772448610889e-06
+      },
+      "moving_margin_mm": {
+        "A": -4.929529779928998e-06
+      },
+      "minimum_mm": -4.929529779928998e-06,
+      "ok": true
+    },
+    {
+      "fixed": "C",
+      "moving": "AB",
+      "seam": "R",
+      "offset_mm": 80.19903687724945,
+      "keys": [
+        {
+          "pin": "K01",
+          "fixed_receiver": "C",
+          "moving_receiver": "A",
+          "interference": []
+        },
+        {
+          "pin": "K02",
+          "fixed_receiver": "C",
+          "moving_receiver": "B",
+          "interference": []
+        }
+      ],
+      "movement_per_mm": [
+        1.060571929492069,
+        0.04061990489954625,
+        0.5033370877558723
+      ],
+      "stationary_margin_mm": {
+        "C": -4.533465258305114e-06
+      },
+      "moving_margin_mm": {
+        "A": -5.520860739238742e-06,
+        "B": -5.520860739238742e-06,
+        "K03": 188.7062375708216,
+        "K04": 62.61902828516043,
+        "K05": 132.61787796131316
+      },
+      "minimum_mm": -5.520860739238742e-06,
+      "ok": true
+    }
+  ],
+  "ok": true,
+  "scope": "Isolated subassemblies. Positive translation means motion along listed vector in assembly coordinates. First seat the new keys halfway into the fixed side, then slide the moving side along the same vector with all new keys engaged together. Opposed half-spaces protect all previously installed pins and shells during approach. A swept convex envelope and exact triangle contact test verify each pin against both subassemblies. Allows 0.0001 mm float plane tolerance. Does not simulate glue, warping, physical fit or retention."
+}

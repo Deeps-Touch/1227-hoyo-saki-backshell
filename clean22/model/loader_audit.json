@@ -1,0 +1,12 @@
+{
+  "loader": "GLTFLoader",
+  "three_revision": "184",
+  "decoded_meshes": 41,
+  "unchanged_hardware": 40,
+  "shell_vertices": 323139,
+  "color_array": "Uint16Array",
+  "normalized": true,
+  "matched_v23_shell": true,
+  "visible_without_fittings": 1,
+  "visible_with_fittings": 41
+}

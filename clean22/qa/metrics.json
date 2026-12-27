@@ -1,0 +1,196 @@
+{
+  "studio": {
+    "new_vs_23": {
+      "modified": 109675,
+      "over2": 0,
+      "maximum": 2,
+      "mean": 0.08627,
+      "bbox": [
+        0,
+        123,
+        1119,
+        1159
+      ]
+    },
+    "lock_toggle": {
+      "modified": 4634,
+      "over2": 4633,
+      "maximum": 185,
+      "mean": 0.33631,
+      "bbox": [
+        159,
+        534,
+        960,
+        625
+      ]
+    },
+    "left_lock": {
+      "modified": 2270,
+      "over2": 2269,
+      "maximum": 185,
+      "mean": 0.63628,
+      "bbox": [
+        159,
+        534,
+        210,
+        625
+      ]
+    },
+    "right_lock": {
+      "modified": 2364,
+      "over2": 2364,
+      "maximum": 177,
+      "mean": 0.64063,
+      "bbox": [
+        79,
+        535,
+        130,
+        624
+      ]
+    },
+    "mid_toggle": {
+      "modified": 0,
+      "over2": 0,
+      "maximum": 0,
+      "mean": 0.0,
+      "bbox": []
+    },
+    "lock_color": {
+      "modified": 0,
+      "over2": 0,
+      "maximum": 0,
+      "mean": 0.0,
+      "bbox": []
+    },
+    "restore": {
+      "modified": 0,
+      "over2": 0,
+      "maximum": 0,
+      "mean": 0.0,
+      "bbox": []
+    },
+    "sample_roi_xyxy": [
+      [
+        437,
+        210,
+        685,
+        249
+      ],
+      [
+        393,
+        386,
+        723,
+        425
+      ],
+      [
+        389,
+        531,
+        703,
+        566
+      ]
+    ],
+    "gray_resid_sd_old_new": [
+      [
+        2.585,
+        2.227,
+        1.756
+      ],
+      [
+        0.419,
+        0.537,
+        0.663
+      ]
+    ]
+  },
+  "original": {
+    "new_vs_23": {
+      "modified": 0,
+      "over2": 0,
+      "maximum": 0,
+      "mean": 0.0,
+      "bbox": []
+    },
+    "lock_toggle": {
+      "modified": 4634,
+      "over2": 4634,
+      "maximum": 218,
+      "mean": 0.30143,
+      "bbox": [
+        159,
+        534,
+        960,
+        625
+      ]
+    },
+    "left_lock": {
+      "modified": 2270,
+      "over2": 2270,
+      "maximum": 202,
+      "mean": 0.5718,
+      "bbox": [
+        159,
+        534,
+        210,
+        625
+      ]
+    },
+    "right_lock": {
+      "modified": 2364,
+      "over2": 2364,
+      "maximum": 218,
+      "mean": 0.57263,
+      "bbox": [
+        79,
+        535,
+        130,
+        624
+      ]
+    },
+    "mid_toggle": {
+      "modified": 0,
+      "over2": 0,
+      "maximum": 0,
+      "mean": 0.0,
+      "bbox": []
+    },
+    "lock_color": {
+      "modified": 0,
+      "over2": 0,
+      "maximum": 0,
+      "mean": 0.0,
+      "bbox": []
+    },
+    "sample_roi_xyxy": [
+      [
+        437,
+        210,
+        685,
+        249
+      ],
+      [
+        393,
+        386,
+        723,
+        425
+      ],
+      [
+        389,
+        531,
+        703,
+        566
+      ]
+    ],
+    "gray_resid_sd_old_new": [
+      [
+        1.886,
+        2.477,
+        1.304
+      ],
+      [
+        0.198,
+        1.015,
+        0.341
+      ]
+    ]
+  }
+}

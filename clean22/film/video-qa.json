@@ -1,0 +1,33 @@
+{
+  "stream": {
+    "index": 0,
+    "codec_name": "h264",
+    "profile": "High",
+    "codec_type": "video",
+    "width": 2560,
+    "height": 1440,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "duration": "58.000000",
+    "bit_rate": "52365802",
+    "nb_frames": "3480"
+  },
+  "frames_read": 3480,
+  "sha256": "72a96a4d3218938866fcfee92edccac6bb706277bd2616f72f2d7677ce04582c",
+  "max_timestamp_rounding_s": 3.3333333604446125e-07,
+  "min_frame_contrast": 17.159451401197593,
+  "max_adjacent_luminance_change": 0.8173995535714198,
+  "max_motion": 3.2313839285714288,
+  "max_motion_s": 46.05,
+  "stable_segments": [
+    [
+      3389,
+      90
+    ]
+  ]
+}
