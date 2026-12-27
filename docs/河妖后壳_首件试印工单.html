@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>河妖后壳 · 首件试印工单</title>
+<style>
+:root{--ink:#163545;--teal:#006964;--muted:#465f68;--line:#b8c9c9;--pale:#e8f3f0;--rust:#923719}
+*{box-sizing:border-box}body{margin:0;background:#e6eced;font-family:"Microsoft YaHei","Microsoft JhengHei","PingFang SC","Noto Sans CJK SC",sans-serif;color:var(--ink);font-size:10pt;line-height:1.48;font-variant-numeric:tabular-nums}
+h1,h2,h3,p,table,ul,ol{margin:0}header{display:flex;width:210mm;margin:16px auto;align-items:center;justify-content:space-between;gap:18px}header p{font-size:14px}button{background:var(--teal);border:none;border-radius:6px;padding:10px 16px;white-space:nowrap;color:white;font:inherit;cursor:pointer}
+.page{width:210mm;height:297mm;background:white;position:relative;padding:10.5mm 12mm 13mm;margin:0 auto 8mm;box-shadow:0 8px 32px #153c4d16}
+.kicker,footer,.row,.spec,.order,.item{display:flex;align-items:center;justify-content:space-between}
+.kicker{font-size:9.3pt;font-weight:700;letter-spacing:.4pt;border-top:1.1mm solid var(--teal);padding-top:2mm;color:var(--teal)}
+h1{font-size:22pt;letter-spacing:.7pt;line-height:1.2;margin:3mm 0 2mm;font-weight:700}
+.sub{font-size:9.4pt;color:var(--muted)}h2{font-size:12pt;line-height:1.35;display:flex;align-items:center;gap:2.4mm;margin:4mm 0 1.9mm;font-weight:700}
+h2 em{font-family:Arial,sans-serif;font-style:normal;color:var(--teal);font-size:11.2pt;font-weight:bold}
+b{font-weight:700}strong{color:var(--rust)}.file{font-family:Consolas,Arial,sans-serif;font-weight:bold;font-size:10.8pt}
+.order{padding:3mm 3.8mm;border:1px solid #8cbbb1;border-left:1.5mm solid var(--teal);margin:3.6mm 0 2.5mm;background:var(--pale);gap:4mm}
+.order .big{font-size:15pt;font-weight:700;color:var(--teal);margin-bottom:.8mm}.order .sm{font-size:9.1pt;line-height:1.55}
+.order .shape{width:34mm;height:23mm;flex-shrink:0;color:var(--teal)}.order .full{width:32mm;text-align:center;color:var(--muted);font-size:8pt}
+table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:9.1pt}
+th,td{padding:1.8mm 1.8mm;vertical-align:middle;word-break:normal;line-height:1.38;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:8.7pt;background:#eef3f3;color:var(--ink);font-weight:700;border-top:1px solid #91a7ab}
+.sku td{padding:1.9mm 1.3mm}.sku th{padding:1.6mm 1.3mm}.sku td:first-child,.sku th:first-child{padding-left:2mm}
+.sku tbody tr:first-child{color:var(--teal);font-weight:bold;background:#f0f7f5}
+.sku td:nth-child(3),.sku td:nth-child(4){font-size:8.7pt}.sku td:last-child,.sku th:last-child{text-align:center}
+.num{text-align:right;white-space:nowrap;font-family:Arial,"Microsoft YaHei",sans-serif}.hint{color:var(--muted);font-size:8.85pt;line-height:1.55;margin-top:1.6mm}
+.lines{border-block:1px solid var(--line);padding:.4mm 0 1.6mm}
+.row{gap:4mm;align-items:flex-end}.row+.row{margin-top:.8mm}
+.slot{display:flex;gap:1.6mm;align-items:flex-end;flex:1;font-size:9.2pt;white-space:nowrap}
+input{font:inherit;color:var(--ink);border:none;border-bottom:1px solid #9bb1b1;display:block;background:transparent;min-width:0;flex:1;width:100%;padding:0 .5mm;height:7.1mm;border-radius:0}
+input:focus{outline:1px solid var(--teal)}.tick{appearance:none;height:3.55mm;width:3.55mm;display:inline-block;border:1px solid var(--muted);margin:0 1mm 0 0;padding:0;vertical-align:-.6mm;position:relative}
+.tick:checked:after{content:'✓';position:absolute;font-size:10pt;left:.22mm;top:-1.35mm;color:var(--teal)}
+.item{display:grid;grid-template-columns:20mm auto;gap:2.5mm;align-items:start;font-size:9.25pt;line-height:1.49}
+.item+.item{margin-top:1.65mm}.item b{font-weight:700;color:var(--teal)}
+.warn{border-top:.4mm solid #b57762;color:var(--rust);font-size:9.1pt;padding-top:1.8mm;font-weight:600;margin-top:3.1mm}
+footer{position:absolute;bottom:7.6mm;left:12mm;right:12mm;border-top:1px solid var(--line);padding-top:1.65mm;color:var(--muted);font-size:8.4pt}
+.record td{padding:.9mm 1.4mm;line-height:1.35;height:8.2mm}.record th,.record td:not(:first-child){text-align:center}
+.record td+td{border-left:1px solid #d2dede}.record td:first-child{font-weight:600}.record td input{height:6.1mm;border:0;text-align:center;padding:0}
+.record th{padding:1.4mm 1mm}.record td:nth-child(2){color:var(--muted)}
+.actions td{font-size:8.95pt;padding:1.45mm 1.7mm;line-height:1.46}.actions td:first-child{color:var(--teal);font-weight:700}.actions td:last-child{color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:5mm;align-items:start}.grid p{font-size:9.1pt;line-height:1.54}
+.box{background:var(--pale);border-left:1.1mm solid var(--teal);padding:2.5mm 3mm;font-size:9.2pt;line-height:1.5}
+.sign{display:flex;gap:4mm;align-items:baseline;justify-content:space-between;margin-top:2mm;font-size:9.2pt}
+#ruler{padding:0}#ruler>svg{display:block;width:210mm;height:297mm}
+@page{size:A4 portrait;margin:0}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body,html{background:white;margin:0;padding:0;width:210mm}
+ header{display:none}.page{margin:0;border:0;box-shadow:none;break-after:page;page-break-after:always;break-inside:avoid;page-break-inside:avoid}
+ #ruler{break-after:auto;page-break-after:auto}
+}
+</style></head>
+<body><header><p><b>三页工单，可直接填写后打印。</b> A4 纵向，100% 实际大小，边距选无，关闭页眉页脚。第 3 页已旋转排版，取出后横放使用。填写内容只保留在当前页面。</p><button onclick="window.print()">打印工单与核对尺</button></header>
+<section class="page"><main>
+<div class="kicker"><span>河妖后壳　／　树脂试配</span><span>v1.2–1.4　·　首件控制</span></div>
+<h1>双锁座试条　首件工单</h1>
+<p class="sub">本轮核对两座跨度、曲面贴合和原扣落位。请先报价、回传切片图，获开印确认后再排产。</p>
+<div class="order"><div><div class="big">仅印 mark　× 1 件</div><p class="sm">整条一体，A、B 两端锁座留实。不要预钻、开槽或分段。</p><p class="sm">只选一份同名 3MF 或 STL。<strong>其他文件不排产。</strong></p></div><div class="full"><svg viewBox="0 0 939 708" class="shape" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M34 22 15 89 5 211 8 303 13 339 27 398 49 458 74 504 96 536 118 562 156 599 218 643 265 666 313 683 350 692 403 700 505 702 549 698 604 688 655 673 694 657 729 638 762 615 792 590 827 554 847 529 877 481 900 430 917 374 928 317 933 262 931 170 920 83 906 27 893 6 879 8 892 70 888 86 889 104 902 188 910 207 911 222 910 270 903 329 888 394 858 467 825 519 779 569 740 601 683 634 607 660 543 672 490 676 390 672 316 657 247 630 189 594 160 570 131 541 88 482 58 419 45 377 35 332 28 275 27 217 37 179 50 90 45 71 59 8 46 5Z"/></svg><div>试条示意</div></div></div>
+<div class="row"><label class="slot">店家 / 联系人<input></label><label class="slot">工单号<input></label><label class="slot">日期<input></label></div>
+<h2><em>01</em>文件与用量</h2>
+<table class="sku"><colgroup><col style="width:11%"><col style="width:14%"><col style="width:27%"><col style="width:26%"><col style="width:10%"><col style="width:12%"></colgroup>
+<thead><tr><th>文件名</th><th>用途</th><th>结构区别</th><th class="num">X × Y × Z　mm</th><th class="num">净 cm³</th><th>排产</th></tr></thead><tbody><tr><td><b class="file">mark</b></td><td>转印试条</td><td>双座连成一条，锁位留实</td><td class="num">231.77 × 49.00 × 171.64</td><td class="num">59.63</td><td>本轮 1 件</td></tr><tr><td><b class="file">strip</b></td><td>开槽试条</td><td>4 个短圆槽，复核原五金</td><td class="num">231.77 × 49.00 × 171.64</td><td class="num">59.45</td><td>另确认</td></tr><tr><td><b class="file">back</b></td><td>标准整壳</td><td>69 个通风孔，4 个锁槽</td><td class="num">231.77 × 292.74 × 221.98</td><td class="num">572.50</td><td>另确认</td></tr><tr><td><b class="file">solid</b></td><td>留实整壳</td><td>69 个通风孔，锁位留实</td><td class="num">231.77 × 292.74 × 221.98</td><td class="num">572.67</td><td>另确认</td></tr><tr><td><b class="file">light</b></td><td>实验整壳</td><td>4 槽，面板减薄 0.35 mm</td><td class="num">231.77 × 292.74 × 221.98</td><td class="num">552.39</td><td>暂不印</td></tr></tbody></table>
+<p class="hint">五款尺寸均来自对应数字模型。　尺寸按文件原方向、旋转前的包围盒核对。净体积不含支撑和耗损。整壳均保留 69 个通风孔，solid 仅将锁扣安装位留实。电子文件按 mm、100% 导入，勿重复应用纸张缩放补偿。</p>
+<h2><em>02</em>开印前请回填</h2>
+<div class="lines">
+<div class="row"><label class="slot">设备型号<input></label><label class="slot">树脂品牌 / 牌号<input></label><label class="slot">层厚<input>mm</label></div>
+<div class="row"><label class="slot">清洗与干燥<input></label><label class="slot">后固化设备 / 条件<input></label></div>
+<div class="row"><label class="slot">设备已用的尺寸 / 孔径补偿<input></label><label class="slot">静置时间<input>h</label></div>
+<div class="row"><label class="slot">约定跨度偏差<input>mm</label><label class="slot">约定翘曲上限<input>mm</label></div>
+<div class="row"><label class="slot">试条报价<input>元</label><label class="slot">交期<input></label><label class="slot">切片图编号<input></label></div>
+</div>
+<h2><em>03</em>工艺要求</h2>
+<div class="item"><b>材料</b><span>请推荐适合反复装拆的韧性树脂，附牌号和技术资料。曝光、清洗、干燥及后固化按该机型与材料的验证流程执行。尚未确定的参数请先反馈。</span></div>
+<div class="item"><b>摆放</b><span>尽量模拟整壳的相对摆放方向。先检查悬空、长弧变形、截面突变和排液。支撑避开两座贴合面、壳口及测点。回传原始尺寸、方向与支撑截图。</span></div>
+<div class="item"><b>后处理</b><span>勿镜像、抽壳、全局缩放、自动补孔或打磨配合面。后处理完成、冷却并静置后，先量自由状态，再配合前壳复测。请保留读数照片和切片设置。</span></div>
+<p class="warn">本单不含原扣加工、开孔或整壳生产。若尺寸或工艺无法满足约定，请停下并附图沟通。</p>
+<div class="row"><label class="slot">店家复核<input></label><label class="slot">委托方确认开印<input></label><label class="slot">日期<input></label></div>
+</main><footer><span>河妖后壳　／　v1.2–1.4　·　试印工单</span><span>01　/　03</span></footer></section>
+<section class="page"><main>
+<div class="kicker"><span>河妖后壳　／　首件验收</span><span>v1.2–1.4　·　单位 mm</span></div>
+<h1>原扣转印与复测记录</h1>
+<p class="sub">先认 A、B，再量数据。文件 +X 指向 A，+Y 指向铭文，+Z 指向壳口外。A、B 不按观察者左右互换。</p>
+<h2><em>01</em>按顺序核对</h2>
+<div class="item"><b>纸尺</b><span>将第 3 页横放，量 100 mm 刻线中心距与 20 × 20 mm 方框两个方向，任一失准即停用。核对纸只比尺寸，<strong>严禁按纸钻孔。</strong></span></div>
+<div class="item"><b>转印</b><span>由持有原件的一方操作。在试条外侧贴可移除定位胶带，前壳自然落位。按原扣方向贴合背板，将两杆中心分别转到胶带上，标 A1、A2、B1、B2。取下再放回核对，不靠夹紧拉正。</span></div>
+<div class="item"><b>复测</b><span>两杆等径且平行时，中心距等于最外跨减一根杆径。两座中心取外表面各自两点的中点，量两中点三维直线距离。沿面弧长、开口宽度均不能替代此值。</span></div>
+<div class="row"><label class="slot">机台 / 试件编号<input></label><label class="slot">量具 / 分辨率<input></label><label class="slot">固化后<input>h</label></div>
+<h2><em>02</em>每次松开再放置，记录三次原始读数</h2>
+<table class="record"><colgroup><col style="width:28%"><col style="width:15%"><col style="width:12%"><col style="width:12%"><col style="width:12%"><col style="width:21%"></colgroup><thead>
+<tr><th>测量项目</th><th>参考值</th><th>第 1 次</th><th>第 2 次</th><th>第 3 次</th><th>读数图 / 备注</th></tr></thead>
+<tbody><tr><td>mark 外廓 X 总宽</td><td>231.77</td><td><input aria-label="mark 外廓 X 总宽 1"></td><td><input aria-label="mark 外廓 X 总宽 2"></td><td><input aria-label="mark 外廓 X 总宽 3"></td><td><input aria-label="mark 外廓 X 总宽 4"></td></tr><tr><td>A 侧原扣两杆中心距</td><td>约 20.14</td><td><input aria-label="A 侧原扣两杆中心距 1"></td><td><input aria-label="A 侧原扣两杆中心距 2"></td><td><input aria-label="A 侧原扣两杆中心距 3"></td><td><input aria-label="A 侧原扣两杆中心距 4"></td></tr><tr><td>B 侧原扣两杆中心距</td><td>约 20.46</td><td><input aria-label="B 侧原扣两杆中心距 1"></td><td><input aria-label="B 侧原扣两杆中心距 2"></td><td><input aria-label="B 侧原扣两杆中心距 3"></td><td><input aria-label="B 侧原扣两杆中心距 4"></td></tr><tr><td>A 侧试条转印中心距</td><td>比原扣</td><td><input aria-label="A 侧试条转印中心距 1"></td><td><input aria-label="A 侧试条转印中心距 2"></td><td><input aria-label="A 侧试条转印中心距 3"></td><td><input aria-label="A 侧试条转印中心距 4"></td></tr><tr><td>B 侧试条转印中心距</td><td>比原扣</td><td><input aria-label="B 侧试条转印中心距 1"></td><td><input aria-label="B 侧试条转印中心距 2"></td><td><input aria-label="B 侧试条转印中心距 3"></td><td><input aria-label="B 侧试条转印中心距 4"></td></tr><tr><td>两座转印中心直线跨度</td><td>约 218.87</td><td><input aria-label="两座转印中心直线跨度 1"></td><td><input aria-label="两座转印中心直线跨度 2"></td><td><input aria-label="两座转印中心直线跨度 3"></td><td><input aria-label="两座转印中心直线跨度 4"></td></tr><tr><td>自由状态最大翘起量</td><td>按约定</td><td><input aria-label="自由状态最大翘起量 1"></td><td><input aria-label="自由状态最大翘起量 2"></td><td><input aria-label="自由状态最大翘起量 3"></td><td><input aria-label="自由状态最大翘起量 4"></td></tr><tr><td>前壳配合最大间隙</td><td>按约定</td><td><input aria-label="前壳配合最大间隙 1"></td><td><input aria-label="前壳配合最大间隙 2"></td><td><input aria-label="前壳配合最大间隙 3"></td><td><input aria-label="前壳配合最大间隙 4"></td></tr></tbody></table>
+<p class="hint">参考来自 CAD 或照片拟合，小数位仅为识别版本。无原扣、前壳或合适量具时请填“待复核”。翘起量按约定三点支承和同一测点对齐后，与名义离面量比较。不得把整条弧形压平。</p>
+<h2><em>03</em>发现偏差时先停印，附照片回改</h2>
+<table class="actions"><colgroup><col style="width:22%"><col style="width:51%"><col style="width:27%"></colgroup><tbody>
+<tr><td>整体或跨度偏差</td><td>检查单位、方向、静置和翘曲。仅跨度异常，复核两座中心与姿态，勿整件缩放。</td><td>设备补偿、座位姿</td></tr>
+<tr><td>同侧两杆对不上</td><td>A、B 独立复测实扣轴距。回改后重新核对槽中心，不将两侧平均。</td><td>pitchA / pitchB</td></tr>
+<tr><td>短圆槽夹杆</td><td>先排除支撑残留。区分横向槽宽和轴向余量，勿直接锉大锁座。</td><td>diameter / travel</td></tr>
+<tr><td>拱起或闭合费力</td><td>先检查摆放、支撑、后固化和座面倾角，再核对前壳、舌片和边唇，切勿强拧。</td><td>支撑、配合面、舌根</td></tr>
+</tbody></table>
+<p class="box" style="margin-top:2.8mm">下一步可另行确认 strip 验槽。每侧两槽沿两杆连线，总长 × 总宽为 5.40 × 2.60 mm。须先验证双扣能同时自然闭合和释放，再确定 back 或 solid 首件。light 只供后续对照。</p>
+<p class="hint">附加样片 gauge 用于试孔和槽宽，letter 用于试内字。两款可另报价，本轮不印。第 3 页纸尺仅作尺寸比对。</p><div class="sign"><label><input class="tick" type="checkbox">待实物核对</label><label><input class="tick" type="checkbox">需回改试条</label><label><input class="tick" type="checkbox">可讨论下一版</label><span>验收人　________________</span></div>
+</main><footer><span>记录结果不等于下一阶段开印授权</span><span>02　/　03</span></footer></section>
+<section id="ruler" class="page"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm" role="img" aria-label="锁扣尺寸核对纸，使用时横放"><g transform="translate(210 0) rotate(90)">
+<title id="title">河妖后壳锁扣尺寸核对纸</title>
+<desc id="desc">A4 横向原大打印，先复核一百毫米刻度和二十毫米方格，再比较两只锁扣。不得按纸钻孔。</desc>
+<style>text{font-family:"Microsoft YaHei","Microsoft JhengHei","Noto Sans CJK SC","Source Han Sans SC","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}path,line,rect,circle{shape-rendering:geometricPrecision}</style>
+<rect width="297" height="210" fill="white"/>
+<text x="12" y="17.4" fill="#173544" font-size="6.9" font-weight="700" text-anchor="start">河妖后壳   锁扣尺寸核对纸</text>
+<text x="285" y="16.9" fill="#006a67" font-size="3.5" font-weight="700" text-anchor="end">A4 横向      /      1∶1      /      单位 mm</text>
+<line x1="12" y1="23" x2="285" y2="23" stroke="#173544" stroke-width="0.52"/>
+<text x="12" y="31.2" fill="#006a67" font-size="3.8" font-weight="700" text-anchor="start">01</text>
+<line x1="19" y1="27.4" x2="19" y2="31.7" stroke="#006a67" stroke-width="0.38"/>
+<text x="22" y="31.2" fill="#173544" font-size="4.0" font-weight="700" text-anchor="start">先校准打印比例</text>
+<text x="12" y="38.8" fill="#173544" font-size="3.3" font-weight="400" text-anchor="start">选「实际大小」或 100%，关闭适应页面。</text>
+<text x="12" y="45.2" fill="#173544" font-size="3.3" font-weight="400" text-anchor="start">关闭页眉页脚。用直尺量右侧刻度与方框。</text>
+<text x="12" y="51.6" fill="#173544" font-size="3.3" font-weight="400" text-anchor="start">任一方向尺寸不符，停止比对并重新打印。</text>
+<text x="100" y="31.2" fill="#173544" font-size="3.35" font-weight="700" text-anchor="start">100 mm 校准尺</text>
+<text x="200" y="31.2" fill="#47606a" font-size="2.93" font-weight="400" text-anchor="end">量 0 与 100 两条刻线的中心距</text>
+<line x1="100" y1="42" x2="200" y2="42" stroke="#173544" stroke-width="0.23" id="scale100"/>
+<line x1="100" y1="42" x2="100" y2="34.75" stroke="#173544" stroke-width="0.24"/>
+<text x="100" y="46.7" fill="#173544" font-size="2.85" font-weight="400" text-anchor="middle">0</text>
+<line x1="101" y1="42" x2="101" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="102" y1="42" x2="102" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="103" y1="42" x2="103" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="104" y1="42" x2="104" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="105" y1="42" x2="105" y2="37.2" stroke="#173544" stroke-width="0.14"/>
+<line x1="106" y1="42" x2="106" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="107" y1="42" x2="107" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="108" y1="42" x2="108" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="109" y1="42" x2="109" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="110" y1="42" x2="110" y2="34.75" stroke="#173544" stroke-width="0.24"/>
+<text x="110" y="46.7" fill="#173544" font-size="2.85" font-weight="400" text-anchor="middle">10</text>
+<line x1="111" y1="42" x2="111" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="112" y1="42" x2="112" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="113" y1="42" x2="113" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="114" y1="42" x2="114" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="115" y1="42" x2="115" y2="37.2" stroke="#173544" stroke-width="0.14"/>
+<line x1="116" y1="42" x2="116" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="117" y1="42" x2="117" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="118" y1="42" x2="118" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="119" y1="42" x2="119" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="120" y1="42" x2="120" y2="34.75" stroke="#173544" stroke-width="0.24"/>
+<text x="120" y="46.7" fill="#173544" font-size="2.85" font-weight="400" text-anchor="middle">20</text>
+<line x1="121" y1="42" x2="121" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="122" y1="42" x2="122" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="123" y1="42" x2="123" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="124" y1="42" x2="124" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="125" y1="42" x2="125" y2="37.2" stroke="#173544" stroke-width="0.14"/>
+<line x1="126" y1="42" x2="126" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="127" y1="42" x2="127" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="128" y1="42" x2="128" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="129" y1="42" x2="129" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="130" y1="42" x2="130" y2="34.75" stroke="#173544" stroke-width="0.24"/>
+<text x="130" y="46.7" fill="#173544" font-size="2.85" font-weight="400" text-anchor="middle">30</text>
+<line x1="131" y1="42" x2="131" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="132" y1="42" x2="132" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="133" y1="42" x2="133" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="134" y1="42" x2="134" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="135" y1="42" x2="135" y2="37.2" stroke="#173544" stroke-width="0.14"/>
+<line x1="136" y1="42" x2="136" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="137" y1="42" x2="137" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="138" y1="42" x2="138" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="139" y1="42" x2="139" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="140" y1="42" x2="140" y2="34.75" stroke="#173544" stroke-width="0.24"/>
+<text x="140" y="46.7" fill="#173544" font-size="2.85" font-weight="400" text-anchor="middle">40</text>
+<line x1="141" y1="42" x2="141" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="142" y1="42" x2="142" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="143" y1="42" x2="143" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="144" y1="42" x2="144" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="145" y1="42" x2="145" y2="37.2" stroke="#173544" stroke-width="0.14"/>
+<line x1="146" y1="42" x2="146" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="147" y1="42" x2="147" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="148" y1="42" x2="148" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="149" y1="42" x2="149" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="150" y1="42" x2="150" y2="34.75" stroke="#173544" stroke-width="0.24"/>
+<text x="150" y="46.7" fill="#173544" font-size="2.85" font-weight="400" text-anchor="middle">50</text>
+<line x1="151" y1="42" x2="151" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="152" y1="42" x2="152" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="153" y1="42" x2="153" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="154" y1="42" x2="154" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="155" y1="42" x2="155" y2="37.2" stroke="#173544" stroke-width="0.14"/>
+<line x1="156" y1="42" x2="156" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="157" y1="42" x2="157" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="158" y1="42" x2="158" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="159" y1="42" x2="159" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="160" y1="42" x2="160" y2="34.75" stroke="#173544" stroke-width="0.24"/>
+<text x="160" y="46.7" fill="#173544" font-size="2.85" font-weight="400" text-anchor="middle">60</text>
+<line x1="161" y1="42" x2="161" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="162" y1="42" x2="162" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="163" y1="42" x2="163" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="164" y1="42" x2="164" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="165" y1="42" x2="165" y2="37.2" stroke="#173544" stroke-width="0.14"/>
+<line x1="166" y1="42" x2="166" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="167" y1="42" x2="167" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="168" y1="42" x2="168" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="169" y1="42" x2="169" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="170" y1="42" x2="170" y2="34.75" stroke="#173544" stroke-width="0.24"/>
+<text x="170" y="46.7" fill="#173544" font-size="2.85" font-weight="400" text-anchor="middle">70</text>
+<line x1="171" y1="42" x2="171" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="172" y1="42" x2="172" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="173" y1="42" x2="173" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="174" y1="42" x2="174" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="175" y1="42" x2="175" y2="37.2" stroke="#173544" stroke-width="0.14"/>
+<line x1="176" y1="42" x2="176" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="177" y1="42" x2="177" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="178" y1="42" x2="178" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="179" y1="42" x2="179" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="180" y1="42" x2="180" y2="34.75" stroke="#173544" stroke-width="0.24"/>
+<text x="180" y="46.7" fill="#173544" font-size="2.85" font-weight="400" text-anchor="middle">80</text>
+<line x1="181" y1="42" x2="181" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="182" y1="42" x2="182" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="183" y1="42" x2="183" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="184" y1="42" x2="184" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="185" y1="42" x2="185" y2="37.2" stroke="#173544" stroke-width="0.14"/>
+<line x1="186" y1="42" x2="186" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="187" y1="42" x2="187" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="188" y1="42" x2="188" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="189" y1="42" x2="189" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="190" y1="42" x2="190" y2="34.75" stroke="#173544" stroke-width="0.24"/>
+<text x="190" y="46.7" fill="#173544" font-size="2.85" font-weight="400" text-anchor="middle">90</text>
+<line x1="191" y1="42" x2="191" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="192" y1="42" x2="192" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="193" y1="42" x2="193" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="194" y1="42" x2="194" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="195" y1="42" x2="195" y2="37.2" stroke="#173544" stroke-width="0.14"/>
+<line x1="196" y1="42" x2="196" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="197" y1="42" x2="197" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="198" y1="42" x2="198" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="199" y1="42" x2="199" y2="39.4" stroke="#173544" stroke-width="0.14"/>
+<line x1="200" y1="42" x2="200" y2="34.75" stroke="#173544" stroke-width="0.24"/>
+<text x="200" y="46.7" fill="#173544" font-size="2.85" font-weight="400" text-anchor="middle">100</text>
+<text x="100" y="52.4" fill="#47606a" font-size="3.05" font-weight="400" text-anchor="start">实测</text>
+<line x1="109" y1="52.5" x2="131" y2="52.5" stroke="#47606a" stroke-width="0.18"/>
+<text x="132.5" y="52.4" fill="#47606a" font-size="3.0" font-weight="400" text-anchor="start">mm</text>
+<rect x="222" y="30.2" width="20" height="20" rx="0" stroke="#173544" stroke-width="0.2" fill="none" id="square20"/>
+<text x="247" y="35.4" fill="#173544" font-size="3.55" font-weight="700" text-anchor="start">20 × 20 mm</text>
+<text x="247" y="41.9" fill="#47606a" font-size="3.15" font-weight="400" text-anchor="start">横、纵都要量</text>
+<text x="247" y="48.1" fill="#47606a" font-size="3.15" font-weight="400" text-anchor="start">以线中心为准</text>
+<line x1="12" y1="58" x2="285" y2="58" stroke="#a9bdc0" stroke-width="0.23"/>
+<text x="12" y="66.4" fill="#006a67" font-size="3.8" font-weight="700" text-anchor="start">02</text>
+<line x1="19" y1="62.6" x2="19" y2="66.9" stroke="#006a67" stroke-width="0.38"/>
+<text x="22" y="66.4" fill="#173544" font-size="4.0" font-weight="700" text-anchor="start">单侧锁扣局部正投影</text>
+<text x="285" y="66.3" fill="#47606a" font-size="3.25" font-weight="400" text-anchor="end">将拆下的原扣与对应图形逐侧比对。两图各用自己的安装平面。</text>
+<line x1="148.5" y1="72" x2="148.5" y2="128" stroke="#a9bdc0" stroke-width="0.18"/>
+<g id="plateA">
+<text x="44" y="76.3" fill="#173544" font-size="4.25" font-weight="700" text-anchor="middle">A 侧</text>
+<line x1="33.93" y1="85.5" x2="33.93" y2="97.6" stroke="#006a67" stroke-width="0.13" stroke-dasharray="1 .7"/>
+<line x1="54.07" y1="85.5" x2="54.07" y2="97.6" stroke="#006a67" stroke-width="0.13" stroke-dasharray="1 .7"/>
+<line x1="33.93" y1="86.5" x2="54.07" y2="86.5" stroke="#006a67" stroke-width="0.19"/>
+<path d="M 33.93 86.5 l 1.8 -.56 v 1.12 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<path d="M 54.07 86.5 l -1.8 -.56 v 1.12 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<text x="44" y="84.95" fill="#006a67" font-size="3.0" font-weight="700" text-anchor="middle">20.14</text>
+<line x1="24.85" y1="91.5" x2="63.15" y2="91.5" stroke="#173544" stroke-width="0.32"/>
+<line x1="24.85" y1="99.5" x2="59.05" y2="99.5" stroke="#47606a" stroke-width="0.15" stroke-dasharray="1.3 .65"/>
+<path d="M 30.85 93.15 h 7.435 v 1.175 a .35 .35 0 0 0 .35 .35 h 10.73 a .35 .35 0 0 0 .35 -.35 v -1.175 H 57.15 V 112.85000000000001 a 3.6 3.6 0 0 1 -3.6 3.6 H 34.45 a 3.6 3.6 0 0 1 -3.6 -3.6 Z" fill="none" stroke="#173544" stroke-width="0.26" id="carrierA"/>
+<rect x="38.84" y="103.89" width="10.32" height="8.12" rx="0.46" stroke="#47606a" stroke-width="0.18" fill="none"/>
+<rect x="31.23" y="98.2" width="5.4" height="2.6" rx="1.3" stroke="#006a67" stroke-width="0.24" fill="none" id="slotA1"/>
+<line x1="32.29" y1="99.5" x2="35.57" y2="99.5" stroke="#006a67" stroke-width="0.15"/>
+<line x1="33.93" y1="97.86" x2="33.93" y2="101.14" stroke="#006a67" stroke-width="0.15"/>
+<circle cx="33.93" cy="99.5" r="0.24" stroke="#006a67" stroke-width="0.13" fill="#006a67" id="axisA1"/>
+<rect x="51.37" y="98.2" width="5.4" height="2.6" rx="1.3" stroke="#006a67" stroke-width="0.24" fill="none" id="slotA2"/>
+<line x1="52.43" y1="99.5" x2="55.71" y2="99.5" stroke="#006a67" stroke-width="0.15"/>
+<line x1="54.07" y1="97.86" x2="54.07" y2="101.14" stroke="#006a67" stroke-width="0.15"/>
+<circle cx="54.07" cy="99.5" r="0.24" stroke="#006a67" stroke-width="0.13" fill="#006a67" id="axisA2"/>
+<line x1="25.85" y1="91.5" x2="25.85" y2="99.5" stroke="#006a67" stroke-width="0.19"/>
+<path d="M 25.85 91.5 l -.55 1.6 h 1.1 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<path d="M 25.85 99.5 l -.55 -1.6 h 1.1 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<text x="24.35" y="96.52" fill="#006a67" font-size="2.95" font-weight="700" text-anchor="end">约8</text>
+<line x1="57.8" y1="93.15" x2="62.55" y2="93.15" stroke="#47606a" stroke-width="0.13"/>
+<line x1="57.8" y1="116.45" x2="62.55" y2="116.45" stroke="#47606a" stroke-width="0.13"/>
+<line x1="61.25" y1="93.15" x2="61.25" y2="116.45" stroke="#006a67" stroke-width="0.19"/>
+<path d="M 61.25 93.15 l -.55 1.6 h 1.1 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<path d="M 61.25 116.45 l -.55 -1.6 h 1.1 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<text x="62.75" y="105.82" fill="#006a67" font-size="2.95" font-weight="700" text-anchor="start">23.3</text>
+<line x1="30.85" y1="116.05" x2="30.85" y2="124.15" stroke="#47606a" stroke-width="0.13"/>
+<line x1="57.15" y1="116.05" x2="57.15" y2="124.15" stroke="#47606a" stroke-width="0.13"/>
+<line x1="30.85" y1="123.35" x2="57.15" y2="123.35" stroke="#006a67" stroke-width="0.19"/>
+<path d="M 30.85 123.35000000000001 l 1.8 -.56 v 1.12 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<path d="M 57.15 123.35000000000001 l -1.8 -.56 v 1.12 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<text x="44" y="121.8" fill="#006a67" font-size="3.0" font-weight="700" text-anchor="middle">26.3</text>
+<text x="79" y="77.4" fill="#47606a" font-size="3.15" font-weight="400" text-anchor="start">螺杆中心距估计</text>
+<text x="136" y="77.4" fill="#173544" font-size="3.35" font-weight="700" text-anchor="end">20.14</text>
+<line x1="79" y1="80.4" x2="136" y2="80.4" stroke="#a9bdc0" stroke-width="0.18"/>
+<text x="79" y="86.8" fill="#47606a" font-size="3.15" font-weight="400" text-anchor="start">背板外廓参考</text>
+<text x="136" y="86.8" fill="#173544" font-size="3.35" font-weight="700" text-anchor="end">26.3 × 23.3</text>
+<text x="79" y="94.6" fill="#47606a" font-size="3.15" font-weight="400" text-anchor="start">壳体试用短圆槽</text>
+<text x="136" y="94.6" fill="#173544" font-size="3.35" font-weight="700" text-anchor="end">5.4 × 2.6</text>
+<text x="79" y="102.4" fill="#47606a" font-size="3.15" font-weight="400" text-anchor="start">切边至两轴连线</text>
+<text x="136" y="102.4" fill="#173544" font-size="3.35" font-weight="700" text-anchor="end">约 8</text>
+<text x="79" y="112.5" fill="#47606a" font-size="3.16" font-weight="400" text-anchor="start">原扣实测轴距</text>
+<line x1="102" y1="112.7" x2="129.8" y2="112.7" stroke="#47606a" stroke-width="0.18"/>
+<text x="136" y="112.5" fill="#47606a" font-size="2.97" font-weight="400" text-anchor="end">mm</text>
+<text x="79" y="121.1" fill="#47606a" font-size="2.93" font-weight="400" text-anchor="start">上方粗线为切边，十字为螺杆轴心。</text>
+<text x="79" y="126.3" fill="#47606a" font-size="2.93" font-weight="400" text-anchor="start">短圆槽画在壳体上，背板仅示轮廓。</text>
+</g>
+<g id="plateB">
+<text x="184" y="76.3" fill="#173544" font-size="4.25" font-weight="700" text-anchor="middle">B 侧</text>
+<line x1="173.77" y1="85.5" x2="173.77" y2="97.6" stroke="#006a67" stroke-width="0.13" stroke-dasharray="1 .7"/>
+<line x1="194.23" y1="85.5" x2="194.23" y2="97.6" stroke="#006a67" stroke-width="0.13" stroke-dasharray="1 .7"/>
+<line x1="173.77" y1="86.5" x2="194.23" y2="86.5" stroke="#006a67" stroke-width="0.19"/>
+<path d="M 173.77 86.5 l 1.8 -.56 v 1.12 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<path d="M 194.23 86.5 l -1.8 -.56 v 1.12 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<text x="184" y="84.95" fill="#006a67" font-size="3.0" font-weight="700" text-anchor="middle">20.46</text>
+<line x1="164.85" y1="91.5" x2="203.15" y2="91.5" stroke="#173544" stroke-width="0.32"/>
+<line x1="164.85" y1="99.5" x2="199.05" y2="99.5" stroke="#47606a" stroke-width="0.15" stroke-dasharray="1.3 .65"/>
+<path d="M 170.85 93.15 h 7.435 v 1.175 a .35 .35 0 0 0 .35 .35 h 10.73 a .35 .35 0 0 0 .35 -.35 v -1.175 H 197.15 V 112.85000000000001 a 3.6 3.6 0 0 1 -3.6 3.6 H 174.45 a 3.6 3.6 0 0 1 -3.6 -3.6 Z" fill="none" stroke="#173544" stroke-width="0.26" id="carrierB"/>
+<rect x="178.84" y="103.89" width="10.32" height="8.12" rx="0.46" stroke="#47606a" stroke-width="0.18" fill="none"/>
+<rect x="171.07" y="98.2" width="5.4" height="2.6" rx="1.3" stroke="#006a67" stroke-width="0.24" fill="none" id="slotB1"/>
+<line x1="172.13" y1="99.5" x2="175.41" y2="99.5" stroke="#006a67" stroke-width="0.15"/>
+<line x1="173.77" y1="97.86" x2="173.77" y2="101.14" stroke="#006a67" stroke-width="0.15"/>
+<circle cx="173.77" cy="99.5" r="0.24" stroke="#006a67" stroke-width="0.13" fill="#006a67" id="axisB1"/>
+<rect x="191.53" y="98.2" width="5.4" height="2.6" rx="1.3" stroke="#006a67" stroke-width="0.24" fill="none" id="slotB2"/>
+<line x1="192.59" y1="99.5" x2="195.87" y2="99.5" stroke="#006a67" stroke-width="0.15"/>
+<line x1="194.23" y1="97.86" x2="194.23" y2="101.14" stroke="#006a67" stroke-width="0.15"/>
+<circle cx="194.23" cy="99.5" r="0.24" stroke="#006a67" stroke-width="0.13" fill="#006a67" id="axisB2"/>
+<line x1="165.85" y1="91.5" x2="165.85" y2="99.5" stroke="#006a67" stroke-width="0.19"/>
+<path d="M 165.85 91.5 l -.55 1.6 h 1.1 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<path d="M 165.85 99.5 l -.55 -1.6 h 1.1 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<text x="164.35" y="96.52" fill="#006a67" font-size="2.95" font-weight="700" text-anchor="end">约8</text>
+<line x1="197.8" y1="93.15" x2="202.55" y2="93.15" stroke="#47606a" stroke-width="0.13"/>
+<line x1="197.8" y1="116.45" x2="202.55" y2="116.45" stroke="#47606a" stroke-width="0.13"/>
+<line x1="201.25" y1="93.15" x2="201.25" y2="116.45" stroke="#006a67" stroke-width="0.19"/>
+<path d="M 201.25 93.15 l -.55 1.6 h 1.1 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<path d="M 201.25 116.45 l -.55 -1.6 h 1.1 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<text x="202.75" y="105.82" fill="#006a67" font-size="2.95" font-weight="700" text-anchor="start">23.3</text>
+<line x1="170.85" y1="116.05" x2="170.85" y2="124.15" stroke="#47606a" stroke-width="0.13"/>
+<line x1="197.15" y1="116.05" x2="197.15" y2="124.15" stroke="#47606a" stroke-width="0.13"/>
+<line x1="170.85" y1="123.35" x2="197.15" y2="123.35" stroke="#006a67" stroke-width="0.19"/>
+<path d="M 170.85 123.35000000000001 l 1.8 -.56 v 1.12 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<path d="M 197.15 123.35000000000001 l -1.8 -.56 v 1.12 Z" fill="#006a67" stroke="#006a67" stroke-width="0.04" />
+<text x="184" y="121.8" fill="#006a67" font-size="3.0" font-weight="700" text-anchor="middle">26.3</text>
+<text x="219" y="77.4" fill="#47606a" font-size="3.15" font-weight="400" text-anchor="start">螺杆中心距估计</text>
+<text x="276" y="77.4" fill="#173544" font-size="3.35" font-weight="700" text-anchor="end">20.46</text>
+<line x1="219" y1="80.4" x2="276" y2="80.4" stroke="#a9bdc0" stroke-width="0.18"/>
+<text x="219" y="86.8" fill="#47606a" font-size="3.15" font-weight="400" text-anchor="start">背板外廓参考</text>
+<text x="276" y="86.8" fill="#173544" font-size="3.35" font-weight="700" text-anchor="end">26.3 × 23.3</text>
+<text x="219" y="94.6" fill="#47606a" font-size="3.15" font-weight="400" text-anchor="start">壳体试用短圆槽</text>
+<text x="276" y="94.6" fill="#173544" font-size="3.35" font-weight="700" text-anchor="end">5.4 × 2.6</text>
+<text x="219" y="102.4" fill="#47606a" font-size="3.15" font-weight="400" text-anchor="start">切边至两轴连线</text>
+<text x="276" y="102.4" fill="#173544" font-size="3.35" font-weight="700" text-anchor="end">约 8</text>
+<text x="219" y="112.5" fill="#47606a" font-size="3.16" font-weight="400" text-anchor="start">原扣实测轴距</text>
+<line x1="242" y1="112.7" x2="269.8" y2="112.7" stroke="#47606a" stroke-width="0.18"/>
+<text x="276" y="112.5" fill="#47606a" font-size="2.97" font-weight="400" text-anchor="end">mm</text>
+<text x="219" y="121.1" fill="#47606a" font-size="2.93" font-weight="400" text-anchor="start">上方粗线为切边，十字为螺杆轴心。</text>
+<text x="219" y="126.3" fill="#47606a" font-size="2.93" font-weight="400" text-anchor="start">短圆槽画在壳体上，背板仅示轮廓。</text>
+</g>
+<text x="12" y="133.3" fill="#173544" font-size="3.19" font-weight="400" text-anchor="start">短圆槽按总长 × 总宽标注，槽长沿两轴连线。实物两杆等径时，可用两杆外跨减去一根杆径核算轴距。</text>
+<line x1="12" y1="138.5" x2="285" y2="138.5" stroke="#a9bdc0" stroke-width="0.23"/>
+<text x="12" y="147.2" fill="#006a67" font-size="3.8" font-weight="700" text-anchor="start">03</text>
+<line x1="19" y1="143.4" x2="19" y2="147.7" stroke="#006a67" stroke-width="0.38"/>
+<text x="22" y="147.2" fill="#173544" font-size="4.0" font-weight="700" text-anchor="start">两侧安装中心的直线间距</text>
+<text x="285" y="147" fill="#47606a" font-size="3.25" font-weight="400" text-anchor="end">每侧安装中心取两根螺杆之间的中点，以壳体外表面为基准。</text>
+<line x1="39.065" y1="162" x2="257.935" y2="162" stroke="#006a67" stroke-width="0.24" id="straight_span"/>
+<circle cx="39.065" cy="162" r="2.15" stroke="#173544" stroke-width="0.28" fill="white" id="originA"/>
+<line x1="35.065" y1="162" x2="43.065" y2="162" stroke="#173544" stroke-width="0.18"/>
+<line x1="39.065" y1="158" x2="39.065" y2="166" stroke="#173544" stroke-width="0.18"/>
+<text x="33.065" y="163.2" fill="#173544" font-size="3.73" font-weight="700" text-anchor="end">A</text>
+<circle cx="257.935" cy="162" r="2.15" stroke="#173544" stroke-width="0.28" fill="white" id="originB"/>
+<line x1="253.935" y1="162" x2="261.935" y2="162" stroke="#173544" stroke-width="0.18"/>
+<line x1="257.935" y1="158" x2="257.935" y2="166" stroke="#173544" stroke-width="0.18"/>
+<text x="263.935" y="163.2" fill="#173544" font-size="3.73" font-weight="700" text-anchor="start">B</text>
+<text x="148.5" y="159.65" fill="#006a67" font-size="4.4" font-weight="700" text-anchor="middle">约 218.87 mm</text>
+<text x="148.5" y="174.2" fill="#173544" font-size="3.28" font-weight="400" text-anchor="middle">此线只表示两侧原点的三维直线距离。沿壳面量得的弧长、开口宽度和扣件安装方向都需另行核实。</text>
+<line x1="12" y1="181" x2="285" y2="181" stroke="#973519" stroke-width="0.36"/>
+<text x="12" y="191.2" fill="#973519" font-size="4.62" font-weight="700" text-anchor="start">禁止按纸钻孔</text>
+<text x="52" y="188.7" fill="#973519" font-size="3.33" font-weight="700" text-anchor="start">照片拟合值仅供比对，图示小数不代表加工精度。必须实测原扣并试装，确认孔位、切边及闭合行程。</text>
+<text x="52" y="195.3" fill="#173544" font-size="3.16" font-weight="400" text-anchor="start">两张局部投影不能拼接为跨曲面的钻孔定位图。此页不包含打印材料的收缩补偿。</text>
+</g></svg></section>
+</body></html>

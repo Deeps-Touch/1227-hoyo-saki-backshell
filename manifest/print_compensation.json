@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "A4_small": {
+    "nominal_black_edge_mm": 40,
+    "applied_scale": 0.955,
+    "actual_black_edge_mm": 38.2
+  },
+  "tag_overrides": {},
+  "note": "Archive of dimensional basis for this run. Already applied in code/fit.py and code/angles.py. Do not rescale outputs."
+}

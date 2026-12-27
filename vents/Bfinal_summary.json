@@ -1,0 +1,60 @@
+{
+  "n": 69,
+  "accepted": 62,
+  "min_spacing_mm": 27.010965415918378,
+  "basis_error": 8.881784197001252e-16,
+  "grades": {
+    "dual": 33,
+    "dual_uncertain": 36
+  },
+  "all": {
+    "n": 69,
+    "holdout": [
+      {
+        "subset": "total",
+        "n": 979,
+        "old_px": 1.398531056948166,
+        "new_px": 1.2153679648446598
+      },
+      {
+        "subset": "interior",
+        "n": 659,
+        "old_px": 1.1570476833533083,
+        "new_px": 1.1422230266656428
+      },
+      {
+        "subset": "exterior",
+        "n": 320,
+        "old_px": 1.895835879445076,
+        "new_px": 1.3660008219070732
+      }
+    ],
+    "accepted": 62,
+    "B_views": 3108
+  },
+  "central": {
+    "n": 8,
+    "holdout": [
+      {
+        "subset": "total",
+        "n": 112,
+        "old_px": 1.5567879820508617,
+        "new_px": 1.4040992589933532
+      },
+      {
+        "subset": "interior",
+        "n": 49,
+        "old_px": 1.2402717361644822,
+        "new_px": 1.2770078297780485
+      },
+      {
+        "subset": "exterior",
+        "n": 63,
+        "old_px": 1.8029672844069344,
+        "new_px": 1.5029481483830347
+      }
+    ],
+    "accepted": 8,
+    "B_views": 619
+  }
+}

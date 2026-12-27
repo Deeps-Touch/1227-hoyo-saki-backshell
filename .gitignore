@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+source/
+*.NEF
+*.JPG
+*.jpg
+*.stl
+*.3mf
+*.glb
+*.ply
+*.sog
+*.tar

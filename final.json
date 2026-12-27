@@ -1,0 +1,22 @@
+{
+  "surface_dir": "full",
+  "hole_table": "vents/Bfinal_cad.json",
+  "hole_scale": 1,
+  "relief_mm": 0.55,
+  "thickness": {
+    "wall": 3.5,
+    "rib": 5.5,
+    "boss": 8.4,
+    "plate": 6.15
+  },
+  "fasteners": {
+    "pitchA": 20.14,
+    "pitchB": 20.46,
+    "diameter": 2.6,
+    "travel": 2.8
+  },
+  "panel_reduction_mm": 0.35,
+  "radial_samples": 1024,
+  "max_step_mm": 0.86
+}
+

@@ -1,0 +1,130 @@
+{
+  "training_images": 423,
+  "eval_images": 27,
+  "width": 1024,
+  "height": 1024,
+  "training_seconds": 166.031,
+  "all": {
+    "count": 27,
+    "masked_psnr": 24.192663,
+    "masked_ssim": 0.912366,
+    "masked_cc_psnr": 26.535496,
+    "masked_cc_ssim": 0.90694,
+    "psnr": 26.423352,
+    "ssim": 0.946453,
+    "edge_band_mae_8bit": 21.817137,
+    "inside_mae_8bit": 12.604348,
+    "outside_mae_8bit": 0.041011
+  },
+  "groups": {
+    "214": {
+      "count": 3,
+      "masked_psnr": 26.3538,
+      "masked_ssim": 0.938898,
+      "masked_cc_psnr": 28.4461,
+      "masked_cc_ssim": 0.93804,
+      "psnr": 27.970633,
+      "ssim": 0.957361,
+      "edge_band_mae_8bit": 18.2111,
+      "inside_mae_8bit": 9.057433,
+      "outside_mae_8bit": 0.033367
+    },
+    "215": {
+      "count": 3,
+      "masked_psnr": 28.544367,
+      "masked_ssim": 0.93116,
+      "masked_cc_psnr": 29.597267,
+      "masked_cc_ssim": 0.928414,
+      "psnr": 30.528667,
+      "ssim": 0.961448,
+      "edge_band_mae_8bit": 19.266333,
+      "inside_mae_8bit": 5.720267,
+      "outside_mae_8bit": 0.029633
+    },
+    "216": {
+      "count": 3,
+      "masked_psnr": 28.0838,
+      "masked_ssim": 0.923014,
+      "masked_cc_psnr": 29.5203,
+      "masked_cc_ssim": 0.922398,
+      "psnr": 29.9031,
+      "ssim": 0.956026,
+      "edge_band_mae_8bit": 20.086467,
+      "inside_mae_8bit": 6.110633,
+      "outside_mae_8bit": 0.030833
+    },
+    "217": {
+      "count": 3,
+      "masked_psnr": 24.0012,
+      "masked_ssim": 0.902915,
+      "masked_cc_psnr": 27.593133,
+      "masked_cc_ssim": 0.905557,
+      "psnr": 26.563467,
+      "ssim": 0.949474,
+      "edge_band_mae_8bit": 25.5892,
+      "inside_mae_8bit": 11.8085,
+      "outside_mae_8bit": 0.081533
+    },
+    "218": {
+      "count": 3,
+      "masked_psnr": 24.954267,
+      "masked_ssim": 0.924274,
+      "masked_cc_psnr": 28.490867,
+      "masked_cc_ssim": 0.926605,
+      "psnr": 27.205167,
+      "ssim": 0.951807,
+      "edge_band_mae_8bit": 17.247167,
+      "inside_mae_8bit": 10.762733,
+      "outside_mae_8bit": 0.031
+    },
+    "219": {
+      "count": 3,
+      "masked_psnr": 25.649433,
+      "masked_ssim": 0.930112,
+      "masked_cc_psnr": 26.925167,
+      "masked_cc_ssim": 0.920488,
+      "psnr": 27.7324,
+      "ssim": 0.9535,
+      "edge_band_mae_8bit": 18.158567,
+      "inside_mae_8bit": 9.232367,
+      "outside_mae_8bit": 0.0433
+    },
+    "220": {
+      "count": 3,
+      "masked_psnr": 22.795367,
+      "masked_ssim": 0.909062,
+      "masked_cc_psnr": 23.904667,
+      "masked_cc_ssim": 0.896321,
+      "psnr": 25.483767,
+      "ssim": 0.947426,
+      "edge_band_mae_8bit": 19.222133,
+      "inside_mae_8bit": 13.902633,
+      "outside_mae_8bit": 0.026133
+    },
+    "221": {
+      "count": 3,
+      "masked_psnr": 20.224733,
+      "masked_ssim": 0.891828,
+      "masked_cc_psnr": 23.668733,
+      "masked_cc_ssim": 0.882193,
+      "psnr": 22.781633,
+      "ssim": 0.929419,
+      "edge_band_mae_8bit": 27.545567,
+      "inside_mae_8bit": 18.4052,
+      "outside_mae_8bit": 0.0442
+    },
+    "222": {
+      "count": 3,
+      "masked_psnr": 17.127,
+      "masked_ssim": 0.860034,
+      "masked_cc_psnr": 20.673233,
+      "masked_cc_ssim": 0.842443,
+      "psnr": 19.641333,
+      "ssim": 0.911619,
+      "edge_band_mae_8bit": 31.0277,
+      "inside_mae_8bit": 28.439367,
+      "outside_mae_8bit": 0.0491
+    }
+  },
+  "lowest_masked_psnr": "222/0027"
+}
