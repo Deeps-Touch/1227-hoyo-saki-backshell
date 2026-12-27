@@ -1,0 +1,133 @@
+{
+  "name": "solid",
+  "coordinates": "latch_midpoint_mm",
+  "units": "mm",
+  "exact": {
+    "choice": 6,
+    "faces": 1053510,
+    "tolerance": 0,
+    "handles": 74,
+    "volume_change_mm3": -0.00021903723245486617,
+    "single_component": true,
+    "cgal_pairs": 0
+  },
+  "stl_sha256": "67a143a145d4d35a1c72c8e9f69570a231a030480438e8ad975a8e3d8fdf95ee",
+  "extents": [
+    231.79559326171875,
+    292.76611328125,
+    225.10794830322266
+  ],
+  "bounds": [
+    [
+      -115.88825988769531,
+      -146.6630401611328,
+      -166.6935272216797
+    ],
+    [
+      115.90733337402344,
+      146.1030731201172,
+      58.41442108154297
+    ]
+  ],
+  "volume_cm3": 496.35396229172795,
+  "area_cm2": 2790.468081266178,
+  "time_s": 116.37,
+  "check": {
+    "file": "solid.stl",
+    "sha256": "67a143a145d4d35a1c72c8e9f69570a231a030480438e8ad975a8e3d8fdf95ee",
+    "format": "binary",
+    "coordinate_unit_assumed": "mm",
+    "face_ids": "0 based in original STL order. face1 = face0 + 1.",
+    "vertices": 526609,
+    "faces": 1053510,
+    "bounds_mm": [
+      [
+        -115.88825988769531,
+        -146.6630401611328,
+        -166.6935272216797
+      ],
+      [
+        115.90733337402344,
+        146.1030731201172,
+        58.41442108154297
+      ]
+    ],
+    "dimensions_mm": [
+      231.79559326171875,
+      292.76611328125,
+      225.10794830322266
+    ],
+    "degenerate_faces": 0,
+    "duplicate_excess_faces": 0,
+    "tiny_positive_faces": 0,
+    "min_nondegenerate_area_mm2": 3.6384378183004014e-08,
+    "edges": 1580265,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflicts": 0,
+    "edge_connected_components": 1,
+    "signed_volume_mm3": 496353.9622917345,
+    "nonpositive_components": 0,
+    "largest_component_faces": 1053510,
+    "surface_mm2": 279046.808126635,
+    "euler_characteristic": -146,
+    "nonmanifold_vertices": 0,
+    "topology_seconds": 11.551,
+    "cgal_pairs": 0,
+    "cgal_faces": 0,
+    "pair_types": {},
+    "cgal_and_pair_report_seconds": 2.218,
+    "bad_faces": 0,
+    "single_closed_oriented_shell_check": true,
+    "ray_scan": {
+      "ray_offset_mm": 0.00029301545270150463,
+      "max_distance_mm": 12.0,
+      "max_normal_deviation_deg": 35.0,
+      "inward": {
+        "valid_faces": 783450,
+        "area_coverage": 0.796336551006479,
+        "flagged_faces": 261122,
+        "flagged_area_mm2": 51401.47748931722,
+        "flag_below_mm": 2.5,
+        "area_weighted_quantiles_mm": {
+          "p00": 0.2753499746322632,
+          "p01": 2.1399619579315186,
+          "p05": 2.1399776935577393,
+          "p10": 2.1399855613708496,
+          "p25": 2.759814500808716,
+          "p50": 3.4999876022338867,
+          "p75": 5.3999433517456055,
+          "p90": 5.499945163726807,
+          "p95": 5.676357746124268,
+          "p99": 8.399696350097656,
+          "p100": 11.999611854553223
+        },
+        "min_face0": 1044918
+      },
+      "outward": {
+        "valid_faces": 27640,
+        "area_coverage": 0.015938792293214113,
+        "flagged_faces": 610,
+        "flagged_area_mm2": 25.943515981745648,
+        "flag_below_mm": 0.25,
+        "area_weighted_quantiles_mm": {
+          "p00": 0.18861550092697144,
+          "p01": 0.3941442668437958,
+          "p05": 0.6376067996025085,
+          "p10": 0.926001250743866,
+          "p25": 6.592172145843506,
+          "p50": 9.000970840454102,
+          "p75": 10.295062065124512,
+          "p90": 11.356395721435547,
+          "p95": 11.70571231842041,
+          "p99": 11.960694313049316,
+          "p100": 11.999979019165039
+        },
+        "min_face0": 949977
+      },
+      "geometry_pass": true
+    },
+    "seconds": 29.49
+  },
+  "check_dir": "check/solid"
+}

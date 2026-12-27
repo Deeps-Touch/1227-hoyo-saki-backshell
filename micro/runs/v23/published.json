@@ -1,0 +1,71 @@
+{
+  "small": {
+    "stream": {
+      "index": 0,
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "duration": "58.000000",
+      "bit_rate": "1137471",
+      "nb_frames": "1740"
+    },
+    "error": 3.3333333604446125e-07,
+    "bytes": 8268594,
+    "sha256": "0bc86d0f31bc80ab81eaceeb239f138d78ce96c075f3a72821e3e127e488d481"
+  },
+  "film": {
+    "stream": {
+      "index": 0,
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 2560,
+      "height": 1440,
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "60/1",
+      "avg_frame_rate": "60/1",
+      "duration": "58.000000",
+      "bit_rate": "47530856",
+      "nb_frames": "3480"
+    },
+    "error": 3.3333333604446125e-07,
+    "bytes": 344644450,
+    "sha256": "0c6b1637995dda16289a8b8086a5dab8557e1f07e2fbda5819980caf0ab67a4e"
+  },
+  "preview": {
+    "stream": {
+      "index": 0,
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "60/1",
+      "avg_frame_rate": "60/1",
+      "duration": "58.000000",
+      "bit_rate": "3617180",
+      "nb_frames": "3480"
+    },
+    "error": 3.3333333604446125e-07,
+    "bytes": 26267554,
+    "sha256": "d3537bc9b6d761a989470d37be8b6b45ca16968bea96d80016d130b777247078"
+  }
+}

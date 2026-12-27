@@ -1,0 +1,19 @@
+{
+  "vents": 74,
+  "min_uv_rim": 52.107375894009266,
+  "sampled_clearance_mm": [
+    [
+      8.9916675128549,
+      69,
+      67
+    ],
+    [
+      8.850513039908801,
+      69,
+      67
+    ]
+  ],
+  "nominal_panel_mm": 2.14,
+  "primary_web_mm": 5.4,
+  "guard_band_uv": 42
+}

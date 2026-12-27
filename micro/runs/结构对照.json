@@ -1,0 +1,242 @@
+[
+  {
+    "version": 23,
+    "spacing": 3.6,
+    "triangles": 32105,
+    "coverage_cm3": 580.846,
+    "free": 44400,
+    "max_relative_residual": 1.427061173297473e-12,
+    "relative_units_compliance": [
+      2.3748666021039155,
+      2.819315211082415,
+      3.2373286979746934,
+      3.209320925085903
+    ],
+    "relative_displacement": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "version": 24,
+    "spacing": 3.6,
+    "triangles": 29056,
+    "coverage_cm3": 375.531,
+    "free": 40665,
+    "max_relative_residual": 1.6463169422794823e-12,
+    "relative_units_compliance": [
+      8.029988982087191,
+      8.929425890596303,
+      13.719723781220718,
+      14.001832900263278
+    ],
+    "relative_displacement": [
+      3.3812,
+      3.1672,
+      4.238,
+      4.3629
+    ]
+  },
+  {
+    "version": 25,
+    "spacing": 3.6,
+    "triangles": 27939,
+    "coverage_cm3": 442.966,
+    "free": 39174,
+    "max_relative_residual": 3.635643486688734e-12,
+    "relative_units_compliance": [
+      11.93148382789208,
+      13.340316150372361,
+      23.738823037828197,
+      23.750384119024996
+    ],
+    "relative_displacement": [
+      5.0241,
+      4.7318,
+      7.3328,
+      7.4004
+    ]
+  },
+  {
+    "version": 26,
+    "spacing": 3.6,
+    "triangles": 29880,
+    "coverage_cm3": 499.819,
+    "free": 41937,
+    "max_relative_residual": 1.869791549290295e-12,
+    "relative_units_compliance": [
+      4.425150740339166,
+      5.178592544987083,
+      6.217621042389199,
+      6.065681548057756
+    ],
+    "relative_displacement": [
+      1.8633,
+      1.8368,
+      1.9206,
+      1.89
+    ]
+  },
+  {
+    "version": 23,
+    "spacing": 2.65,
+    "triangles": 59634,
+    "coverage_cm3": 583.816,
+    "free": 81495,
+    "max_relative_residual": 3.936323993516644e-12,
+    "relative_units_compliance": [
+      2.333327406309232,
+      2.785528945987088,
+      3.2197952074740344,
+      3.1415891239803444
+    ],
+    "relative_displacement": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "version": 24,
+    "spacing": 2.65,
+    "triangles": 54104,
+    "coverage_cm3": 378.113,
+    "free": 74322,
+    "max_relative_residual": 4.04103052668634e-12,
+    "relative_units_compliance": [
+      7.749706438909742,
+      8.824714223461768,
+      12.802044418595752,
+      12.963407800781585
+    ],
+    "relative_displacement": [
+      3.3213,
+      3.1681,
+      3.976,
+      4.1264
+    ]
+  },
+  {
+    "version": 25,
+    "spacing": 2.65,
+    "triangles": 52090,
+    "coverage_cm3": 446.169,
+    "free": 71577,
+    "max_relative_residual": 9.830013080551311e-12,
+    "relative_units_compliance": [
+      11.470661458704173,
+      12.870377921988442,
+      23.20919692907133,
+      23.249550715314918
+    ],
+    "relative_displacement": [
+      4.916,
+      4.6204,
+      7.2083,
+      7.4006
+    ]
+  },
+  {
+    "version": 26,
+    "spacing": 2.65,
+    "triangles": 55558,
+    "coverage_cm3": 502.02,
+    "free": 76608,
+    "max_relative_residual": 5.62584723700006e-12,
+    "relative_units_compliance": [
+      4.344058649077342,
+      5.128664878347816,
+      6.019591488512859,
+      5.870811969839024
+    ],
+    "relative_displacement": [
+      1.8617,
+      1.8412,
+      1.8696,
+      1.8687
+    ]
+  },
+  {
+    "version": 23,
+    "spacing": 2.05,
+    "triangles": 99926,
+    "coverage_cm3": 585.175,
+    "free": 135624,
+    "max_relative_residual": 1.0827826179242352e-11,
+    "relative_units_compliance": [
+      2.3187892336949756,
+      2.7670347846333736,
+      3.134073664084911,
+      3.1334128375881773
+    ],
+    "relative_displacement": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "version": 24,
+    "spacing": 2.05,
+    "triangles": 90934,
+    "coverage_cm3": 379.902,
+    "free": 123525,
+    "max_relative_residual": 1.0194887886856365e-11,
+    "relative_units_compliance": [
+      7.529927871834264,
+      8.72839693104438,
+      12.62542588433031,
+      12.84962053607695
+    ],
+    "relative_displacement": [
+      3.2474,
+      3.1544,
+      4.0284,
+      4.1008
+    ]
+  },
+  {
+    "version": 25,
+    "spacing": 2.05,
+    "triangles": 87577,
+    "coverage_cm3": 448.227,
+    "free": 118821,
+    "max_relative_residual": 2.491967865600987e-11,
+    "relative_units_compliance": [
+      11.16484024524115,
+      12.515315744084003,
+      22.385654825694683,
+      22.379063277230777
+    ],
+    "relative_displacement": [
+      4.8149,
+      4.523,
+      7.1427,
+      7.1421
+    ]
+  },
+  {
+    "version": 26,
+    "spacing": 2.05,
+    "triangles": 93430,
+    "coverage_cm3": 504.218,
+    "free": 127302,
+    "max_relative_residual": 1.5625669519319036e-11,
+    "relative_units_compliance": [
+      4.251221108330081,
+      4.990610828280395,
+      5.971595637260653,
+      5.8251205727511195
+    ],
+    "relative_displacement": [
+      1.8334,
+      1.8036,
+      1.9054,
+      1.859
+    ]
+  }
+]

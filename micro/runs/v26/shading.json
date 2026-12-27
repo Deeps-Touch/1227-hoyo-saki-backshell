@@ -1,0 +1,51 @@
+{
+  "nodeCount": 1,
+  "shellVertices": 653737,
+  "triangles": 1054328,
+  "directionsSphere": 2048,
+  "edgeAwarePasses": 12,
+  "sourceSHA256": "893d206a0c37c6b3c98b009120def0302b42c33cfb25508f90355b87fce8057f",
+  "glbSHA256": "d5aee5d87db2fcc45da373de45f7c4f8e8c6eedfffa6bd31a6ae32cccef2290c",
+  "bytes": 33572956,
+  "colorFormat": "normalized UNSIGNED_SHORT, RGBA",
+  "POSITION": {
+    "bytesIdentical": true,
+    "sha256": "32b2ac21d6611395c1d016607437778edf6f8de191687cd3bd956e1e458ada4a"
+  },
+  "NORMAL": {
+    "bytesIdentical": true,
+    "sha256": "827f8b157acb11e9b3f5148846228b44e6a850372190bfba6f83ad042340f90e"
+  },
+  "indices": {
+    "bytesIdentical": true,
+    "sha256": "bd6ada43eda0c9f61fffb85f7ebea6e968eaa2b6967cd33c4ec503deeee9452d"
+  },
+  "innerWallSmoothHalfEdges": 108098,
+  "source": {
+    "delta_R_0_255_P50_P90_P99": [
+      0.0,
+      3.0,
+      7.0
+    ],
+    "mean_abs_delta_R": 1.1261169910430908,
+    "median_R": 105.0
+  },
+  "high": {
+    "delta_R_0_255_P50_P90_P99": [
+      0.31957244873046875,
+      1.5555801391601562,
+      3.485876998901361
+    ],
+    "mean_abs_delta_R": 0.6071707606315613,
+    "median_R": 105.52144622802734
+  },
+  "finished": {
+    "delta_R_0_255_P50_P90_P99": [
+      0.15564727783203125,
+      0.774322509765625,
+      1.23345947265625
+    ],
+    "mean_abs_delta_R": 0.29218387603759766,
+    "median_R": 104.91828918457031
+  }
+}

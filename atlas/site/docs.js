@@ -1,4 +1,5 @@
-import {projects} from './records/index.js?v=56';
+import {installPlateCompare} from './plate.js?v=57';
+import {projects} from './records/index.js?v=60';
 
 const groups=[
   ['prompt','版本提示词','file-text'],
@@ -27,12 +28,12 @@ function lookup(id){
   return {project,work,doc:project.docs.find(d=>d.id===work.prompt)};
 }
 const page=(work,doc)=>'#docs/'+encodeURIComponent(work.id)+(doc&&doc.id!==work.prompt?'?doc='+encodeURIComponent(doc.id):'');
-const projectPage=p=>master(p)?page(p.works.find(w=>w.id==='hoyo-backshell-v22')||firstWork(p),master(p)):page(firstWork(p));
+const projectPage=p=>master(p)?page(p.works.find(w=>w.id==='hoyo-backshell-v26')||firstWork(p),master(p)):page(firstWork(p));
 export function filesFor(item,{icon,esc}){
   const info=lookup(item.id);
   if(!info?.doc)return null;
   const {project,work,doc}=info;
-  const current=item.id==='hoyo-backshell-v22';
+  const current=['hoyo-backshell-v22','hoyo-backshell-v23','hoyo-backshell-v24','hoyo-backshell-v25','hoyo-backshell-v26'].includes(item.id);
   const label=current?'工作报告与工程资料':project.docs.some(d=>d.kind==='chat')?'工程对话与历史资料':'版本提示词与制作记录';
   const more='<a class="record-more" href="'+page(work,current?project.docs.find(d=>d.id==='hoyo-report'):undefined)+'">'+icon('book-open')+'<span>'+label+'</span></a>';
   const direct='<a class="record-download" href="'+esc(doc.file)+'" download="'+esc(doc.name)+'">'+icon('file-down')+'<span>本版提示词 · TXT</span></a>';
@@ -156,8 +157,8 @@ export function renderArchive({items,root,header,bindHeader,icon,draw,notify,esc
   const {project:g}=info;
   const param=new URLSearchParams(args).get('doc');
   const enhanced=shell(g),doc=g.docs.find(d=>d.id===param)||info.doc||g.docs[0];
-  const latest=g.works.find(w=>w.id==='hoyo-backshell-v22');
-  const work=(doc.id==='hoyo-report'&&latest)||g.works.find(w=>w.prompt===doc.id)||(doc===master(g)&&id==='project-'+g.id&&g.works.find(w=>w.id==='hoyo-backshell-v22'))||info.work;
+  const latest=g.works.find(w=>w.id==='hoyo-backshell-v26');
+  const work=(doc.id==='hoyo-report'&&latest)||g.works.find(w=>w.prompt===doc.id)||(doc===master(g)&&id==='project-'+g.id&&g.works.find(w=>w.id==='hoyo-backshell-v26'))||info.work;
   const href=d=>d.id==='hoyo-report'&&latest?page(latest,d):d===master(g)?projectPage(g):page(g.works.find(w=>w.prompt===d.id)||work,d);
   const kindsHere=kinds(g);
   const more=[...new Set(g.docs.map(d=>d.kind))].filter(k=>!kindsHere.some(([t])=>k===t));
@@ -165,7 +166,7 @@ export function renderArchive({items,root,header,bindHeader,icon,draw,notify,esc
   const version=d=>g.works.find(w=>w.prompt===d.id)?.label||d.title;
   const current=d=>d===doc?' aria-current="page"':'';
   const thumb=group=>items.find(i=>i.id===group.works[0]?.id)?.cover;
-  const zip='<a class="doc-zip" href="'+esc(g.zip)+(enhanced?'?v=56':'')+'" download="'+esc(g.short)+'_工程资料.zip">'+icon('archive')+'项目打包 · ZIP</a>';
+  const zip='<a class="doc-zip" href="'+esc(g.zip)+(enhanced?'?v=60':'')+'" download="'+esc(g.short)+'_工程资料.zip">'+icon('archive')+'项目打包 · ZIP</a>';
   const type=category(g,doc.kind);
   const note=g.docs.some(d=>d.kind==='chat')?'对话仅收录与本工程相关的公开摘录。':'未找到可核实的工程对话。';
   const list=rows=>rows.map(s=>`<optgroup label="${s.label}">${s.rows.map(d=>`<option value="${href(d)}" ${d===doc?'selected':''}>${esc(version(d))}</option>`).join('')}</optgroup>`).join('');
@@ -192,7 +193,7 @@ export function renderArchive({items,root,header,bindHeader,icon,draw,notify,esc
         <div class="doc-groups">${index.map(s=>`<div data-kind="${esc(s.type)}" ${enhanced&&s.type!==doc.kind?'hidden':''}><h3>${icon(s.glyph)}${s.label}</h3>${s.rows.map(d=>`<a href="${href(d)}"${current(d)}>${esc(version(d))}${d===doc?icon('chevron-right'):''}</a>`).join('')}</div>`).join('')}</div>
         <div class="doc-options">${index.map(s=>`<a href="${href(s.rows[0])}"${s.type===doc.kind?' aria-current="true"':''}>${s.label}</a>`).join('')}</div>
         <label class="doc-picker"><select aria-label="选择版本或文档">${list(enhanced?index.filter(s=>s.type===doc.kind):index)}</select>${icon('chevron-down')}</label>
-        <div class="doc-meta">${zip}<small>${note}${enhanced?'包含文字资料、填写页和测量单。':'下载包仅含本项目的文字资料。'}</small></div>
+        <div class="doc-meta">${zip}<small>${note}${enhanced?'含实拍对照、离线报告、填写页和测量单。':'下载包仅含本项目的文字资料。'}</small></div>
       </section>
       <article class="doc-sheet">
         <div class="doc-tools">
@@ -202,7 +203,8 @@ export function renderArchive({items,root,header,bindHeader,icon,draw,notify,esc
         <h2>${esc(doc.title)}</h2>
         <p class="doc-note">${esc(doc.note)}</p>
         ${work.standalone?'':`<a class="doc-back" href="#work/${work.id}">${icon('box')}查看作品 · ${esc(work.label)} ${icon('arrow-up-right')}</a>`}
-        ${doc.id==='hoyo-report'?'<figure class="hoyo-proof"><div role="group" aria-label="在同一位置对照字牌"><button data-cut="20" aria-pressed="false">v2.0 原描摹</button><button data-cut="21" aria-pressed="false">v2.1 分笔</button><button data-cut="22" aria-pressed="true">v2.2 精修</button></div><img src="./records/hoyo-backshell/cut22.png" alt="v2.2 房河妖刻字网格近景" width="1400" height="700"><figcaption aria-live="polite">同机位网格剖面渲染。顶点收低，女旁靠近夭，字槽仍然分开。</figcaption></figure>':''}
+        ${doc.id==='hoyo-report'?'<figure class="hoyo-proof" aria-label="实拍与模型滑动对照"></figure>':''}
+        ${doc.id==='hoyo-wall'?'<a target="_blank" rel="noopener" href="./records/hoyo-backshell/inside23.png"><img style="display:block;width:100%;height:auto;margin:18px 0;border-radius:14px" src="./records/hoyo-backshell/inside23.png" alt="内壁和字牌对照，左侧原始 64 方向，右侧新版 2048 方向"></a>':''}
         ${outline}
         <div class="doc-content" aria-busy="true">正在读取文档…</div>
         <div class="doc-end"><span>${esc(g.short)}　/　${type}</span><button id="docTop">${icon('arrow-up')}回到顶部</button></div>
@@ -213,16 +215,7 @@ export function renderArchive({items,root,header,bindHeader,icon,draw,notify,esc
   bindHeader();draw();
   const find=q=>root.querySelector(q);
   const proof=find('.hoyo-proof');
-  if(proof){
-    const captions={'20':'最初沿原件描摹。部分笔画在交接处粘连。','21':'先拆开笔画。房的顶点偏高，妖的两侧留白偏大。','22':'顶点收低，女旁靠近夭，字槽仍然分开。'};
-    const controls=[...proof.querySelectorAll('button')],img=proof.querySelector('img');
-    for(const btn of controls)btn.onclick=()=>{
-      const k=btn.dataset.cut;
-      controls.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
-      img.src='./records/hoyo-backshell/cut'+k+'.png';img.alt=btn.textContent+' 房河妖刻字网格近景';
-      proof.querySelector('figcaption').textContent='同机位网格剖面渲染。'+captions[k]
-    }
-  }
+  if(proof)installPlateCompare(proof,'./records/hoyo-backshell/plate/');
   const scroller=find('.doc-projects'),selected=scroller.querySelector('[aria-current]');
   scroller.scrollLeft=selected.offsetLeft-(scroller.clientWidth-selected.clientWidth)/2;
   if(enhanced){

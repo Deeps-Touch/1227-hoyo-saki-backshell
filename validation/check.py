@@ -2,7 +2,7 @@
 from pathlib import Path
 import os,sys,struct,json,csv,time,re,argparse,hashlib
 HERE=Path(__file__).resolve().parent
-sys.path[:0]=[str(HERE/'libs'),str(HERE.parent/'libs'),str(HERE.parent.parent/'Tavern1227'/'libs')]
+sys.path[:0]=[str(HERE/'libs'),str(HERE.parent/'libs')]
 for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS'): os.environ[k]='1'
 import numpy as np
 from scipy.sparse import csr_matrix

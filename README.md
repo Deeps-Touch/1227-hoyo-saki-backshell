@@ -1,5 +1,13 @@
 # 河妖 · Kigurumi 后壳
 
+## v2.3 至 v2.6　从原厚裸壳到分段风口
+
+[在线看最新设计](https://deeps-touch.github.io/splat-atlas/#work/hoyo-backshell-v26)　·　[四款试印与结构说明](prompts/hoyo-structure.txt)　·　[实物字牌对照](https://deeps-touch.github.io/splat-atlas/#docs/hoyo-backshell-v26?doc=hoyo-report)　·　[对照两款锋翼](https://deeps-touch.github.io/splat-atlas/compare/?a=v25&b=v26)
+
+v2.3 沿用 v2.2 打印实体，取消预览五金并重新采样内壁遮蔽。v2.4 保留三角孔布局，主薄区 2.00 mm。v2.5 改为 44 道长风口。v2.6 用 74 个分段风口与连续桥接改善模拟刚度。后三款都是改型，只有实物试验才能确认佩戴、扣合、粘接与耐久性。首件先打复核版留实双锁试条。
+
+[新款复跑与计算假设](micro/README26.md)　·　[热图定义](delta8/实体对比核验.md)　·　[检查数据](micro/runs)
+
 ## 从其他款后壳开始
 
 [一键查看河妖案例](https://deeps-touch.github.io/splat-atlas/records/hoyo-backshell/prepare.html?case=hoyo)　·　[填写一个新项目](https://deeps-touch.github.io/splat-atlas/records/hoyo-backshell/prepare.html)　·　[完整提示词](prompts/hoyo-master.txt)　·　[参考库](prompts/hoyo-07-resources.txt)　·　[公开脱敏对话](prompts/hoyo-transcript.txt)　·　[分类工程资料](https://deeps-touch.github.io/splat-atlas/#docs/hoyo-backshell-v21?doc=hoyo-master)

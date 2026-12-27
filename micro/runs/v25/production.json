@@ -1,0 +1,29 @@
+{
+  "frames": 3480,
+  "per_frame_ray_grid": [
+    31,
+    17
+  ],
+  "clearance_mm": 41.03138181706206,
+  "min_visible_fraction": 0.15370018975332067,
+  "min_depth_mm": 172.91053771972656,
+  "min_camera_distance_time": 53.9,
+  "max_angle_step_deg": 0.5246869430918025,
+  "max_optical_step_pct": 0.3298263983233518,
+  "file": "Hoyo_v2.5_Wing_1440p60.mp4",
+  "fps": 60,
+  "duration_s": 58.0,
+  "width": 2560,
+  "height": 1440,
+  "temporal_samples": 4,
+  "MSAA": 8,
+  "source": "v25/photo_frame/back.stl",
+  "source_sha256": "c5c78e4d46e88af1747c383ee04248df0952b558aa3794d545664bce9125bf89",
+  "assembly": false,
+  "directions": 1024,
+  "video_codec": "H.264 High NVENC P7",
+  "audio": false,
+  "output_bytes": 374904051,
+  "approx_Mbps": 51.711,
+  "render_seconds": 45.345
+}

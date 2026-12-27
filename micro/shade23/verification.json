@@ -1,0 +1,51 @@
+{
+  "nodeCount": 1,
+  "shellVertices": 323139,
+  "triangles": 597206,
+  "directionsSphere": 2048,
+  "edgeAwarePasses": 12,
+  "sourceSHA256": "22ae76aa2e669a493633e779a89458c650cfd6fe52fd97d382e07da383e6a78b",
+  "glbSHA256": "161ebabee9b018beda8f53835c7d91472b870927051e554afc7b2ec0988287ad",
+  "bytes": 17508352,
+  "colorFormat": "normalized UNSIGNED_SHORT, RGBA",
+  "POSITION": {
+    "bytesIdentical": true,
+    "sha256": "6f50556ce52a29837e03c1c953edc04c0180751beb695bc8d9f6cf61e5d437d0"
+  },
+  "NORMAL": {
+    "bytesIdentical": true,
+    "sha256": "393c5a760eeb39dfdaf511a03a374fe40b74eb9b062e1e8fe5e0f39f181faeea"
+  },
+  "indices": {
+    "bytesIdentical": true,
+    "sha256": "0920f48d2820f6373f4eccb853611b1bb89840b74c1aa4c2e933024be87ec6c5"
+  },
+  "innerWallSmoothHalfEdges": 152286,
+  "source": {
+    "delta_R_0_255_P50_P90_P99": [
+      0.0,
+      4.0,
+      6.0
+    ],
+    "mean_abs_delta_R": 0.8827534914016724,
+    "median_R": 159.0
+  },
+  "high": {
+    "delta_R_0_255_P50_P90_P99": [
+      0.2119140625,
+      0.5731353759765625,
+      1.790069580078125
+    ],
+    "mean_abs_delta_R": 0.28901559114456177,
+    "median_R": 160.2761993408203
+  },
+  "finished": {
+    "delta_R_0_255_P50_P90_P99": [
+      0.0661468505859375,
+      0.2101287841796875,
+      0.8560333251953125
+    ],
+    "mean_abs_delta_R": 0.10900648683309555,
+    "median_R": 160.27236938476562
+  }
+}
